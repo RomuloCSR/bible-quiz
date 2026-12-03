@@ -1,14 +1,137 @@
 [
- {"id": "NAM-001", "question": "Which city is the revelation of Nahum about?", "options": ["Babylon", "Nineveh", "Samaria"], "correct": "B", "lesson": "The book is the vision of Nahum. Read Nahum 1 and see what he says about the LORD."},
- {"id": "NAM-002", "question": "How is Nahum described in the first verse of the book?", "options": ["The Elkoshite", "The Morasthite", "The Tishbite"], "correct": "A", "lesson": "Nahum 1:1 introduces the prophet and his vision. Read Nahum 1 and see how the book begins."},
- {"id": "NAM-003", "question": "According to Nahum 1:3, how is the LORD when it comes to anger?", "options": ["Quick to anger", "Indifferent to the guilty", "Slow to anger, and great in power"], "correct": "C", "lesson": "The LORD will by no means leave the guilty unpunished. Read Nahum 1 and see the LORD’s greatness."},
- {"id": "NAM-004", "question": "What does the LORD do to the sea, according to Nahum 1:4?", "options": ["He fills it with fish", "He rebukes it and makes it dry", "He hides in it"], "correct": "B", "lesson": "Before the LORD, Bashan and Carmel languish. Read Nahum 1 and see his power."},
- {"id": "NAM-005", "question": "What do the mountains do before the LORD?", "options": ["They quake", "They sing", "They bloom"], "correct": "A", "lesson": "The hills melt away in his presence. Read Nahum 1 and see who can stand before him."},
- {"id": "NAM-006", "question": "According to Nahum 1:7, whom does the LORD know?", "options": ["Those who have many possessions", "Those who live in fortresses", "Those who take refuge in him"], "correct": "C", "lesson": "The LORD is good and a stronghold in the day of trouble. Read Nahum 1 and see this verse of comfort."},
- {"id": "NAM-007", "question": "What does the LORD promise to break from off his people?", "options": ["Their vineyards", "The yoke, and burst their bonds apart", "Their altars"], "correct": "B", "lesson": "The LORD says he will break the yoke from off them. Read Nahum 1 and see the good news that follows."},
- {"id": "NAM-008", "question": "What is seen on the mountains in Nahum 1:15?", "options": ["The feet of him who brings good news, who publishes peace", "An army of horsemen", "Fire and smoke"], "correct": "A", "lesson": "Judah is called to keep its feasts and perform its vows. Read Nahum 1 and see this news."},
- {"id": "NAM-009", "question": "What will the LORD restore, according to Nahum 2:2?", "options": ["The riches of Nineveh to Judah", "The throne of Assyria to David", "The excellency of Jacob as the excellency of Israel"], "correct": "C", "lesson": "The destroyers had destroyed the people and ruined their vine branches. Read Nahum 2 and see what the LORD promises."},
- {"id": "NAM-010", "question": "What does Nahum compare Nineveh to, from of old?", "options": ["An ivory tower", "A pool of water", "A locked garden"], "correct": "B", "lesson": "The people of that pool now flee away. Read Nahum 2 and see what they cry.", "note": "Lesson: 'waters of the pool flee' changed to 'people flee' to match the English verse."},
- {"id": "NAM-011", "question": "What are the fortresses of Nineveh compared to in Nahum 3:12?", "options": ["Fig trees with the first-ripe figs", "Mountains of bronze", "Firm rocks"], "correct": "A", "lesson": "If the trees are shaken, the figs fall into the mouth of the eater. Read Nahum 3 and see this picture."},
- {"id": "NAM-012", "question": "What are the guards of Nineveh compared to in Nahum 3:17?", "options": ["Lions", "Eagles", "Locusts"], "correct": "C", "lesson": "When the sun appears, they flee away, and their place is not known. Read Nahum 3 and see.", "note": "Question: Portuguese 'coroados' changed to 'guards' to match the English verse."}
+ {
+  "id": "NAM-001",
+  "question": "Which city is the revelation of Nahum about?",
+  "options": [
+   "Babylon",
+   "Nineveh",
+   "Samaria"
+  ],
+  "correct": "B",
+  "lesson": "The book is the vision of Nahum. Read Nahum 1 and see what he says about the LORD."
+ },
+ {
+  "id": "NAM-002",
+  "question": "How is Nahum described in the first verse of the book?",
+  "options": [
+   "The Elkoshite",
+   "The Morasthite",
+   "The Tishbite"
+  ],
+  "correct": "A",
+  "lesson": "Nahum 1:1 introduces the prophet and his vision. Read Nahum 1 and see how the book begins."
+ },
+ {
+  "id": "NAM-003",
+  "question": "According to Nahum 1:3, how is the LORD when it comes to anger?",
+  "options": [
+   "Quick to anger",
+   "Indifferent to the guilty",
+   "Slow to anger, and great in power"
+  ],
+  "correct": "C",
+  "lesson": "The LORD will by no means leave the guilty unpunished. Read Nahum 1 and see the LORD’s greatness."
+ },
+ {
+  "id": "NAM-004",
+  "question": "What does the LORD do to the sea, according to Nahum 1:4?",
+  "options": [
+   "He fills it with fish",
+   "He rebukes it and makes it dry",
+   "He hides in it"
+  ],
+  "correct": "B",
+  "lesson": "Before the LORD, Bashan and Carmel languish. Read Nahum 1 and see his power."
+ },
+ {
+  "id": "NAM-005",
+  "question": "What do the mountains do before the LORD?",
+  "options": [
+   "They quake",
+   "They sing",
+   "They bloom"
+  ],
+  "correct": "A",
+  "lesson": "The hills melt away in his presence. Read Nahum 1 and see who can stand before him."
+ },
+ {
+  "id": "NAM-006",
+  "question": "According to Nahum 1:7, whom does the LORD know?",
+  "options": [
+   "Those who have many possessions",
+   "Those who live in fortresses",
+   "Those who take refuge in him"
+  ],
+  "correct": "C",
+  "lesson": "The LORD is good and a stronghold in the day of trouble. Read Nahum 1 and see this verse of comfort."
+ },
+ {
+  "id": "NAM-007",
+  "question": "What does the LORD promise to break from off his people?",
+  "options": [
+   "Their vineyards",
+   "His yoke",
+   "Their altars"
+  ],
+  "correct": "B",
+  "lesson": "The LORD says he will break the yoke from off them. Read Nahum 1 and see the good news that follows.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "NAM-008",
+  "question": "What is seen on the mountains in Nahum 1:15?",
+  "options": [
+   "The feet of him who brings good news, who publishes peace",
+   "An army of horsemen",
+   "Fire and smoke"
+  ],
+  "correct": "A",
+  "lesson": "Judah is called to keep its feasts and perform its vows. Read Nahum 1 and see this news."
+ },
+ {
+  "id": "NAM-009",
+  "question": "What will the LORD restore, according to Nahum 2:2?",
+  "options": [
+   "The riches of Nineveh to Judah",
+   "The throne of Assyria to David",
+   "The excellency of Jacob as the excellency of Israel"
+  ],
+  "correct": "C",
+  "lesson": "The destroyers had destroyed the people and ruined their vine branches. Read Nahum 2 and see what the LORD promises."
+ },
+ {
+  "id": "NAM-010",
+  "question": "What does Nahum compare Nineveh to, from of old?",
+  "options": [
+   "An ivory tower",
+   "A pool of water",
+   "A locked garden"
+  ],
+  "correct": "B",
+  "lesson": "The people of Nineveh flee away. Read Nahum 2 and see what they cry.",
+  "note": "Lesson: 'waters of the pool flee' changed to 'people flee' to match the English verse. | GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "NAM-011",
+  "question": "What are the fortresses of Nineveh compared to in Nahum 3:12?",
+  "options": [
+   "Fig trees with the first-ripe figs",
+   "Mountains of bronze",
+   "Firm rocks"
+  ],
+  "correct": "A",
+  "lesson": "If the trees are shaken, the figs fall into the mouth of the eater. Read Nahum 3 and see this picture."
+ },
+ {
+  "id": "NAM-012",
+  "question": "What are the guards of Nineveh compared to in Nahum 3:17?",
+  "options": [
+   "Lions",
+   "Eagles",
+   "Locusts"
+  ],
+  "correct": "C",
+  "lesson": "When the sun appears, they flee away, and their place is not known. Read Nahum 3 and see.",
+  "note": "Question: Portuguese 'coroados' changed to 'guards' to match the English verse."
+ }
 ]

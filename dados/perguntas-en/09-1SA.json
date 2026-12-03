@@ -1,94 +1,335 @@
 [
- {"id": "1SA-001", "question": "What did Hannah vow to the LORD if he would give her a boy?",
-  "options": ["To give him to the LORD all the days of his life", "To move to another city", "To offer a thousand rams"], "correct": "A",
+ {
+  "id": "1SA-001",
+  "question": "What did Hannah vow to the LORD if he would give her a boy?",
+  "options": [
+   "To give him to the LORD all the days of his life",
+   "To move to another city",
+   "To offer a thousand rams"
+  ],
+  "correct": "A",
   "lesson": "Read 1 Samuel 1 and see how Hannah prayed in bitterness of soul.",
-  "note": "PT 'filho' -> WEB 'a boy'"},
- {"id": "1SA-002", "question": "Why did Eli think Hannah was drunk?",
-  "options": ["She fell to the ground", "Only her lips moved, but her voice was not heard", "She was singing loudly"], "correct": "B",
-  "lesson": "Read 1 Samuel 1 and see how Eli later understood the prayer of Hannah."},
- {"id": "1SA-003", "question": "Why did Hannah name her son Samuel?",
-  "options": ["Because her grandfather had that name", "Because he was born in Shiloh", "Because she had asked him of the LORD"], "correct": "C",
-  "lesson": "Read 1 Samuel 1 and see how the LORD remembered Hannah."},
- {"id": "1SA-004", "question": "What did Hannah say about the LORD in her song?",
-  "options": ["There are many gods like him", "The LORD has forgotten the poor", "There is no one as holy as the LORD"], "correct": "C",
-  "lesson": "Read 1 Samuel 2 and see the song of Hannah."},
- {"id": "1SA-005", "question": "How did the young Samuel grow?",
-  "options": ["Hidden from all the people", "Increasing in favor both with the LORD and with men", "Rebellious like the sons of Eli"], "correct": "B",
+  "note": "PT 'filho' -> WEB 'a boy'"
+ },
+ {
+  "id": "1SA-002",
+  "question": "Why did Eli think Hannah was drunk?",
+  "options": [
+   "She fell to the ground",
+   "Only her lips moved, but her voice was not heard",
+   "She was singing loudly"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Samuel 1 and see how Eli later understood the prayer of Hannah."
+ },
+ {
+  "id": "1SA-003",
+  "question": "Why did Hannah name her son Samuel?",
+  "options": [
+   "Because her grandfather had that name",
+   "Because he was born in Shiloh",
+   "Because she had asked him of the LORD"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Samuel 1 and see how the LORD remembered Hannah."
+ },
+ {
+  "id": "1SA-004",
+  "question": "What did Hannah say about the LORD in her song?",
+  "options": [
+   "There are many gods like him",
+   "The LORD has forgotten the poor",
+   "There is no one as holy as the LORD"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Samuel 2 and see the song of Hannah."
+ },
+ {
+  "id": "1SA-005",
+  "question": "How did the young Samuel grow?",
+  "options": [
+   "Hidden from all the people",
+   "Increasing in favor both with the LORD and with men",
+   "Rebellious like the sons of Eli"
+  ],
+  "correct": "B",
   "lesson": "Read 1 Samuel 2 and see the difference between Samuel and the sons of Eli.",
-  "note": "WEB 'the child Samuel'; wording changed to avoid the word child"},
- {"id": "1SA-006", "question": "What does the LORD say he will do to those who honor him?",
-  "options": ["He will forget them", "He will honor them", "He will test them with hunger"], "correct": "B",
-  "lesson": "Read 1 Samuel 2 and see the word of the LORD to the house of Eli."},
- {"id": "1SA-007", "question": "What did Samuel answer when the LORD called him?",
-  "options": ["Call Eli, not me", "Speak; for your servant hears", "Wait until tomorrow"], "correct": "B",
-  "lesson": "Read 1 Samuel 3 and see how the LORD called Samuel at night."},
- {"id": "1SA-008", "question": "What did all Israel know about Samuel?",
-  "options": ["That he was the son of Eli", "That he was established to be a prophet of the LORD", "That he would be the first king"], "correct": "B",
-  "lesson": "Read 1 Samuel 3 and see how the LORD was with Samuel."},
- {"id": "1SA-009", "question": "What happened to Dagon before the ark of the LORD?",
-  "options": ["He was carried away to Israel", "He stood and shone", "He had fallen on his face to the ground"], "correct": "C",
-  "lesson": "Read 1 Samuel 5 and see what happened to the idol of the Philistines."},
- {"id": "1SA-010", "question": "What did Samuel say when he set up the stone Ebenezer?",
-  "options": ["The LORD helped us until now", "Here our king won", "This stone will keep us"], "correct": "A",
-  "lesson": "Read 1 Samuel 7 and see how Israel turned to the LORD at Mizpah."},
- {"id": "1SA-011", "question": "Whom did the people reject when they asked for a king, according to the LORD?",
-  "options": ["The sons of Samuel", "The LORD himself", "Samuel alone"], "correct": "B",
-  "lesson": "Read 1 Samuel 8 and see why the people asked for a king."},
- {"id": "1SA-012", "question": "What did Kish send his son Saul to look for?",
-  "options": ["The lost donkeys", "Wheat for the family", "A prophet to anoint him"], "correct": "A",
-  "lesson": "Read 1 Samuel 9 and see how Saul ended up finding Samuel."},
- {"id": "1SA-013", "question": "Where was Saul when they looked for him to be king?",
-  "options": ["Hidden among the baggage", "In the war against the Philistines", "In the field with the donkeys"], "correct": "A",
-  "lesson": "Read 1 Samuel 10 and see how Saul was presented to the people at Mizpah."},
- {"id": "1SA-014", "question": "What did Samuel say would be a sin against the LORD?",
-  "options": ["Visiting the cities of Israel", "Ceasing to pray for the people", "Teaching the people the good way"], "correct": "B",
-  "lesson": "Read 1 Samuel 12 and see the farewell of Samuel."},
- {"id": "1SA-015", "question": "Why would the kingdom of Saul not continue?",
-  "options": ["Because he was too young", "Because he lost a battle", "Because he did not keep the commandment of the LORD"], "correct": "C",
-  "lesson": "Read 1 Samuel 13 and see what happened to Saul at Gilgal."},
- {"id": "1SA-016", "question": "What did Jonathan say about the LORD saving?",
-  "options": ["There is no restraint on the LORD to save by many or by few", "Only one with a great army is saved", "He saves only on feast days"], "correct": "A",
-  "lesson": "Read 1 Samuel 14 and see the courage of Jonathan and the young man who bore his armor."},
- {"id": "1SA-017", "question": "What did Samuel say is better than sacrifice?",
-  "options": ["To sing", "To fast", "To obey"], "correct": "C",
-  "lesson": "Read 1 Samuel 15 and see what Samuel said to Saul."},
- {"id": "1SA-018", "question": "What does the LORD look at, according to what he told Samuel?",
-  "options": ["The strength of the arms", "The riches of the family", "The heart"], "correct": "C",
-  "lesson": "Read 1 Samuel 16 and see how David was chosen among the sons of Jesse."},
- {"id": "1SA-019", "question": "Where was the youngest son of Jesse when Samuel asked about him?",
-  "options": ["Keeping the sheep", "In the house of the priest", "At war with Saul"], "correct": "A",
-  "lesson": "Read 1 Samuel 16 and see how Samuel anointed David."},
- {"id": "1SA-020", "question": "What did David choose out of the brook before going to the Philistine?",
-  "options": ["Five smooth stones", "A bronze shield", "An old sword"], "correct": "A",
-  "lesson": "Read 1 Samuel 17 and see how David went out against Goliath."},
- {"id": "1SA-021", "question": "In whose name did David go against the Philistine?",
-  "options": ["The LORD of Armies", "King Saul", "His father Jesse"], "correct": "A",
-  "lesson": "Read 1 Samuel 17 and see what David said to the Philistine."},
- {"id": "1SA-022", "question": "What did David say that all the assembly would know?",
-  "options": ["That the Philistines were weak", "That the LORD doesn\u2019t save with sword and spear", "That David was the strongest in Israel"], "correct": "B",
-  "lesson": "Read 1 Samuel 17 and see why David said the battle is the LORD\u2019s."},
- {"id": "1SA-023", "question": "What did Jonathan give to David when they made a covenant?",
-  "options": ["His robe, his clothing, his sword, his bow, and his sash", "A horse and a chariot", "Gold and silver from the house of Saul"], "correct": "A",
-  "lesson": "Read 1 Samuel 18 and see the friendship of Jonathan and David."},
- {"id": "1SA-024", "question": "What sign did Jonathan arrange with David?",
-  "options": ["Light a fire on the mountain", "Blow a trumpet three times", "Shoot arrows and tell the boy where the arrows were"], "correct": "C",
-  "lesson": "Read 1 Samuel 20 and see the covenant of Jonathan and David."},
- {"id": "1SA-025", "question": "What did David do before going to save Keilah?",
-  "options": ["He inquired of the LORD", "He waited for the new moon", "He asked Saul for help"], "correct": "A",
-  "lesson": "Read 1 Samuel 23 and see how David inquired of the LORD before acting."},
- {"id": "1SA-026", "question": "Why did David refuse to stretch out his hand against Saul?",
-  "options": ["Because Saul was armed", "Because his men stopped him", "Because Saul was the LORD\u2019s anointed"], "correct": "C",
-  "lesson": "Read 1 Samuel 24 and see how David spared Saul in the cave."},
- {"id": "1SA-027", "question": "Why did David bless Abigail?",
-  "options": ["Because she brought him gold", "Because she kept him from blood guiltiness", "Because she was the daughter of Saul"], "correct": "B",
-  "lesson": "Read 1 Samuel 25 and see how Abigail calmed David."},
- {"id": "1SA-028", "question": "What did David take from Saul\u2019s head?",
-  "options": ["The sword of Goliath", "The spear and the jar of water", "The crown and the ring"], "correct": "B",
-  "lesson": "Read 1 Samuel 26 and see how David spared Saul a second time."},
- {"id": "1SA-029", "question": "What did David do when the people spoke of stoning him?",
-  "options": ["He fled to Egypt", "He gave up everything", "He strengthened himself in the LORD his God"], "correct": "C",
-  "lesson": "Read 1 Samuel 30 and see how David recovered everything at Ziklag."},
- {"id": "1SA-030", "question": "How did David say the spoil should be divided?",
-  "options": ["All of it to the king", "Only to those who went down to the battle", "Alike, between those who went down to the battle and those who stayed with the baggage"], "correct": "C",
-  "lesson": "Read 1 Samuel 30 and see that the spoil was shared alike between those who fought and those who stayed with the baggage."}
+  "note": "WEB 'the child Samuel'; wording changed to avoid the word child"
+ },
+ {
+  "id": "1SA-006",
+  "question": "What does the LORD say he will do to those who honor him?",
+  "options": [
+   "He will forget them",
+   "He will honor them",
+   "He will test them with hunger"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Samuel 2 and see the word of the LORD to the house of Eli."
+ },
+ {
+  "id": "1SA-007",
+  "question": "What did Samuel answer when the LORD called him?",
+  "options": [
+   "Call Eli, not me",
+   "Speak; for your servant hears",
+   "Wait until tomorrow"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Samuel 3 and see how the LORD called Samuel at night."
+ },
+ {
+  "id": "1SA-008",
+  "question": "What did all Israel know about Samuel?",
+  "options": [
+   "That he was the son of Eli",
+   "That he was established to be a prophet of the LORD",
+   "That he would be the first king"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Samuel 3 and see how the LORD was with Samuel."
+ },
+ {
+  "id": "1SA-009",
+  "question": "What happened to Dagon before the ark of the LORD?",
+  "options": [
+   "He was carried away to Israel",
+   "He stood and shone",
+   "He had fallen on his face to the ground"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Samuel 5 and see what happened to the idol of the Philistines."
+ },
+ {
+  "id": "1SA-010",
+  "question": "What did Samuel say when he set up the stone Ebenezer?",
+  "options": [
+   "The LORD helped us until now",
+   "Here our king won",
+   "This stone will keep us"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Samuel 7 and see how Israel turned to the LORD at Mizpah."
+ },
+ {
+  "id": "1SA-011",
+  "question": "Whom did the people reject when they asked for a king, according to the LORD?",
+  "options": [
+   "The sons of Samuel",
+   "The LORD himself",
+   "Samuel alone"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Samuel 8 and see why the people asked for a king."
+ },
+ {
+  "id": "1SA-012",
+  "question": "What did Kish send his son Saul to look for?",
+  "options": [
+   "The lost donkeys",
+   "Wheat for the family",
+   "A prophet to anoint him"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Samuel 9 and see how Saul ended up finding Samuel."
+ },
+ {
+  "id": "1SA-013",
+  "question": "Where was Saul when they looked for him to be king?",
+  "options": [
+   "Hidden among the baggage",
+   "In the war against the Philistines",
+   "In the field with the donkeys"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Samuel 10 and see how Saul was presented to the people at Mizpah."
+ },
+ {
+  "id": "1SA-014",
+  "question": "What did Samuel say would be a sin against the LORD?",
+  "options": [
+   "Visiting the cities of Israel",
+   "Ceasing to pray for the people",
+   "Teaching the people the good way"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Samuel 12 and see the farewell of Samuel."
+ },
+ {
+  "id": "1SA-015",
+  "question": "Why would the kingdom of Saul not continue?",
+  "options": [
+   "Because he was too young",
+   "Because he lost a battle",
+   "Because he did not keep the commandment of the LORD"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Samuel 13 and see what happened to Saul at Gilgal."
+ },
+ {
+  "id": "1SA-016",
+  "question": "What did Jonathan say about the LORD saving?",
+  "options": [
+   "Nothing can stop the LORD from saving, whether by many or by few",
+   "Only one with a great army is saved",
+   "He saves only on feast days"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Samuel 14 and see the courage of Jonathan and the young man who bore his armor.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "1SA-017",
+  "question": "What did Samuel say is better than sacrifice?",
+  "options": [
+   "To sing",
+   "To fast",
+   "To obey"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Samuel 15 and see what Samuel said to Saul."
+ },
+ {
+  "id": "1SA-018",
+  "question": "What does the LORD look at, according to what he told Samuel?",
+  "options": [
+   "The strength of the arms",
+   "The riches of the family",
+   "The heart"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Samuel 16 and see how David was chosen among the sons of Jesse."
+ },
+ {
+  "id": "1SA-019",
+  "question": "Where was the youngest son of Jesse when Samuel asked about him?",
+  "options": [
+   "Keeping the sheep",
+   "In the house of the priest",
+   "At war with Saul"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Samuel 16 and see how Samuel anointed David."
+ },
+ {
+  "id": "1SA-020",
+  "question": "What did David choose out of the brook before going to the Philistine?",
+  "options": [
+   "Five smooth stones",
+   "A bronze shield",
+   "An old sword"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Samuel 17 and see how David went out against Goliath."
+ },
+ {
+  "id": "1SA-021",
+  "question": "In whose name did David go against the Philistine?",
+  "options": [
+   "The LORD of Armies",
+   "King Saul",
+   "His father Jesse"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Samuel 17 and see what David said to the Philistine."
+ },
+ {
+  "id": "1SA-022",
+  "question": "What did David say that all the assembly would know?",
+  "options": [
+   "That the Philistines were weak",
+   "That the LORD doesn’t save with sword and spear",
+   "That David was the strongest in Israel"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Samuel 17 and see why David said the battle is the LORD’s."
+ },
+ {
+  "id": "1SA-023",
+  "question": "What did Jonathan give to David when they made a covenant?",
+  "options": [
+   "His robe, his clothing, his sword, his bow, and his sash",
+   "A horse and a chariot",
+   "Gold and silver from the house of Saul"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Samuel 18 and see the friendship of Jonathan and David."
+ },
+ {
+  "id": "1SA-024",
+  "question": "What sign did Jonathan arrange with David?",
+  "options": [
+   "Light a fire on the mountain",
+   "Blow a trumpet three times",
+   "Shoot arrows and tell the boy where the arrows were"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Samuel 20 and see the covenant of Jonathan and David."
+ },
+ {
+  "id": "1SA-025",
+  "question": "What did David do before going to save Keilah?",
+  "options": [
+   "He inquired of the LORD",
+   "He waited for the new moon",
+   "He asked Saul for help"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Samuel 23 and see how David inquired of the LORD before acting."
+ },
+ {
+  "id": "1SA-026",
+  "question": "Why did David refuse to stretch out his hand against Saul?",
+  "options": [
+   "Because Saul was armed",
+   "Because his men stopped him",
+   "Because Saul was the LORD’s anointed"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Samuel 24 and see how David spared Saul in the cave."
+ },
+ {
+  "id": "1SA-027",
+  "question": "Why did David bless Abigail?",
+  "options": [
+   "Because she brought him gold",
+   "Because she kept him from blood guiltiness",
+   "Because she was the daughter of Saul"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Samuel 25 and see how Abigail calmed David."
+ },
+ {
+  "id": "1SA-028",
+  "question": "What did David take from Saul’s head?",
+  "options": [
+   "The sword of Goliath",
+   "The spear and the jar of water",
+   "The crown and the ring"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Samuel 26 and see how David spared Saul a second time."
+ },
+ {
+  "id": "1SA-029",
+  "question": "What did David do when the people spoke of stoning him?",
+  "options": [
+   "He fled to Egypt",
+   "He gave up everything",
+   "He strengthened himself in the LORD his God"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Samuel 30 and see how David recovered everything at Ziklag."
+ },
+ {
+  "id": "1SA-030",
+  "question": "How did David say the spoil should be divided?",
+  "options": [
+   "All of it to the king",
+   "Only to those who went down to the battle",
+   "Alike, between those who went down to the battle and those who stayed with the baggage"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Samuel 30 and see that the spoil was shared alike between those who fought and those who stayed with the baggage."
+ }
 ]

@@ -1,14 +1,140 @@
 [
- {"id": "MAL-001", "question": "When the LORD says, “I have loved you,” what do the people answer?", "options": ["How have you loved us?", "We also love you", "We never doubted this"], "correct": "A", "lesson": "The book begins by remembering the LORD’s love. Read Malachi 1 and see how he answers."},
- {"id": "MAL-002", "question": "What question does the LORD ask the priests in Malachi 1:6?", "options": ["Who will go up to my mountain?", "Why do you run from me?", "If I am a father, then where is my honor?"], "correct": "C", "lesson": "A son honors his father, and a servant his master. Read Malachi 1 and see the priests’ reply."},
- {"id": "MAL-003", "question": "What did the priests offer to the LORD, according to Malachi 1:8?", "options": ["The best of the flock", "The blind, the lame, and the sick", "Only lambs without blemish"], "correct": "B", "lesson": "The LORD asks if the governor would accept such a gift. Read Malachi 1 and see what else he says.", "note": "PT says prince; WEB verse says governor, so the lesson uses governor."},
- {"id": "MAL-004", "question": "According to Malachi 1:11, where will the LORD’s name be great?", "options": ["Among the nations, from the rising of the sun to its going down", "Only inside the temple", "Only in the land of Judah"], "correct": "A", "lesson": "In every place a pure offering will be offered to his name. Read Malachi 1 and see."},
- {"id": "MAL-005", "question": "What should the priest’s lips keep, according to Malachi 2:7?", "options": ["The gold of the temple", "The secrets of the king", "Knowledge"], "correct": "C", "lesson": "The people should seek the law at the priest’s mouth. Read Malachi 2 and see the covenant with Levi."},
- {"id": "MAL-006", "question": "What question does Malachi ask about all the people?", "options": ["Who is the greatest among us?", "Don’t we all have one father?", "Why do we have no king?"], "correct": "B", "lesson": "The text says one God created us. Read Malachi 2 and see why the prophet asks this."},
- {"id": "MAL-007", "question": "What will the messenger the LORD sends do, according to Malachi 3:1?", "options": ["Prepare the way before the LORD", "Destroy the temple", "Lead the people back to Egypt"], "correct": "A", "lesson": "The Lord will suddenly come to his temple. Read Malachi 3 and see how he will come.", "note": "PT says angel; WEB verse says messenger, so the question and option use messenger."},
- {"id": "MAL-008", "question": "What does Malachi 3:2 compare the one who comes to?", "options": ["The evening breeze", "The shadow of the night", "A refiner’s fire and launderers’ soap"], "correct": "C", "lesson": "He will refine and purify, as is done with silver. Read Malachi 3 and see.", "note": "PT says goldsmith’s fire and washers’ soap; WEB verse says refiner’s fire and launderers’ soap."},
- {"id": "MAL-009", "question": "Why are the sons of Jacob not consumed, according to Malachi 3:6?", "options": ["Because they are many", "Because the LORD doesn’t change", "Because they have strong walls"], "correct": "B", "lesson": "The LORD calls: return to me, and I will return to you. Read Malachi 3 and see."},
- {"id": "MAL-010", "question": "What was written before the LORD for those who feared him and honored his name?", "options": ["A book of memory", "A crown of gold", "A fertile field"], "correct": "A", "lesson": "Those who feared the LORD spoke with one another, and he listened. Read Malachi 3 and see what it says about them.", "note": "PT says written memorial; WEB verse says a book of memory."},
- {"id": "MAL-011", "question": "What will arise for those who fear the LORD’s name?", "options": ["A new star", "A river of oil", "The sun of righteousness"], "correct": "C", "lesson": "He will bring healing in his wings. Read Malachi 4 and see how they will grow."},
- {"id": "MAL-012", "question": "What will the prophet Elijah, whom the LORD said he would send, do?", "options": ["Build the temple again", "Turn the hearts of the fathers to their sons and the hearts of the sons to their fathers", "Lead the people back to Egypt"], "correct": "B", "lesson": "He would come before the great and terrible day of the LORD. Read Malachi 4 and see the end of the book.", "note": "Verse says children; option uses sons (owner’s rule). Verse numbers match WEB 4:5-6."}
+ {
+  "id": "MAL-001",
+  "question": "When the LORD says, “I have loved you,” what do the people answer?",
+  "options": [
+   "How have you loved us?",
+   "We also love you",
+   "We never doubted this"
+  ],
+  "correct": "A",
+  "lesson": "The book begins by remembering the LORD’s love. Read Malachi 1 and see how he answers."
+ },
+ {
+  "id": "MAL-002",
+  "question": "What question does the LORD ask the priests in Malachi 1:6?",
+  "options": [
+   "Who will go up to my mountain?",
+   "Why do you run from me?",
+   "If I am a father, then where is my honor?"
+  ],
+  "correct": "C",
+  "lesson": "A son honors his father, and a servant his master. Read Malachi 1 and see the priests’ reply."
+ },
+ {
+  "id": "MAL-003",
+  "question": "What did the priests offer to the LORD, according to Malachi 1:8?",
+  "options": [
+   "The best of the flock",
+   "The blind, the lame, and the sick",
+   "Only lambs without blemish"
+  ],
+  "correct": "B",
+  "lesson": "The LORD asks if the governor would accept such a gift. Read Malachi 1 and see what else he says.",
+  "note": "PT says prince; WEB verse says governor, so the lesson uses governor."
+ },
+ {
+  "id": "MAL-004",
+  "question": "According to Malachi 1:11, where will the LORD’s name be great?",
+  "options": [
+   "Among the nations, from the rising of the sun to its going down",
+   "Only inside the temple",
+   "Only in the land of Judah"
+  ],
+  "correct": "A",
+  "lesson": "In every place a pure offering will be offered to his name. Read Malachi 1 and see."
+ },
+ {
+  "id": "MAL-005",
+  "question": "What should the priest’s lips keep, according to Malachi 2:7?",
+  "options": [
+   "The gold of the temple",
+   "The secrets of the king",
+   "Knowledge"
+  ],
+  "correct": "C",
+  "lesson": "The people should seek the law at the priest’s mouth. Read Malachi 2 and see the covenant with Levi."
+ },
+ {
+  "id": "MAL-006",
+  "question": "What question does Malachi ask about all the people?",
+  "options": [
+   "Who is the greatest among us?",
+   "Don’t we all have one father?",
+   "Why do we have no king?"
+  ],
+  "correct": "B",
+  "lesson": "The text says one God created us. Read Malachi 2 and see why the prophet asks this."
+ },
+ {
+  "id": "MAL-007",
+  "question": "What will the messenger the LORD sends do, according to Malachi 3:1?",
+  "options": [
+   "Prepare the way before the LORD",
+   "Destroy the temple",
+   "Lead the people back to Egypt"
+  ],
+  "correct": "A",
+  "lesson": "The Lord will suddenly come to his temple. Read Malachi 3 and see how he will come.",
+  "note": "PT says angel; WEB verse says messenger, so the question and option use messenger."
+ },
+ {
+  "id": "MAL-008",
+  "question": "What does Malachi 3:2 compare the one who comes to?",
+  "options": [
+   "The evening breeze",
+   "The shadow of the night",
+   "A refiner’s fire and launderers’ soap"
+  ],
+  "correct": "C",
+  "lesson": "He will refine and purify, as is done with silver. Read Malachi 3 and see.",
+  "note": "PT says goldsmith’s fire and washers’ soap; WEB verse says refiner’s fire and launderers’ soap."
+ },
+ {
+  "id": "MAL-009",
+  "question": "Why are the sons of Jacob not consumed, according to Malachi 3:6?",
+  "options": [
+   "Because they are many",
+   "Because the LORD doesn’t change",
+   "Because they have strong walls"
+  ],
+  "correct": "B",
+  "lesson": "The LORD calls: return to me, and I will return to you. Read Malachi 3 and see."
+ },
+ {
+  "id": "MAL-010",
+  "question": "What was written before the LORD for those who feared him and honored his name?",
+  "options": [
+   "A book of memory",
+   "A crown of gold",
+   "A fertile field"
+  ],
+  "correct": "A",
+  "lesson": "Those who feared the LORD spoke with one another, and he listened. Read Malachi 3 and see what it says about them.",
+  "note": "PT says written memorial; WEB verse says a book of memory."
+ },
+ {
+  "id": "MAL-011",
+  "question": "What will arise for those who fear the LORD’s name?",
+  "options": [
+   "A new star",
+   "A river of oil",
+   "The sun of righteousness"
+  ],
+  "correct": "C",
+  "lesson": "The sun of righteousness will rise with healing in its wings. Read Malachi 4 and see how they will leap like calves.",
+  "note": "GPT review 03/12/2026: lesson now uses the verse words 'its wings' and 'leap like calves'."
+ },
+ {
+  "id": "MAL-012",
+  "question": "What will the prophet Elijah, whom the LORD said he would send, do?",
+  "options": [
+   "Build the temple again",
+   "Turn the hearts of the fathers to their sons and the hearts of the sons to their fathers",
+   "Lead the people back to Egypt"
+  ],
+  "correct": "B",
+  "lesson": "He would come before the great and terrible day of the LORD. Read Malachi 4 and see the end of the book.",
+  "note": "Verse says children; option uses sons (owner’s rule). Verse numbers match WEB 4:5-6."
+ }
 ]

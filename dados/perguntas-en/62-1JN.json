@@ -1,14 +1,137 @@
 [
- {"id": "1JN-001", "question": "What does John say he heard, saw, and touched with his hands?", "options": ["The Word of life", "The golden temple", "The ark of the covenant"], "correct": "A", "lesson": "Read 1 John 1 and see what John announces so that there may be fellowship."},
- {"id": "1JN-002", "question": "What is God, according to 1 John 1:5?", "options": ["A fire that destroys", "A mystery without words", "Light, and in him is no darkness at all"], "correct": "C", "lesson": "Read 1 John 1 and see what it means to walk in the light."},
- {"id": "1JN-003", "question": "If we confess our sins, what does the text say about God?", "options": ["He is faithful and righteous to forgive us", "He rejects us", "He forgets us"], "correct": "A", "lesson": "Read 1 John 1 and see the cleansing from all unrighteousness."},
- {"id": "1JN-004", "question": "If anyone sins, whom do we have as Counselor with the Father?", "options": ["Jesus Christ, the righteous", "Moses", "An angel"], "correct": "A", "lesson": "Read 1 John 2 and see the atoning sacrifice for our sins.", "note": "Advocate changed to Counselor, as in the English verse."},
- {"id": "1JN-005", "question": "Where is the one who says he is in the light and hates his brother?", "options": ["In the house of God", "In heaven", "In the darkness"], "correct": "C", "lesson": "Read 1 John 2 and see love for the brother."},
- {"id": "1JN-006", "question": "What does John say not to love?", "options": ["The world or the things that are in the world", "The brothers", "The enemies"], "correct": "A", "lesson": "Read 1 John 2 and see what remains forever."},
- {"id": "1JN-007", "question": "Why did Cain kill his brother, according to John?", "options": ["Because of land", "Because his deeds were evil, and his brother’s righteous", "Because of gold"], "correct": "B", "lesson": "Read 1 John 3 and see why we should love one another."},
- {"id": "1JN-008", "question": "How should we love, according to John?", "options": ["In word only", "In deed and truth", "With the tongue only"], "correct": "B", "lesson": "Read 1 John 3 and see how to help a brother in need."},
- {"id": "1JN-009", "question": "What sign does John give to know the Spirit of God?", "options": ["Doing great signs", "Speaking with a loud voice", "Confessing that Jesus Christ has come in the flesh"], "correct": "C", "lesson": "Read 1 John 4 and see why we should test the spirits."},
- {"id": "1JN-010", "question": "He who does not love does not know God. Why?", "options": ["Because God is distant", "Because God does not hear", "Because God is love"], "correct": "C", "lesson": "Read 1 John 4 and see how God’s love was shown."},
- {"id": "1JN-011", "question": "Why do we love God?", "options": ["Because we are strong", "Because he first loved us", "Because the law commands it"], "correct": "B", "lesson": "Read 1 John 4 and see the perfect love that casts out fear."},
- {"id": "1JN-012", "question": "What is the victory that has overcome the world?", "options": ["Our strength", "Our faith", "Our riches"], "correct": "B", "lesson": "Read 1 John 5 and see who it is that overcomes the world."}
+ {
+  "id": "1JN-001",
+  "question": "What does John say he heard, saw, and touched with his hands?",
+  "options": [
+   "The Word of life",
+   "The golden temple",
+   "The ark of the covenant"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 John 1 and see what John announces so that there may be fellowship."
+ },
+ {
+  "id": "1JN-002",
+  "question": "What is God, according to 1 John 1:5?",
+  "options": [
+   "A fire that destroys",
+   "A mystery without words",
+   "Light, and in him is no darkness at all"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 John 1 and see what it means to walk in the light."
+ },
+ {
+  "id": "1JN-003",
+  "question": "If we confess our sins, what does the text say about God?",
+  "options": [
+   "He is faithful and righteous to forgive us",
+   "He rejects us",
+   "He forgets us"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 John 1 and see the cleansing from all unrighteousness."
+ },
+ {
+  "id": "1JN-004",
+  "question": "If anyone sins, whom do we have as Counselor with the Father?",
+  "options": [
+   "Jesus Christ, the righteous",
+   "Moses",
+   "An angel"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 John 2 and see the atoning sacrifice for our sins.",
+  "note": "Advocate changed to Counselor, as in the English verse."
+ },
+ {
+  "id": "1JN-005",
+  "question": "Where is the one who says he is in the light and hates his brother?",
+  "options": [
+   "In the house of God",
+   "In heaven",
+   "In the darkness"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 John 2 and see love for the brother."
+ },
+ {
+  "id": "1JN-006",
+  "question": "What does John say not to love?",
+  "options": [
+   "The world or the things that are in the world",
+   "The brothers",
+   "The enemies"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 John 2 and see what remains forever."
+ },
+ {
+  "id": "1JN-007",
+  "question": "Why did Cain kill his brother, according to John?",
+  "options": [
+   "Because of land",
+   "Because his deeds were evil and his brother’s deeds were righteous",
+   "Because of gold"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 John 3 and see why we should love one another.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "1JN-008",
+  "question": "How should we love, according to John?",
+  "options": [
+   "In word only",
+   "In deed and truth",
+   "With the tongue only"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 John 3 and see how to help a brother in need."
+ },
+ {
+  "id": "1JN-009",
+  "question": "What sign does John give for recognizing the Spirit of God?",
+  "options": [
+   "Doing great signs",
+   "Speaking with a loud voice",
+   "Confessing that Jesus Christ has come in the flesh"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 John 4 and see why we should test the spirits.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "1JN-010",
+  "question": "He who does not love does not know God. Why?",
+  "options": [
+   "Because God is distant",
+   "Because God does not hear",
+   "Because God is love"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 John 4 and see how God’s love was shown."
+ },
+ {
+  "id": "1JN-011",
+  "question": "Why do we love God?",
+  "options": [
+   "Because we are strong",
+   "Because he first loved us",
+   "Because the law commands it"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 John 4 and see the perfect love that casts out fear."
+ },
+ {
+  "id": "1JN-012",
+  "question": "What is the victory that has overcome the world?",
+  "options": [
+   "Our strength",
+   "Our faith",
+   "Our riches"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 John 5 and see who it is that overcomes the world."
+ }
 ]

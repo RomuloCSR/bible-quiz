@@ -1,32 +1,342 @@
 [
- {"id": "PSA-001", "question": "In Psalm 1, to what is the man who meditates on the law of the LORD compared?", "options": ["Chaff that the wind drives away", "A tree planted by the streams of water", "Grass that dries up in the sun"], "correct": "B", "lesson": "Read Psalm 1 and see the difference between the way of the righteous and the way of the wicked.", "note": "PT 'ribeiros' -> 'streams' as in the English verse."},
- {"id": "PSA-002", "question": "Looking at the heavens, the moon, and the stars, what question does the psalmist ask God?", "options": ["What is man, that you think of him?", "Who lit the stars in the sky?", "Why is the night so long?"], "correct": "A", "lesson": "Read Psalm 8 and see how the psalmist marvels that God thinks of man."},
- {"id": "PSA-003", "question": "According to Psalm 19, what does the expanse show?", "options": ["His handiwork", "The time of harvest", "The arrival of winter"], "correct": "A", "lesson": "Read Psalm 19 and see what the heavens and the law of the LORD show.", "note": "PT 'firmamento' -> 'expanse' and 'obra das mãos' -> 'handiwork' as in the English verse."},
- {"id": "PSA-004", "question": "With what cry does Psalm 22 begin?", "options": ["The LORD is my shepherd; I shall lack nothing.", "Give thanks to the LORD, for he is good.", "My God, my God, why have you forsaken me?"], "correct": "C", "lesson": "Read Psalm 22 and see the psalmist's cry and how the psalm ends in praise."},
- {"id": "PSA-005", "question": "In Psalm 23, why will the psalmist lack nothing?", "options": ["Because he stored up much grain", "Because the LORD is his shepherd", "Because he has many sheep"], "correct": "B", "lesson": "Read Psalm 23 and see the care of the LORD as a shepherd."},
- {"id": "PSA-006", "question": "Why would the psalmist fear no evil in the valley of the shadow of death?", "options": ["Because he walked with many friends", "Because he carried a sword", "Because the LORD is with him"], "correct": "C", "lesson": "Read Psalm 23 and see the rod and the staff that comfort the psalmist."},
- {"id": "PSA-007", "question": "According to Psalm 24, whose is the earth and its fullness?", "options": ["The LORD’s", "The kings of the earth", "Those who work on it"], "correct": "A", "lesson": "Read Psalm 24 and see who may go up to the mountain of the LORD."},
- {"id": "PSA-008", "question": "After saying, \"The LORD is my light and my salvation,\" what question does the psalmist ask?", "options": ["Where is my God?", "How long, LORD?", "Whom shall I fear?"], "correct": "C", "lesson": "Read Psalm 27 and see the psalmist's trust in the LORD."},
- {"id": "PSA-009", "question": "According to Psalm 30, weeping may stay for the night, but what comes in the morning?", "options": ["Weariness", "A storm", "Joy"], "correct": "C", "lesson": "Read Psalm 30 and see how the LORD turned the psalmist's mourning into dancing."},
- {"id": "PSA-010", "question": "In Psalm 32, what did the psalmist do about his sin, and what did God do?", "options": ["He hid it, and God stayed silent", "He confessed it, and God forgave", "He forgot it, and nothing happened"], "correct": "B", "lesson": "Read Psalm 32 and see whom the psalm calls blessed.", "note": "Option B reworded: verse says 'acknowledged ... confess ... you forgave'."},
- {"id": "PSA-011", "question": "What invitation does Psalm 34 give to the reader?", "options": ["Taste and see that the LORD is good", "Save your bread for tomorrow", "Go up the mountain and offer a sacrifice"], "correct": "A", "lesson": "Read Psalm 34 and see how the LORD delivers those who seek him."},
- {"id": "PSA-012", "question": "According to Psalm 37, what will happen when we commit our way to the LORD and trust in him?", "options": ["Nothing will change", "He will do this", "We will have to act alone"], "correct": "B", "lesson": "Read Psalm 37 and see what the text says about trusting the LORD and doing good.", "note": "Option B follows the English verse 'he will do this' (PT 'ele o fara')."},
- {"id": "PSA-013", "question": "After bringing the psalmist up out of a horrible pit, where did the LORD set his feet?", "options": ["On the sand of the sea", "On a rock", "In a field of wheat"], "correct": "B", "lesson": "Read Psalm 40 and see the new song the LORD put in the psalmist's mouth.", "note": "PT 'lago horrível' -> 'horrible pit' as in the English verse."},
- {"id": "PSA-014", "question": "To what animal does the psalmist compare his thirst for God?", "options": ["An eagle that flies high", "The deer that pants for the water brooks", "A lion that roars in the wilderness"], "correct": "B", "lesson": "Read Psalm 42 and see how the psalmist tells his soul to hope in God."},
- {"id": "PSA-015", "question": "According to Psalm 46, what is God to us?", "options": ["A judge who is far away and does not listen", "Our refuge and strength, a very present help in trouble", "A king who cares only for the strong"], "correct": "B", "lesson": "Read Psalm 46 and see why we will not fear, though the earth changes."},
- {"id": "PSA-016", "question": "In Psalm 51, what does the psalmist ask God to create in him?", "options": ["A clean heart", "Great riches", "The strength of a warrior"], "correct": "A", "lesson": "Read Psalm 51 and see the prayer of one who asks God for mercy.", "note": "PT 'coração puro' -> 'clean heart' as in the English verse."},
- {"id": "PSA-017", "question": "What does Psalm 55 say to do with our burden?", "options": ["Cast it on the LORD", "Hide it from friends", "Carry it without telling anyone"], "correct": "A", "lesson": "Read Psalm 55 and see how the psalmist prays in the evening, morning, and at noon."},
- {"id": "PSA-018", "question": "According to Psalm 84, a day in the courts of the LORD is better than how many?", "options": ["A thousand", "Seven", "Forty"], "correct": "A", "lesson": "Read Psalm 84 and see the psalmist's love for the house of the LORD.", "note": "Verse says 'your courts'; PT 'átrios' -> 'courts'."},
- {"id": "PSA-019", "question": "What does Psalm 90 ask God to teach us?", "options": ["To count the stars", "To count our riches", "To count our days"], "correct": "C", "lesson": "Read Psalm 90 and see what the psalm says about our days."},
- {"id": "PSA-020", "question": "Where will the one who dwells in the secret place of the Most High rest?", "options": ["In the shadow of the Almighty", "In the king's palace", "In the tents of the wilderness"], "correct": "A", "lesson": "Read Psalm 91 and see how the LORD protects those who take refuge in him.", "note": "PT 'esconderijo' -> 'secret place' as in the English verse."},
- {"id": "PSA-021", "question": "According to Psalm 100, we are the LORD's people, and what else?", "options": ["Servants of the king of the earth", "Foreigners without a shepherd", "The sheep of his pasture"], "correct": "C", "lesson": "Read Psalm 100 and see the invitation to serve the LORD with gladness."},
- {"id": "PSA-022", "question": "How far has the LORD removed our transgressions from us?", "options": ["As far as the mountain is from the valley", "As far as the east is from the west", "As far as the sea is from the desert"], "correct": "B", "lesson": "Read Psalm 103 and see the benefits of the LORD, so as not to forget them."},
- {"id": "PSA-023", "question": "What is the word of God to the psalmist, according to Psalm 119:105?", "options": ["A heavy burden to carry", "A lamp to his feet and a light for his path", "A law only for the priests"], "correct": "B", "lesson": "Read Psalm 119 and see how much the psalmist loves the word of the LORD."},
- {"id": "PSA-024", "question": "According to Psalm 119, how can a young man keep his way pure?", "options": ["By fleeing to the wilderness", "By gathering many friends", "By living according to God's word"], "correct": "C", "lesson": "Read Psalm 119 and see how the psalmist keeps the word in his heart.", "note": "PT 'observando-o' -> 'by living according to your word' as in the English verse."},
- {"id": "PSA-025", "question": "According to Psalm 121, where does the psalmist's help come from?", "options": ["Chariots and horses", "The princes of the earth", "The LORD, who made heaven and earth"], "correct": "C", "lesson": "Read Psalm 121 and see how the LORD guards your going out and your coming in."},
- {"id": "PSA-026", "question": "What happens to those who sow in tears?", "options": ["They will reap in joy", "They will lose the harvest", "They will sow forever"], "correct": "A", "lesson": "Read Psalm 126 and see the joy of those who came back from the captivity.", "note": "PT 'segar' -> 'reap'."},
- {"id": "PSA-027", "question": "According to Psalm 127, what happens unless the LORD builds the house?", "options": ["Those who build it labor in vain", "The house is finished faster", "The neighbors build it"], "correct": "A", "lesson": "Read Psalm 127 and see what the text says about working without the LORD."},
- {"id": "PSA-028", "question": "According to Psalm 133, what is good and pleasant?", "options": ["For each person to live alone", "For brothers to live together in unity", "For the rich to govern the city"], "correct": "B", "lesson": "Read Psalm 133 and see where the LORD commands the blessing."},
- {"id": "PSA-029", "question": "Which phrase is repeated in every verse of Psalm 136?", "options": ["Holy, holy, holy is the LORD", "How long, LORD?", "His loving kindness endures forever"], "correct": "C", "lesson": "Read Psalm 136 and see the works of the LORD, from creation to daily bread."},
- {"id": "PSA-030", "question": "According to the last verse of Psalms, who should praise the LORD?", "options": ["Only the priests", "Only those who can sing", "Everything that has breath"], "correct": "C", "lesson": "Read Psalm 150 and see the instruments with which the LORD is praised."}
+ {
+  "id": "PSA-001",
+  "question": "In Psalm 1, to what is the man who meditates on the law of the LORD compared?",
+  "options": [
+   "Chaff that the wind drives away",
+   "A tree planted by the streams of water",
+   "Grass that dries up in the sun"
+  ],
+  "correct": "B",
+  "lesson": "Read Psalm 1 and see the difference between the way of the righteous and the way of the wicked.",
+  "note": "PT 'ribeiros' -> 'streams' as in the English verse."
+ },
+ {
+  "id": "PSA-002",
+  "question": "Looking at the heavens, the moon, and the stars, what question does the psalmist ask God?",
+  "options": [
+   "What is man, that you think of him?",
+   "Who lit the stars in the sky?",
+   "Why is the night so long?"
+  ],
+  "correct": "A",
+  "lesson": "Read Psalm 8 and see how the psalmist marvels that God thinks of man."
+ },
+ {
+  "id": "PSA-003",
+  "question": "According to Psalm 19, what does the expanse show?",
+  "options": [
+   "God’s handiwork",
+   "The time of harvest",
+   "The arrival of winter"
+  ],
+  "correct": "A",
+  "lesson": "Read Psalm 19 and see what the heavens and the law of the LORD show.",
+  "note": "PT 'firmamento' -> 'expanse' and 'obra das mãos' -> 'handiwork' as in the English verse. | GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "PSA-004",
+  "question": "With what cry does Psalm 22 begin?",
+  "options": [
+   "The LORD is my shepherd; I shall lack nothing.",
+   "Give thanks to the LORD, for he is good.",
+   "My God, my God, why have you forsaken me?"
+  ],
+  "correct": "C",
+  "lesson": "Read Psalm 22 and see the psalmist's cry and how the psalm ends in praise."
+ },
+ {
+  "id": "PSA-005",
+  "question": "In Psalm 23, why will the psalmist lack nothing?",
+  "options": [
+   "Because he stored up much grain",
+   "Because the LORD is his shepherd",
+   "Because he has many sheep"
+  ],
+  "correct": "B",
+  "lesson": "Read Psalm 23 and see the care of the LORD as a shepherd."
+ },
+ {
+  "id": "PSA-006",
+  "question": "Why would the psalmist fear no evil in the valley of the shadow of death?",
+  "options": [
+   "Because he walked with many friends",
+   "Because he carried a sword",
+   "Because the LORD is with him"
+  ],
+  "correct": "C",
+  "lesson": "Read Psalm 23 and see the rod and the staff that comfort the psalmist."
+ },
+ {
+  "id": "PSA-007",
+  "question": "According to Psalm 24, whose is the earth and its fullness?",
+  "options": [
+   "The LORD’s",
+   "The kings of the earth",
+   "Those who work on it"
+  ],
+  "correct": "A",
+  "lesson": "Read Psalm 24 and see who may go up to the mountain of the LORD."
+ },
+ {
+  "id": "PSA-008",
+  "question": "After saying, \"The LORD is my light and my salvation,\" what question does the psalmist ask?",
+  "options": [
+   "Where is my God?",
+   "How long, LORD?",
+   "Whom shall I fear?"
+  ],
+  "correct": "C",
+  "lesson": "Read Psalm 27 and see the psalmist's trust in the LORD."
+ },
+ {
+  "id": "PSA-009",
+  "question": "According to Psalm 30, weeping may stay for the night, but what comes in the morning?",
+  "options": [
+   "Weariness",
+   "A storm",
+   "Joy"
+  ],
+  "correct": "C",
+  "lesson": "Read Psalm 30 and see how the LORD turned the psalmist's mourning into dancing."
+ },
+ {
+  "id": "PSA-010",
+  "question": "In Psalm 32, what did the psalmist do about his sin, and what did God do?",
+  "options": [
+   "He hid it, and God stayed silent",
+   "He confessed it, and God forgave",
+   "He forgot it, and nothing happened"
+  ],
+  "correct": "B",
+  "lesson": "Read Psalm 32 and see whom the psalm calls blessed.",
+  "note": "Option B reworded: verse says 'acknowledged ... confess ... you forgave'."
+ },
+ {
+  "id": "PSA-011",
+  "question": "What invitation does Psalm 34 give to the reader?",
+  "options": [
+   "Taste and see that the LORD is good",
+   "Save your bread for tomorrow",
+   "Go up the mountain and offer a sacrifice"
+  ],
+  "correct": "A",
+  "lesson": "Read Psalm 34 and see how the LORD delivers those who seek him."
+ },
+ {
+  "id": "PSA-012",
+  "question": "According to Psalm 37, what will happen when we commit our way to the LORD and trust in him?",
+  "options": [
+   "Nothing will change",
+   "He will do this",
+   "We will have to act alone"
+  ],
+  "correct": "B",
+  "lesson": "Read Psalm 37 and see what the text says about trusting the LORD and doing good.",
+  "note": "Option B follows the English verse 'he will do this' (PT 'ele o fara')."
+ },
+ {
+  "id": "PSA-013",
+  "question": "After bringing the psalmist up out of a horrible pit, where did the LORD set his feet?",
+  "options": [
+   "On the sand of the sea",
+   "On a rock",
+   "In a field of wheat"
+  ],
+  "correct": "B",
+  "lesson": "Read Psalm 40 and see the new song the LORD put in the psalmist's mouth.",
+  "note": "PT 'lago horrível' -> 'horrible pit' as in the English verse."
+ },
+ {
+  "id": "PSA-014",
+  "question": "To what animal does the psalmist compare his thirst for God?",
+  "options": [
+   "An eagle that flies high",
+   "The deer that pants for the water brooks",
+   "A lion that roars in the wilderness"
+  ],
+  "correct": "B",
+  "lesson": "Read Psalm 42 and see how the psalmist tells his soul to hope in God."
+ },
+ {
+  "id": "PSA-015",
+  "question": "According to Psalm 46, what is God to us?",
+  "options": [
+   "A judge who is far away and does not listen",
+   "Our refuge and strength, a very present help in trouble",
+   "A king who cares only for the strong"
+  ],
+  "correct": "B",
+  "lesson": "Read Psalm 46 and see why we will not fear, though the earth changes."
+ },
+ {
+  "id": "PSA-016",
+  "question": "In Psalm 51, what does the psalmist ask God to create in him?",
+  "options": [
+   "A clean heart",
+   "Great riches",
+   "The strength of a warrior"
+  ],
+  "correct": "A",
+  "lesson": "Read Psalm 51 and see the prayer of one who asks God for mercy.",
+  "note": "PT 'coração puro' -> 'clean heart' as in the English verse."
+ },
+ {
+  "id": "PSA-017",
+  "question": "What does Psalm 55 say to do with our burden?",
+  "options": [
+   "Cast it on the LORD",
+   "Hide it from friends",
+   "Carry it without telling anyone"
+  ],
+  "correct": "A",
+  "lesson": "Read Psalm 55 and see how the psalmist prays in the evening, morning, and at noon."
+ },
+ {
+  "id": "PSA-018",
+  "question": "According to Psalm 84, a day in the courts of the LORD is better than how many?",
+  "options": [
+   "A thousand",
+   "Seven",
+   "Forty"
+  ],
+  "correct": "A",
+  "lesson": "Read Psalm 84 and see the psalmist's love for the house of the LORD.",
+  "note": "Verse says 'your courts'; PT 'átrios' -> 'courts'."
+ },
+ {
+  "id": "PSA-019",
+  "question": "What does Psalm 90 ask God to teach us?",
+  "options": [
+   "To count the stars",
+   "To count our riches",
+   "To count our days"
+  ],
+  "correct": "C",
+  "lesson": "Read Psalm 90 and see what the psalm says about our days."
+ },
+ {
+  "id": "PSA-020",
+  "question": "Where will the one who dwells in the secret place of the Most High rest?",
+  "options": [
+   "In the shadow of the Almighty",
+   "In the king's palace",
+   "In the tents of the wilderness"
+  ],
+  "correct": "A",
+  "lesson": "Read Psalm 91 and see how the LORD protects those who take refuge in him.",
+  "note": "PT 'esconderijo' -> 'secret place' as in the English verse."
+ },
+ {
+  "id": "PSA-021",
+  "question": "According to Psalm 100, we are the LORD's people, and what else?",
+  "options": [
+   "Servants of the king of the earth",
+   "Foreigners without a shepherd",
+   "The sheep of his pasture"
+  ],
+  "correct": "C",
+  "lesson": "Read Psalm 100 and see the invitation to serve the LORD with gladness."
+ },
+ {
+  "id": "PSA-022",
+  "question": "How far has the LORD removed our transgressions from us?",
+  "options": [
+   "As far as the mountain is from the valley",
+   "As far as the east is from the west",
+   "As far as the sea is from the desert"
+  ],
+  "correct": "B",
+  "lesson": "Read Psalm 103 and see the benefits of the LORD, so as not to forget them."
+ },
+ {
+  "id": "PSA-023",
+  "question": "What is the word of God to the psalmist, according to Psalm 119:105?",
+  "options": [
+   "A heavy burden to carry",
+   "A lamp to his feet and a light for his path",
+   "A law only for the priests"
+  ],
+  "correct": "B",
+  "lesson": "Read Psalm 119 and see how much the psalmist loves the word of the LORD."
+ },
+ {
+  "id": "PSA-024",
+  "question": "According to Psalm 119, how can a young man keep his way pure?",
+  "options": [
+   "By fleeing to the wilderness",
+   "By gathering many friends",
+   "By living according to God's word"
+  ],
+  "correct": "C",
+  "lesson": "Read Psalm 119 and see how the psalmist keeps the word in his heart.",
+  "note": "PT 'observando-o' -> 'by living according to your word' as in the English verse."
+ },
+ {
+  "id": "PSA-025",
+  "question": "According to Psalm 121, where does the psalmist's help come from?",
+  "options": [
+   "Chariots and horses",
+   "The princes of the earth",
+   "The LORD, who made heaven and earth"
+  ],
+  "correct": "C",
+  "lesson": "Read Psalm 121 and see how the LORD guards your going out and your coming in."
+ },
+ {
+  "id": "PSA-026",
+  "question": "What happens to those who sow in tears?",
+  "options": [
+   "They will reap in joy",
+   "They will lose the harvest",
+   "They will sow forever"
+  ],
+  "correct": "A",
+  "lesson": "Read Psalm 126 and see the joy of those who came back from the captivity.",
+  "note": "PT 'segar' -> 'reap'."
+ },
+ {
+  "id": "PSA-027",
+  "question": "According to Psalm 127, what happens unless the LORD builds the house?",
+  "options": [
+   "Those who build it labor in vain",
+   "The house is finished faster",
+   "The neighbors build it"
+  ],
+  "correct": "A",
+  "lesson": "Read Psalm 127 and see what the text says about working without the LORD."
+ },
+ {
+  "id": "PSA-028",
+  "question": "According to Psalm 133, what is good and pleasant?",
+  "options": [
+   "For each person to live alone",
+   "For brothers to live together in unity",
+   "For the rich to govern the city"
+  ],
+  "correct": "B",
+  "lesson": "Read Psalm 133 and see where the LORD commands the blessing."
+ },
+ {
+  "id": "PSA-029",
+  "question": "Which phrase is repeated in every verse of Psalm 136?",
+  "options": [
+   "Holy, holy, holy is the LORD",
+   "How long, LORD?",
+   "His loving kindness endures forever"
+  ],
+  "correct": "C",
+  "lesson": "Read Psalm 136 and see the works of the LORD, from creation to daily bread."
+ },
+ {
+  "id": "PSA-030",
+  "question": "According to the last verse of Psalms, who should praise the LORD?",
+  "options": [
+   "Only the priests",
+   "Only those who can sing",
+   "Everything that has breath"
+  ],
+  "correct": "C",
+  "lesson": "Read Psalm 150 and see the instruments with which the LORD is praised."
+ }
 ]

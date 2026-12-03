@@ -1,39 +1,136 @@
 [
- {"id": "RUT-001", "question": "Why did a man of Bethlehem Judah go with his family to Moab?",
-  "options": ["Because there was a famine in the land", "Because there was a war in Bethlehem", "Because he received an inheritance in Moab"], "correct": "A",
-  "lesson": "Read Ruth 1 and see how the story of Naomi and Ruth begins."},
- {"id": "RUT-002", "question": "What did Ruth do when Orpah kissed her mother-in-law?",
-  "options": ["Ruth was left alone in Moab", "Ruth stayed with her", "Ruth went back with Orpah"], "correct": "B",
-  "lesson": "Read Ruth 1 and see the choice of Orpah and the choice of Ruth."},
- {"id": "RUT-003", "question": "What did Ruth say to Naomi about her people and her God?",
-  "options": ["Each of us will serve her own god", "I will return to my people in Moab", "Your people will be my people, and your God my God"], "correct": "C",
-  "lesson": "Read Ruth 1 and see the words of Ruth to Naomi."},
- {"id": "RUT-004", "question": "Why did Naomi ask to be called Mara?",
-  "options": ["Because the Almighty had dealt very bitterly with her", "Because she had moved to another city", "Because it was the name of her mother"], "correct": "A",
-  "lesson": "Read Ruth 1 and see how Naomi returned to Bethlehem."},
- {"id": "RUT-005", "question": "At what time did Naomi and Ruth come to Bethlehem?",
-  "options": ["At the end of the grape harvest", "In the middle of winter", "In the beginning of barley harvest"], "correct": "C",
-  "lesson": "Read Ruth 1 and see the return of Naomi with Ruth the Moabitess."},
- {"id": "RUT-006", "question": "In whose field did Ruth go to glean?",
-  "options": ["Boaz, who was of the family of Elimelech", "The king of Bethlehem", "A Moabite"], "correct": "A",
-  "lesson": "Read Ruth 2 and see how Ruth came to the field of Boaz."},
- {"id": "RUT-007", "question": "Why did Boaz bless Ruth?",
-  "options": ["Because she was rich", "Because she gathered more than everyone else", "For all that she had done for her mother-in-law"], "correct": "C",
-  "lesson": "Read Ruth 2 and see what Boaz said to Ruth in the field."},
- {"id": "RUT-008", "question": "What did Boaz command his young men about Ruth?",
-  "options": ["To make her pay for the harvest", "To pull out some for her from the bundles and leave it", "To send her away from the field"], "correct": "B",
-  "lesson": "Read Ruth 2 and see the kindness of Boaz to Ruth."},
- {"id": "RUT-009", "question": "What did Boaz say the whole city knew Ruth to be?",
-  "options": ["A dangerous foreigner", "A lazy girl", "A worthy woman"], "correct": "C",
+ {
+  "id": "RUT-001",
+  "question": "Why did a man of Bethlehem Judah go with his family to Moab?",
+  "options": [
+   "Because there was a famine in the land",
+   "Because there was a war in Bethlehem",
+   "Because he received an inheritance in Moab"
+  ],
+  "correct": "A",
+  "lesson": "Read Ruth 1 and see how the story of Naomi and Ruth begins."
+ },
+ {
+  "id": "RUT-002",
+  "question": "What did Ruth do when Orpah kissed her mother-in-law?",
+  "options": [
+   "Ruth was left alone in Moab",
+   "Ruth stayed with her",
+   "Ruth went back with Orpah"
+  ],
+  "correct": "B",
+  "lesson": "Read Ruth 1 and see the choice of Orpah and the choice of Ruth."
+ },
+ {
+  "id": "RUT-003",
+  "question": "What did Ruth say to Naomi about her people and her God?",
+  "options": [
+   "Each of us will serve her own god",
+   "I will return to my people in Moab",
+   "Your people will be my people, and your God my God"
+  ],
+  "correct": "C",
+  "lesson": "Read Ruth 1 and see the words of Ruth to Naomi."
+ },
+ {
+  "id": "RUT-004",
+  "question": "Why did Naomi ask to be called Mara?",
+  "options": [
+   "Because the Almighty had dealt very bitterly with her",
+   "Because she had moved to another city",
+   "Because it was the name of her mother"
+  ],
+  "correct": "A",
+  "lesson": "Read Ruth 1 and see how Naomi returned to Bethlehem."
+ },
+ {
+  "id": "RUT-005",
+  "question": "At what time did Naomi and Ruth come to Bethlehem?",
+  "options": [
+   "At the end of the grape harvest",
+   "In the middle of winter",
+   "In the beginning of barley harvest"
+  ],
+  "correct": "C",
+  "lesson": "Read Ruth 1 and see the return of Naomi with Ruth the Moabitess."
+ },
+ {
+  "id": "RUT-006",
+  "question": "In whose field did Ruth go to glean?",
+  "options": [
+   "Boaz, who was of the family of Elimelech",
+   "The king of Bethlehem",
+   "A Moabite"
+  ],
+  "correct": "A",
+  "lesson": "Read Ruth 2 and see how Ruth came to the field of Boaz."
+ },
+ {
+  "id": "RUT-007",
+  "question": "Why did Boaz bless Ruth?",
+  "options": [
+   "Because she was rich",
+   "Because she gathered more than everyone else",
+   "For all that she had done for her mother-in-law"
+  ],
+  "correct": "C",
+  "lesson": "Read Ruth 2 and see what Boaz said to Ruth in the field."
+ },
+ {
+  "id": "RUT-008",
+  "question": "What did Boaz command his young men about Ruth?",
+  "options": [
+   "To make her pay for the harvest",
+   "To pull out some grain from the bundles for her and leave it",
+   "To send her away from the field"
+  ],
+  "correct": "B",
+  "lesson": "Read Ruth 2 and see the kindness of Boaz to Ruth.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "RUT-009",
+  "question": "What did Boaz say the whole city knew Ruth to be?",
+  "options": [
+   "A dangerous foreigner",
+   "A lazy girl",
+   "A worthy woman"
+  ],
+  "correct": "C",
   "lesson": "Read Ruth 3 and see the promise of Boaz to Ruth.",
-  "note": "PT virtuosa -> WEB wording 'worthy woman'"},
- {"id": "RUT-010", "question": "What custom confirmed a transaction in Israel at that time?",
-  "options": ["The two exchanged rings", "A man took off his sandal and gave it to his neighbor", "The seller broke a jar"], "correct": "B",
-  "lesson": "Read Ruth 4 and see how Boaz settled the matter before the elders."},
- {"id": "RUT-011", "question": "Whom did Boaz purchase to be his wife before the witnesses?",
-  "options": ["Orpah the Moabitess", "Ruth the Moabitess", "A young woman of Bethlehem"], "correct": "B",
-  "lesson": "Read Ruth 4 and see how Boaz redeemed the inheritance of Elimelech."},
- {"id": "RUT-012", "question": "Whose father was Obed, according to the text?",
-  "options": ["Jesse, the father of David", "Saul, the first king", "Samuel, the prophet"], "correct": "A",
-  "lesson": "Read Ruth 4 and see the birth of Obed and the joy of Naomi."}
+  "note": "PT virtuosa -> WEB wording 'worthy woman'"
+ },
+ {
+  "id": "RUT-010",
+  "question": "What custom confirmed a transaction in Israel at that time?",
+  "options": [
+   "The two exchanged rings",
+   "A man took off his sandal and gave it to his neighbor",
+   "The seller broke a jar"
+  ],
+  "correct": "B",
+  "lesson": "Read Ruth 4 and see how Boaz settled the matter before the elders."
+ },
+ {
+  "id": "RUT-011",
+  "question": "Whom did Boaz purchase to be his wife before the witnesses?",
+  "options": [
+   "Orpah the Moabitess",
+   "Ruth the Moabitess",
+   "A young woman of Bethlehem"
+  ],
+  "correct": "B",
+  "lesson": "Read Ruth 4 and see how Boaz redeemed the inheritance of Elimelech."
+ },
+ {
+  "id": "RUT-012",
+  "question": "Whose father was Obed, according to the text?",
+  "options": [
+   "Jesse, the father of David",
+   "Saul, the first king",
+   "Samuel, the prophet"
+  ],
+  "correct": "A",
+  "lesson": "Read Ruth 4 and see the birth of Obed and the joy of Naomi."
+ }
 ]

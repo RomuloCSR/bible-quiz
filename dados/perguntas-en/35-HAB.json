@@ -1,14 +1,136 @@
 [
- {"id": "HAB-001", "question": "With what question does Habakkuk begin his cry to the LORD?", "options": ["LORD, how long will I cry, and you will not hear?", "Who is a God like you?", "Why did you bring us out of Egypt?"], "correct": "A", "lesson": "Habakkuk cried out against violence. Read Habakkuk 1 and see how the LORD answered."},
- {"id": "HAB-002", "question": "What does the LORD say he is doing in Habakkuk’s days?", "options": ["Sending a rain of bread from heaven", "Building a new temple of gold", "Working a work that you will not believe though it is told you"], "correct": "C", "lesson": "The LORD told them to look among the nations and wonder. Read Habakkuk 1 and see what work it was."},
- {"id": "HAB-003", "question": "Which nation does the LORD say he is raising up?", "options": ["The Egyptians", "The Chaldeans", "The Philistines"], "correct": "B", "lesson": "The text calls the Chaldeans a bitter and hasty nation. Read Habakkuk 1 and see how they are described."},
- {"id": "HAB-004", "question": "According to Habakkuk 1:13, why can God not look on evil?", "options": ["Because he has purer eyes than to see evil", "Because he is far from the earth", "Because he is sleeping"], "correct": "A", "lesson": "Habakkuk asks why God keeps silent before the wicked. Read Habakkuk 1 and see his question."},
- {"id": "HAB-005", "question": "Where did Habakkuk say he would stand to see what the LORD would say?", "options": ["At the back of the temple", "In the middle of the wilderness", "At his watch, on the ramparts"], "correct": "C", "lesson": "Habakkuk waited and watched. Read Habakkuk 2 and see the LORD’s answer."},
- {"id": "HAB-006", "question": "What did the LORD tell Habakkuk to do with the vision?", "options": ["Keep it secret", "Write the vision and make it plain on tablets", "Tell it only to the priests"], "correct": "B", "lesson": "So that the one who runs may read it. Read Habakkuk 2 and see what it says about the vision."},
- {"id": "HAB-007", "question": "According to Habakkuk 2:4, how will the righteous live?", "options": ["By his faith", "By his strength", "By his riches"], "correct": "A", "lesson": "The righteous will live by his faith. Read Habakkuk 2 and see the contrast in the verse."},
- {"id": "HAB-008", "question": "What will the earth be filled with, according to Habakkuk 2:14?", "options": ["Gold and silver", "Strong cities", "The knowledge of the LORD’s glory"], "correct": "C", "lesson": "It will be as the waters cover the sea. Read Habakkuk 2 and see this promise."},
- {"id": "HAB-009", "question": "What should all the earth do before the LORD in his holy temple?", "options": ["Raise idols of gold", "Be silent before him", "Flee to the mountains"], "correct": "B", "lesson": "Idols are mute, but the LORD is in his holy temple. Read Habakkuk 2 and see."},
- {"id": "HAB-010", "question": "What does Habakkuk say the LORD does in wrath?", "options": ["He remembers mercy", "He destroys all the nations", "He forgets his people"], "correct": "A", "lesson": "Habakkuk prays, Renew your work in the middle of the years. Read Habakkuk 3 and see his prayer.", "note": "Question reworded: the English verse states 'In wrath, you remember mercy' instead of a request."},
- {"id": "HAB-011", "question": "Even with no fruit on the fig tree and no herd in the stalls, what will Habakkuk do?", "options": ["Stop praying", "Go back to Egypt", "Rejoice in the LORD"], "correct": "C", "lesson": "He is joyful in the God of his salvation. Read Habakkuk 3 and see how the prayer ends."},
- {"id": "HAB-012", "question": "What does the LORD make Habakkuk’s feet like?", "options": ["A lion’s feet", "Deer’s feet", "A horse’s feet"], "correct": "B", "lesson": "GOD, the Lord, is his strength. Read Habakkuk 3 and see where he enables him to go."}
+ {
+  "id": "HAB-001",
+  "question": "With what question does Habakkuk begin his cry to the LORD?",
+  "options": [
+   "LORD, how long will I cry, and you will not hear?",
+   "Who is a God like you?",
+   "Why did you bring us out of Egypt?"
+  ],
+  "correct": "A",
+  "lesson": "Habakkuk cried out against violence. Read Habakkuk 1 and see how the LORD answered."
+ },
+ {
+  "id": "HAB-002",
+  "question": "What does the LORD say he is doing in Habakkuk’s days?",
+  "options": [
+   "Sending a rain of bread from heaven",
+   "Building a new temple of gold",
+   "A work you will not believe, even when it is told to you"
+  ],
+  "correct": "C",
+  "lesson": "The LORD told them to look among the nations and wonder. Read Habakkuk 1 and see what work it was.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "HAB-003",
+  "question": "Which nation does the LORD say he is raising up?",
+  "options": [
+   "The Egyptians",
+   "The Chaldeans",
+   "The Philistines"
+  ],
+  "correct": "B",
+  "lesson": "The text calls the Chaldeans a bitter and hasty nation. Read Habakkuk 1 and see how they are described."
+ },
+ {
+  "id": "HAB-004",
+  "question": "According to Habakkuk 1:13, why can God not look on evil?",
+  "options": [
+   "Because he has purer eyes than to see evil",
+   "Because he is far from the earth",
+   "Because he is sleeping"
+  ],
+  "correct": "A",
+  "lesson": "Habakkuk asks why God keeps silent before the wicked. Read Habakkuk 1 and see his question."
+ },
+ {
+  "id": "HAB-005",
+  "question": "Where did Habakkuk say he would stand to see what the LORD would say?",
+  "options": [
+   "At the back of the temple",
+   "In the middle of the wilderness",
+   "At his watch, on the ramparts"
+  ],
+  "correct": "C",
+  "lesson": "Habakkuk waited and watched. Read Habakkuk 2 and see the LORD’s answer."
+ },
+ {
+  "id": "HAB-006",
+  "question": "What did the LORD tell Habakkuk to do with the vision?",
+  "options": [
+   "Keep it secret",
+   "Write the vision and make it plain on tablets",
+   "Tell it only to the priests"
+  ],
+  "correct": "B",
+  "lesson": "So that the one who runs may read it. Read Habakkuk 2 and see what it says about the vision."
+ },
+ {
+  "id": "HAB-007",
+  "question": "According to Habakkuk 2:4, how will the righteous live?",
+  "options": [
+   "By his faith",
+   "By his strength",
+   "By his riches"
+  ],
+  "correct": "A",
+  "lesson": "The righteous will live by his faith. Read Habakkuk 2 and see the contrast in the verse."
+ },
+ {
+  "id": "HAB-008",
+  "question": "What will the earth be filled with, according to Habakkuk 2:14?",
+  "options": [
+   "Gold and silver",
+   "Strong cities",
+   "The knowledge of the LORD’s glory"
+  ],
+  "correct": "C",
+  "lesson": "It will be as the waters cover the sea. Read Habakkuk 2 and see this promise."
+ },
+ {
+  "id": "HAB-009",
+  "question": "What should all the earth do before the LORD in his holy temple?",
+  "options": [
+   "Raise idols of gold",
+   "Be silent before him",
+   "Flee to the mountains"
+  ],
+  "correct": "B",
+  "lesson": "Idols are mute, but the LORD is in his holy temple. Read Habakkuk 2 and see."
+ },
+ {
+  "id": "HAB-010",
+  "question": "What does Habakkuk say the LORD does in wrath?",
+  "options": [
+   "He remembers mercy",
+   "He destroys all the nations",
+   "He forgets his people"
+  ],
+  "correct": "A",
+  "lesson": "Habakkuk prays, “Renew your work in the middle of the years.” Read Habakkuk 3 and see his prayer.",
+  "note": "Question reworded: the English verse states 'In wrath, you remember mercy' instead of a request. | GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "HAB-011",
+  "question": "Even with no fruit on the fig tree and no herd in the stalls, what will Habakkuk do?",
+  "options": [
+   "Stop praying",
+   "Go back to Egypt",
+   "Rejoice in the LORD"
+  ],
+  "correct": "C",
+  "lesson": "He is joyful in the God of his salvation. Read Habakkuk 3 and see how the prayer ends."
+ },
+ {
+  "id": "HAB-012",
+  "question": "What does the LORD make Habakkuk’s feet like?",
+  "options": [
+   "A lion’s feet",
+   "Deer’s feet",
+   "A horse’s feet"
+  ],
+  "correct": "B",
+  "lesson": "GOD, the Lord, is his strength. Read Habakkuk 3 and see where he enables him to go."
+ }
 ]

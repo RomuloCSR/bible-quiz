@@ -1,32 +1,339 @@
 [
- {"id": "1CH-001", "question": "Who, according to the text, began to be a mighty one on the earth?", "options": ["Nimrod", "Cush", "Abraham"], "correct": "A", "lesson": "Read 1 Chronicles 1 and see how the story begins with Adam and passes through the families of the nations."},
- {"id": "1CH-002", "question": "What place did David have among the sons of Jesse?", "options": ["The first", "The third", "The seventh"], "correct": "C", "lesson": "Read 1 Chronicles 2 and see the family line of Judah down to David, son of Jesse."},
- {"id": "1CH-003", "question": "What did Jabez do to receive the blessing he asked for?", "options": ["He offered a thousand burnt offerings", "He went to consult a prophet", "He called on the God of Israel"], "correct": "C", "lesson": "Read 1 Chronicles 4 and see that Jabez called on God, and God granted him what he asked."},
- {"id": "1CH-004", "question": "Why were the Reubenites, the Gadites and the half-tribe of Manasseh helped in the battle?", "options": ["Because they cried to God and put their trust in him", "Because they had more soldiers", "Because they made an alliance with Egypt"], "correct": "A", "lesson": "Read 1 Chronicles 5 and see that they cried to God in the battle, and he answered them."},
- {"id": "1CH-005", "question": "What did David set those Levites over after the ark came to rest?", "options": ["The guarding of the city walls", "The service of song in the LORD's house", "The collecting of the king's taxes"], "correct": "B", "lesson": "Read 1 Chronicles 6 and see how David set Levites to minister with song before the tabernacle."},
- {"id": "1CH-006", "question": "Why was Judah carried away captive to Babylon?", "options": ["Because of lack of rain in the land", "Because the king sold them as servants", "Because of their disobedience"], "correct": "C", "lesson": "Read 1 Chronicles 9 and see who came back to live in Jerusalem after the captivity.", "note": "Option C says 'disobedience' (the English verse's word) instead of 'transgression'."},
- {"id": "1CH-007", "question": "Where did the elders of Israel anoint David king over Israel?", "options": ["In Bethlehem", "In Shiloh", "In Hebron"], "correct": "C", "lesson": "Read 1 Chronicles 11 and see that David was anointed according to the LORD's word by Samuel."},
- {"id": "1CH-008", "question": "Why did David grow greater and greater?", "options": ["Because he had the greatest army on earth", "Because the LORD of Armies was with him", "Because Hiram paid him tribute"], "correct": "B", "lesson": "Read 1 Chronicles 11 and see how David took the stronghold of Zion and grew greater.", "note": "Option B says 'LORD of Armies' as in the English verse."},
- {"id": "1CH-009", "question": "What did David do with the water from the well of Bethlehem that the three mighty men brought him?", "options": ["He drank it and thanked the mighty men", "He shared the water among the people", "He would not drink it and poured it out to the LORD"], "correct": "C", "lesson": "Read 1 Chronicles 11 and see that David would not drink the water brought by the three mighty men, and poured it out to the LORD."},
- {"id": "1CH-010", "question": "According to Amasai, why was there peace for David and his helpers?", "options": ["Because David was the oldest in the house", "Because David's God helped him", "Because the Philistines had run away"], "correct": "B", "lesson": "Read 1 Chronicles 12 and see the men who came with a whole heart to help David."},
- {"id": "1CH-011", "question": "What did the heads of the sons of Issachar have?", "options": ["Skill with the bow and the sling", "Understanding of the times, to know what Israel ought to do", "Skill in working cedar and stone"], "correct": "B", "lesson": "Read 1 Chronicles 12 and see how each tribe came to David with what it knew how to do."},
- {"id": "1CH-012", "question": "What happened in Obed-Edom's house while the ark stayed there?", "options": ["The LORD blessed his house and all that he had", "The house was attacked by the Philistines", "The family had to flee from the city"], "correct": "A", "lesson": "Read 1 Chronicles 13 and see that the ark stayed three months in Obed-Edom's house."},
- {"id": "1CH-013", "question": "What did David perceive when Hiram, king of Tyre, sent him cedar trees and workmen?", "options": ["That Hiram wanted war against him", "That the LORD had established him king over Israel", "That he should live in Tyre"], "correct": "B", "lesson": "Read 1 Chronicles 14 and see that David's kingdom was highly exalted for his people Israel's sake."},
- {"id": "1CH-014", "question": "What did David do before he went up against the Philistines?", "options": ["He counted his soldiers", "He inquired of God", "He asked the king of Egypt for help"], "correct": "B", "lesson": "Read 1 Chronicles 14 and see how David inquired of God before each battle."},
- {"id": "1CH-015", "question": "What sign did God give David to go out to battle?", "options": ["The sound of a trumpet on the mountain", "The sound of marching in the tops of the mulberry trees", "Fire coming down from heaven"], "correct": "B", "lesson": "Read 1 Chronicles 14 and see that God went out before David against the Philistines.", "note": "Option B uses the English verse's words (sound of marching, mulberry trees)."},
- {"id": "1CH-016", "question": "According to David, who ought to carry God's ark?", "options": ["Any mighty man of Israel", "The sons of the king", "Only the Levites"], "correct": "C", "lesson": "Read 1 Chronicles 15 and see how the ark was brought up to Jerusalem in the right order, with joy."},
- {"id": "1CH-017", "question": "In David's song, why should we give thanks to the LORD?", "options": ["Because he is good, and his loving kindness endures forever", "Because the king commanded praise", "Because the war was over"], "correct": "A", "lesson": "Read 1 Chronicles 16 and see the song of thanksgiving that David gave to the singers.", "note": "Option A uses 'loving kindness' from the English verse."},
- {"id": "1CH-018", "question": "According to the LORD's word to David, who would build him a house?", "options": ["One of David's sons, his offspring", "David himself", "The prophet Nathan"], "correct": "A", "lesson": "Read 1 Chronicles 17 and see God's promise to establish David's throne forever."},
- {"id": "1CH-019", "question": "What question did David ask the LORD after he heard the promise?", "options": ["Why can't I build the house?", "Who am I, LORD God?", "When will I die?"], "correct": "B", "lesson": "Read 1 Chronicles 17 and see the question David asked the LORD after hearing the promise."},
- {"id": "1CH-020", "question": "How did David reign over all Israel?", "options": ["He ruled only the tribe of Judah", "He left the kingdom in the hands of his captains", "He executed justice and righteousness for all his people"], "correct": "C", "lesson": "Read 1 Chronicles 18 and see that the LORD gave David victory wherever he went."},
- {"id": "1CH-021", "question": "Why did David want to show kindness to Hanun the son of Nahash?", "options": ["Because Hanun's father had shown kindness to him", "Because Hanun paid him tribute", "Because Hanun was his relative"], "correct": "A", "lesson": "Read 1 Chronicles 19 and see how David sent messengers to comfort Hanun."},
- {"id": "1CH-022", "question": "Why did David prefer to fall into the LORD's hand?", "options": ["Because it would end sooner", "Because Gad told him to choose that", "Because his mercies are very great"], "correct": "C", "lesson": "Read 1 Chronicles 21 and see how David admitted his sin and trusted in God's mercy."},
- {"id": "1CH-023", "question": "Why did David not accept Ornan's threshing floor for free?", "options": ["So as not to offer a burnt offering that costs nothing", "Because the threshing floor was too small", "Because Ornan asked for too much gold"], "correct": "A", "lesson": "Read 1 Chronicles 21 and see that David paid the full price and the LORD answered with fire from heaven."},
- {"id": "1CH-024", "question": "Why did David prepare materials in abundance for the LORD's house?", "options": ["Because Solomon did not want to build", "Because Solomon was still young and tender", "Because the people asked the king for it"], "correct": "B", "lesson": "Read 1 Chronicles 22 and see how David prepared everything and encouraged Solomon."},
- {"id": "1CH-025", "question": "When were the Levites to stand to thank and praise the LORD?", "options": ["Only on feast days", "Every morning, and likewise in the evening", "Only once a year"], "correct": "B", "lesson": "Read 1 Chronicles 23 and see how David organized the service of the Levites."},
- {"id": "1CH-026", "question": "Who cast lots for their offices among the singers?", "options": ["The small as well as the great, the teacher as well as the student", "Only the oldest teachers", "Only the sons of Asaph"], "correct": "A", "lesson": "Read 1 Chronicles 25 and see how Asaph, Heman and Jeduthun served with harps and lyres.", "note": "Option A follows the English verse (small as well as the great, teacher as well as the student)."},
- {"id": "1CH-027", "question": "Why did David not count those twenty years old and under?", "options": ["Because they were few", "Because they did not go to war", "Because the LORD had said he would increase Israel like the stars of the sky"], "correct": "C", "lesson": "Read 1 Chronicles 27 and see how the divisions and the king's officers were organized."},
- {"id": "1CH-028", "question": "What did David tell Solomon about seeking God?", "options": ["If you seek him, he will be found by you", "Seek him only when there is war", "The priests will seek him for you"], "correct": "A", "lesson": "Read 1 Chronicles 28 and see David's advice to Solomon: know God and serve him."},
- {"id": "1CH-029", "question": "In David's prayer, where does everything the people gave to the LORD come from?", "options": ["From the spoils of war", "All things come from the LORD, and we have given him of his own", "From Hiram's treasures"], "correct": "B", "lesson": "Read 1 Chronicles 29 and see that the people gave to the LORD willingly and with joy.", "note": "Option B follows the English verse (all things come from you, and we have given you of your own)."},
- {"id": "1CH-030", "question": "Who reigned in David's place?", "options": ["Solomon", "Absalom", "Saul"], "correct": "A", "lesson": "Read 1 Chronicles 29 and see that Solomon, David's son, reigned in his place."}
+ {
+  "id": "1CH-001",
+  "question": "Who, according to the text, began to be a mighty one on the earth?",
+  "options": [
+   "Nimrod",
+   "Cush",
+   "Abraham"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Chronicles 1 and see how the story begins with Adam and passes through the families of the nations."
+ },
+ {
+  "id": "1CH-002",
+  "question": "What place did David have among the sons of Jesse?",
+  "options": [
+   "The first",
+   "The third",
+   "The seventh"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Chronicles 2 and see the family line of Judah down to David, son of Jesse."
+ },
+ {
+  "id": "1CH-003",
+  "question": "What did Jabez do to receive the blessing he asked for?",
+  "options": [
+   "He offered a thousand burnt offerings",
+   "He went to consult a prophet",
+   "He called on the God of Israel"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Chronicles 4 and see that Jabez called on God, and God granted him what he asked."
+ },
+ {
+  "id": "1CH-004",
+  "question": "Why were the Reubenites, the Gadites and the half-tribe of Manasseh helped in the battle?",
+  "options": [
+   "Because they cried to God and put their trust in him",
+   "Because they had more soldiers",
+   "Because they made an alliance with Egypt"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Chronicles 5 and see that they cried to God in the battle, and he answered them."
+ },
+ {
+  "id": "1CH-005",
+  "question": "What did David set those Levites over after the ark came to rest?",
+  "options": [
+   "The guarding of the city walls",
+   "The service of song in the LORD's house",
+   "The collecting of the king's taxes"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Chronicles 6 and see how David set Levites to minister with song before the tabernacle."
+ },
+ {
+  "id": "1CH-006",
+  "question": "Why was Judah carried away captive to Babylon?",
+  "options": [
+   "Because of lack of rain in the land",
+   "Because the king sold them as servants",
+   "Because of their disobedience"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Chronicles 9 and see who came back to live in Jerusalem after the captivity.",
+  "note": "Option C says 'disobedience' (the English verse's word) instead of 'transgression'."
+ },
+ {
+  "id": "1CH-007",
+  "question": "Where did the elders of Israel anoint David king over Israel?",
+  "options": [
+   "In Bethlehem",
+   "In Shiloh",
+   "In Hebron"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Chronicles 11 and see that David was anointed according to the LORD's word by Samuel."
+ },
+ {
+  "id": "1CH-008",
+  "question": "Why did David grow greater and greater?",
+  "options": [
+   "Because he had the greatest army on earth",
+   "Because the LORD of Armies was with him",
+   "Because Hiram paid him tribute"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Chronicles 11 and see how David took the stronghold of Zion and grew greater.",
+  "note": "Option B says 'LORD of Armies' as in the English verse."
+ },
+ {
+  "id": "1CH-009",
+  "question": "What did David do with the water from the well of Bethlehem that the three mighty men brought him?",
+  "options": [
+   "He drank it and thanked the mighty men",
+   "He shared the water among the people",
+   "He would not drink it and poured it out to the LORD"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Chronicles 11 and see that David would not drink the water brought by the three mighty men, and poured it out to the LORD."
+ },
+ {
+  "id": "1CH-010",
+  "question": "According to Amasai, why was there peace for David and his helpers?",
+  "options": [
+   "Because David was the oldest in the house",
+   "Because David's God helped him",
+   "Because the Philistines had run away"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Chronicles 12 and see the men who came with a whole heart to help David."
+ },
+ {
+  "id": "1CH-011",
+  "question": "What did the heads of the sons of Issachar have?",
+  "options": [
+   "Skill with the bow and the sling",
+   "Understanding of the times, to know what Israel ought to do",
+   "Skill in working cedar and stone"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Chronicles 12 and see how each tribe came to David with what it knew how to do."
+ },
+ {
+  "id": "1CH-012",
+  "question": "What happened in Obed-Edom's house while the ark stayed there?",
+  "options": [
+   "The LORD blessed his house and all that he had",
+   "The house was attacked by the Philistines",
+   "The family had to flee from the city"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Chronicles 13 and see that the ark stayed three months in Obed-Edom's house."
+ },
+ {
+  "id": "1CH-013",
+  "question": "What did David perceive when Hiram, king of Tyre, sent him cedar trees and workmen?",
+  "options": [
+   "That Hiram wanted war against him",
+   "That the LORD had established him king over Israel",
+   "That he should live in Tyre"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Chronicles 14 and see that David’s kingdom was highly exalted for the sake of God’s people, Israel.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "1CH-014",
+  "question": "What did David do before he went up against the Philistines?",
+  "options": [
+   "He counted his soldiers",
+   "He inquired of God",
+   "He asked the king of Egypt for help"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Chronicles 14 and see how David inquired of God before each battle."
+ },
+ {
+  "id": "1CH-015",
+  "question": "What sign did God give David to go out to battle?",
+  "options": [
+   "The sound of a trumpet on the mountain",
+   "The sound of marching in the tops of the mulberry trees",
+   "Fire coming down from heaven"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Chronicles 14 and see that God went out before David against the Philistines.",
+  "note": "Option B uses the English verse's words (sound of marching, mulberry trees)."
+ },
+ {
+  "id": "1CH-016",
+  "question": "According to David, who ought to carry God's ark?",
+  "options": [
+   "Any mighty man of Israel",
+   "The sons of the king",
+   "Only the Levites"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Chronicles 15 and see how the ark was brought up to Jerusalem in the right order, with joy."
+ },
+ {
+  "id": "1CH-017",
+  "question": "In David's song, why should we give thanks to the LORD?",
+  "options": [
+   "Because he is good, and his loving kindness endures forever",
+   "Because the king commanded praise",
+   "Because the war was over"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Chronicles 16 and see the song of thanksgiving that David gave to the singers.",
+  "note": "Option A uses 'loving kindness' from the English verse."
+ },
+ {
+  "id": "1CH-018",
+  "question": "According to the LORD's word to David, who would build him a house?",
+  "options": [
+   "One of David's sons, his offspring",
+   "David himself",
+   "The prophet Nathan"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Chronicles 17 and see God's promise to establish David's throne forever."
+ },
+ {
+  "id": "1CH-019",
+  "question": "What question did David ask the LORD after he heard the promise?",
+  "options": [
+   "Why can't I build the house?",
+   "Who am I, LORD God?",
+   "When will I die?"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Chronicles 17 and see the question David asked the LORD after hearing the promise."
+ },
+ {
+  "id": "1CH-020",
+  "question": "How did David reign over all Israel?",
+  "options": [
+   "He ruled only the tribe of Judah",
+   "He left the kingdom in the hands of his captains",
+   "He executed justice and righteousness for all his people"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Chronicles 18 and see that the LORD gave David victory wherever he went."
+ },
+ {
+  "id": "1CH-021",
+  "question": "Why did David want to show kindness to Hanun the son of Nahash?",
+  "options": [
+   "Because Hanun's father had shown kindness to him",
+   "Because Hanun paid him tribute",
+   "Because Hanun was his relative"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Chronicles 19 and see how David sent messengers to comfort Hanun."
+ },
+ {
+  "id": "1CH-022",
+  "question": "Why did David prefer to fall into the LORD's hand?",
+  "options": [
+   "Because it would end sooner",
+   "Because Gad told him to choose that",
+   "Because his mercies are very great"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Chronicles 21 and see how David admitted his sin and trusted in God's mercy."
+ },
+ {
+  "id": "1CH-023",
+  "question": "Why did David not accept Ornan's threshing floor for free?",
+  "options": [
+   "So as not to offer a burnt offering that costs nothing",
+   "Because the threshing floor was too small",
+   "Because Ornan asked for too much gold"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Chronicles 21 and see that David paid the full price and the LORD answered with fire from heaven."
+ },
+ {
+  "id": "1CH-024",
+  "question": "Why did David prepare materials in abundance for the LORD's house?",
+  "options": [
+   "Because Solomon did not want to build",
+   "Because Solomon was still young and tender",
+   "Because the people asked the king for it"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Chronicles 22 and see how David prepared everything and encouraged Solomon."
+ },
+ {
+  "id": "1CH-025",
+  "question": "When were the Levites to stand to thank and praise the LORD?",
+  "options": [
+   "Only on feast days",
+   "Every morning, and likewise in the evening",
+   "Only once a year"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Chronicles 23 and see how David organized the service of the Levites."
+ },
+ {
+  "id": "1CH-026",
+  "question": "Who cast lots for their offices among the singers?",
+  "options": [
+   "The small as well as the great, the teacher as well as the student",
+   "Only the oldest teachers",
+   "Only the sons of Asaph"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Chronicles 25 and see how Asaph, Heman and Jeduthun served with harps and lyres.",
+  "note": "Option A follows the English verse (small as well as the great, teacher as well as the student)."
+ },
+ {
+  "id": "1CH-027",
+  "question": "Why did David not count those twenty years old and under?",
+  "options": [
+   "Because they were few",
+   "Because they did not go to war",
+   "Because the LORD had said he would increase Israel like the stars of the sky"
+  ],
+  "correct": "C",
+  "lesson": "Read 1 Chronicles 27 and see how the divisions and the king's officers were organized."
+ },
+ {
+  "id": "1CH-028",
+  "question": "What did David tell Solomon about seeking God?",
+  "options": [
+   "If you seek him, he will be found by you",
+   "Seek him only when there is war",
+   "The priests will seek him for you"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Chronicles 28 and see David's advice to Solomon: know God and serve him."
+ },
+ {
+  "id": "1CH-029",
+  "question": "In David's prayer, where does everything the people gave to the LORD come from?",
+  "options": [
+   "From the spoils of war",
+   "All things come from the LORD, and we have given him of his own",
+   "From Hiram's treasures"
+  ],
+  "correct": "B",
+  "lesson": "Read 1 Chronicles 29 and see that the people gave to the LORD willingly and with joy.",
+  "note": "Option B follows the English verse (all things come from you, and we have given you of your own)."
+ },
+ {
+  "id": "1CH-030",
+  "question": "Who reigned in David's place?",
+  "options": [
+   "Solomon",
+   "Absalom",
+   "Saul"
+  ],
+  "correct": "A",
+  "lesson": "Read 1 Chronicles 29 and see that Solomon, David's son, reigned in his place."
+ }
 ]

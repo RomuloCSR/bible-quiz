@@ -260,7 +260,7 @@ def pagina_inicio(livros, total):
         + '<main id="conteudo" tabindex="-1">\n'
         + '<section id="telaInicio" class="tela" aria-labelledby="tituloInicio">\n'
         + '<h1 id="tituloInicio" class="titulo-grande">Bible Quiz</h1>\n'
-        + '<p class="explica">Random questions, 3 answers and one is right. If in doubt, tap the hint and read the verse.</p>\n'
+        + '<p class="explica">Answer random questions. Each has three choices, and one is correct. If you are unsure, tap the hint and read the verse.</p>\n'
         + SEM_JS
         + '<div class="modos">\n'
         + f'<a class="modo" href="#quiz/geral"><span class="modo-nome">General</span><span class="modo-sub">Whole Bible · {plural(total, "question", "questions")}</span></a>\n'
@@ -270,7 +270,7 @@ def pagina_inicio(livros, total):
         + "</div>\n" + INDICAR
         + '<section class="bloco" aria-labelledby="t-passatempo">\n'
         + '<h2 id="t-passatempo">Bible Quiz: Wisdom and Knowledge</h2>\n'
-        + f"<p>There are {milhar(total)} questions from the 66 books of the Bible, to grow in knowledge and to encourage reading. "
+        + f"<p>The {milhar(total)} questions from the Bible’s 66 books help you grow in knowledge and encourage Bible reading. "
         + f"The verses come from the {WEB_INFO}.</p>\n"
         + "<p>Each question has 3 answers and one is right. After you answer, you see the verse and a lesson. "
         + "Your progress is saved only on this device.</p>\n"

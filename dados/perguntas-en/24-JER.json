@@ -1,32 +1,342 @@
 [
- {"id": "JER-001", "question": "From what place was Jeremiah, the son of Hilkiah?", "options": ["From Anathoth, in the land of Benjamin", "From Bethlehem, in the land of Judah", "From Shiloh, in the land of Ephraim"], "correct": "A", "lesson": "Read Jeremiah 1 and see how the book of the prophet begins."},
- {"id": "JER-002", "question": "According to Jeremiah 1:5, when did the LORD know Jeremiah?", "options": ["When he turned thirty", "When he entered the temple", "Before he formed him in the womb"], "correct": "C", "lesson": "Read Jeremiah 1 and see the calling of the prophet."},
- {"id": "JER-003", "question": "What did Jeremiah say when the LORD called him?", "options": ["That he was very old", "That he did not know how to speak, because he was a boy", "That he was afraid of the king"], "correct": "B", "lesson": "Read Jeremiah 1 and see the LORD's answer to Jeremiah.", "note": "The English verse says 'child'; the question says 'a boy' (the word child is not allowed)."},
- {"id": "JER-004", "question": "What branch did Jeremiah see when the LORD asked what he saw?", "options": ["A branch of an almond tree", "A branch of an olive tree", "A branch of a cedar tree"], "correct": "A", "lesson": "Read Jeremiah 1 and see what the LORD said about his word."},
- {"id": "JER-005", "question": "What two evils did the people commit, according to Jeremiah 2:13?", "options": ["They forsook the spring of living waters and cut out broken cisterns", "They sold their lands and bought horses", "They fled to Egypt and forgot the Sabbath"], "correct": "A", "lesson": "Read Jeremiah 2 and see how the LORD reminds the people of his love."},
- {"id": "JER-006", "question": "According to Jeremiah 6:16, what does the LORD say to ask for?", "options": ["The old paths, where the good way is", "The shortest way to Babylon", "The customs of the other nations"], "correct": "A", "lesson": "Read Jeremiah 6 and see the rest promised to those who walk in the good way."},
- {"id": "JER-007", "question": "According to Jeremiah 9:24, in what should the one who glories glory?", "options": ["In his wisdom", "In his riches", "In understanding and knowing the LORD"], "correct": "C", "lesson": "Read Jeremiah 9 and see the things in which the LORD delights."},
- {"id": "JER-008", "question": "What did the LORD tell Jeremiah to buy and put on his waist?", "options": ["A wool cloak", "A linen belt", "A sackcloth"], "correct": "B", "lesson": "Read Jeremiah 13 and see what happened to the linen belt.", "note": "'Lombos' changed to 'waist' and 'cinto de linho' to 'linen belt' as in the English verse."},
- {"id": "JER-009", "question": "What does Jeremiah 13:23 ask about the Ethiopian and the leopard?", "options": ["Which of the two runs faster", "Where the two live", "Can the Ethiopian change his skin, or the leopard his spots"], "correct": "C", "lesson": "Read Jeremiah 13 and see what the text says about those who are accustomed to do evil."},
- {"id": "JER-010", "question": "What were the LORD's words to Jeremiah when he found them?", "options": ["A burden and a sorrow", "A joy and the rejoicing of his heart", "A reason for fear"], "correct": "B", "lesson": "Read Jeremiah 15 and see how Jeremiah spoke with the LORD."},
- {"id": "JER-011", "question": "To what is the man who trusts in the LORD compared?", "options": ["A tree planted by the waters", "A house built on sand", "Chaff blown by the wind"], "correct": "A", "lesson": "Read Jeremiah 17 and see the difference between trusting in man and trusting in the LORD."},
- {"id": "JER-012", "question": "According to Jeremiah 17:10, who tries the heart?", "options": ["The priest", "The LORD", "Man himself"], "correct": "B", "lesson": "Read Jeremiah 17 and see what the text says about the heart of man.", "note": "'Esquadrinha o coracao' changed to 'tries the heart' as in the English verse."},
- {"id": "JER-013", "question": "At the potter's house, what did he do when the clay vessel was marred in his hand?", "options": ["He threw the clay away", "He made it again into another vessel", "He sold the clay to someone else"], "correct": "B", "lesson": "Read Jeremiah 18 and see what the LORD taught at the potter's house."},
- {"id": "JER-014", "question": "When Jeremiah wanted to speak no more in the LORD's name, what did he feel in his heart?", "options": ["Great relief", "A wish to sleep", "A burning fire shut up in his bones"], "correct": "C", "lesson": "Read Jeremiah 20 and see what Jeremiah felt when he spoke the LORD's word."},
- {"id": "JER-015", "question": "To what does the LORD compare his word in Jeremiah 23:29?", "options": ["The morning dew", "Fire, and a hammer that breaks the rock in pieces", "The sand of the sea"], "correct": "B", "lesson": "Read Jeremiah 23 and see the difference between a dream and the LORD's word."},
- {"id": "JER-016", "question": "What did the LORD show Jeremiah set before the temple?", "options": ["Two branches of almond", "Two clay vessels", "Two baskets of figs"], "correct": "C", "lesson": "Read Jeremiah 24 and see what the LORD said about the good figs and the bad figs."},
- {"id": "JER-017", "question": "According to Jeremiah 25:11, for how many years would these nations serve the king of Babylon?", "options": ["Forty years", "Seventy years", "Seven years"], "correct": "B", "lesson": "Read Jeremiah 25 and see the time of captivity announced by the prophet."},
- {"id": "JER-018", "question": "What did the prophet Hananiah do with the bar on Jeremiah's neck?", "options": ["He put another one like it on himself", "He took it and broke it", "He took it to the king"], "correct": "B", "lesson": "Read Jeremiah 28 and see what the LORD said about the yokes of wood and of iron.", "note": "'Jugo' changed to 'bar' as in the English verse."},
- {"id": "JER-019", "question": "What did the LORD tell the captives to do for the city where they were carried away?", "options": ["Flee from it as soon as possible", "Not speak with its people", "Seek the peace of the city and pray for it"], "correct": "C", "lesson": "Read Jeremiah 29 and see Jeremiah's letter to the captives in Babylon."},
- {"id": "JER-020", "question": "What thoughts does the LORD say he has toward his people?", "options": ["Thoughts of peace, and not of evil", "Thoughts of anger forever", "Thoughts of forgetting"], "correct": "A", "lesson": "Read Jeremiah 29 and see the LORD's promises to the captives."},
- {"id": "JER-021", "question": "According to Jeremiah 29:13, when would the people find the LORD?", "options": ["When they returned to the temple", "When they searched for him with all their heart", "When they offered many sacrifices"], "correct": "B", "lesson": "Read Jeremiah 29 and see how to seek the LORD."},
- {"id": "JER-022", "question": "According to Jeremiah 31:3, with what kind of love does the LORD say he has loved?", "options": ["A love of a few days", "An everlasting love", "A love only for the righteous"], "correct": "B", "lesson": "Read Jeremiah 31 and see how the LORD speaks to his people."},
- {"id": "JER-023", "question": "In the covenant of Jeremiah 31:33, where does the LORD say he will write his law?", "options": ["On tablets of stone", "On the gates of the city", "On their heart"], "correct": "C", "lesson": "Read Jeremiah 31 and see the covenant the LORD promises to make."},
- {"id": "JER-024", "question": "For how much did Jeremiah buy the field of Hanamel in Anathoth?", "options": ["Thirty shekels of silver", "One hundred shekels of gold", "Seventeen shekels of silver"], "correct": "C", "lesson": "Read Jeremiah 32 and see why Jeremiah bought a field while the city was under siege.", "note": "'Heranca' changed to 'field' as in the English verse."},
- {"id": "JER-025", "question": "What does the LORD promise to the one who calls to him, in Jeremiah 33:3?", "options": ["To answer and show great and difficult things", "To stay silent until the end", "To send only punishment"], "correct": "A", "lesson": "Read Jeremiah 33 and see the promises for Jerusalem.", "note": "'Coisas grandes e firmes' changed to 'great and difficult things' as in the English verse."},
- {"id": "JER-026", "question": "Why did the Rechabites drink no wine?", "options": ["Because there was no wine in the land", "Because the king forbade it", "Because Jonadab the son of Rechab commanded them"], "correct": "C", "lesson": "Read Jeremiah 35 and see what the LORD said about the obedience of the Rechabites."},
- {"id": "JER-027", "question": "Who wrote the LORD's words from the mouth of Jeremiah on the scroll of a book?", "options": ["Baruch the son of Neriah", "Hananiah the prophet", "Pashhur the priest"], "correct": "A", "lesson": "Read Jeremiah 36 and see what happened to the scroll written by Baruch."},
- {"id": "JER-028", "question": "What was in the dungeon where they threw Jeremiah?", "options": ["Mire, and no water", "Water up to the neck", "Bread and water"], "correct": "A", "lesson": "Read Jeremiah 38 and see how Jeremiah was taken out of the dungeon."},
- {"id": "JER-029", "question": "Who, in the king's house, heard that they had put Jeremiah in the dungeon?", "options": ["Ebedmelech the Ethiopian", "Baruch the scribe", "Hananiah the prophet"], "correct": "A", "lesson": "Read Jeremiah 38 and see what Ebedmelech did for Jeremiah.", "note": "Name written 'Ebedmelech' as in the English verse."},
- {"id": "JER-030", "question": "At the end of the book, who released Jehoiachin, king of Judah, from prison?", "options": ["Cyrus, king of Persia", "Pharaoh, king of Egypt", "Evilmerodach, king of Babylon"], "correct": "C", "lesson": "Read Jeremiah 52 and see how the book ends.", "note": "Names written 'Jehoiachin' and 'Evilmerodach' as in the English verse."}
+ {
+  "id": "JER-001",
+  "question": "From what place was Jeremiah, the son of Hilkiah?",
+  "options": [
+   "From Anathoth, in the land of Benjamin",
+   "From Bethlehem, in the land of Judah",
+   "From Shiloh, in the land of Ephraim"
+  ],
+  "correct": "A",
+  "lesson": "Read Jeremiah 1 and see how the book of the prophet begins."
+ },
+ {
+  "id": "JER-002",
+  "question": "According to Jeremiah 1:5, when did the LORD know Jeremiah?",
+  "options": [
+   "When he turned thirty",
+   "When he entered the temple",
+   "Before he formed him in the womb"
+  ],
+  "correct": "C",
+  "lesson": "Read Jeremiah 1 and see the calling of the prophet."
+ },
+ {
+  "id": "JER-003",
+  "question": "What did Jeremiah say when the LORD called him?",
+  "options": [
+   "That he was very old",
+   "That he did not know how to speak, because he was a boy",
+   "That he was afraid of the king"
+  ],
+  "correct": "B",
+  "lesson": "Read Jeremiah 1 and see the LORD's answer to Jeremiah.",
+  "note": "The English verse says 'child'; the question says 'a boy' (the word child is not allowed)."
+ },
+ {
+  "id": "JER-004",
+  "question": "What branch did Jeremiah see when the LORD asked what he saw?",
+  "options": [
+   "A branch of an almond tree",
+   "A branch of an olive tree",
+   "A branch of a cedar tree"
+  ],
+  "correct": "A",
+  "lesson": "Read Jeremiah 1 and see what the LORD said about his word."
+ },
+ {
+  "id": "JER-005",
+  "question": "What two evils did the people commit, according to Jeremiah 2:13?",
+  "options": [
+   "They forsook the spring of living waters and cut out broken cisterns",
+   "They sold their lands and bought horses",
+   "They fled to Egypt and forgot the Sabbath"
+  ],
+  "correct": "A",
+  "lesson": "Read Jeremiah 2 and see how the LORD reminds the people of his love."
+ },
+ {
+  "id": "JER-006",
+  "question": "According to Jeremiah 6:16, what does the LORD say to ask for?",
+  "options": [
+   "The old paths, where the good way is",
+   "The shortest way to Babylon",
+   "The customs of the other nations"
+  ],
+  "correct": "A",
+  "lesson": "Read Jeremiah 6 and see the rest promised to those who walk in the good way."
+ },
+ {
+  "id": "JER-007",
+  "question": "According to Jeremiah 9:24, in what should the one who glories glory?",
+  "options": [
+   "In his wisdom",
+   "In his riches",
+   "In understanding and knowing the LORD"
+  ],
+  "correct": "C",
+  "lesson": "Read Jeremiah 9 and see the things in which the LORD delights."
+ },
+ {
+  "id": "JER-008",
+  "question": "What did the LORD tell Jeremiah to buy and put on his waist?",
+  "options": [
+   "A wool cloak",
+   "A linen belt",
+   "A sackcloth garment"
+  ],
+  "correct": "B",
+  "lesson": "Read Jeremiah 13 and see what happened to the linen belt.",
+  "note": "'Lombos' changed to 'waist' and 'cinto de linho' to 'linen belt' as in the English verse. | GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "JER-009",
+  "question": "What does Jeremiah 13:23 ask about the Ethiopian and the leopard?",
+  "options": [
+   "Which of the two runs faster",
+   "Where the two live",
+   "Can the Ethiopian change his skin, or the leopard his spots"
+  ],
+  "correct": "C",
+  "lesson": "Read Jeremiah 13 and see what the text says about those who are accustomed to do evil."
+ },
+ {
+  "id": "JER-010",
+  "question": "What were the LORD's words to Jeremiah when he found them?",
+  "options": [
+   "A burden and a sorrow",
+   "A joy and the rejoicing of his heart",
+   "A reason for fear"
+  ],
+  "correct": "B",
+  "lesson": "Read Jeremiah 15 and see how Jeremiah spoke with the LORD."
+ },
+ {
+  "id": "JER-011",
+  "question": "To what is the man who trusts in the LORD compared?",
+  "options": [
+   "A tree planted by the waters",
+   "A house built on sand",
+   "Chaff blown by the wind"
+  ],
+  "correct": "A",
+  "lesson": "Read Jeremiah 17 and see the difference between trusting in man and trusting in the LORD."
+ },
+ {
+  "id": "JER-012",
+  "question": "According to Jeremiah 17:10, who tries the heart?",
+  "options": [
+   "The priest",
+   "The LORD",
+   "Man himself"
+  ],
+  "correct": "B",
+  "lesson": "Read Jeremiah 17 and see what the text says about the heart of man.",
+  "note": "'Esquadrinha o coracao' changed to 'tries the heart' as in the English verse."
+ },
+ {
+  "id": "JER-013",
+  "question": "At the potter's house, what did he do when the clay vessel was marred in his hand?",
+  "options": [
+   "He threw the clay away",
+   "He made it again into another vessel",
+   "He sold the clay to someone else"
+  ],
+  "correct": "B",
+  "lesson": "Read Jeremiah 18 and see what the LORD taught at the potter's house."
+ },
+ {
+  "id": "JER-014",
+  "question": "When Jeremiah wanted to speak no more in the LORD's name, what did he feel in his heart?",
+  "options": [
+   "Great relief",
+   "A wish to sleep",
+   "A burning fire shut up in his bones"
+  ],
+  "correct": "C",
+  "lesson": "Read Jeremiah 20 and see what Jeremiah felt when he spoke the LORD's word."
+ },
+ {
+  "id": "JER-015",
+  "question": "To what does the LORD compare his word in Jeremiah 23:29?",
+  "options": [
+   "The morning dew",
+   "Fire, and a hammer that breaks the rock in pieces",
+   "The sand of the sea"
+  ],
+  "correct": "B",
+  "lesson": "Read Jeremiah 23 and see the difference between a dream and the LORD's word."
+ },
+ {
+  "id": "JER-016",
+  "question": "What did the LORD show Jeremiah set before the temple?",
+  "options": [
+   "Two almond branches",
+   "Two clay vessels",
+   "Two baskets of figs"
+  ],
+  "correct": "C",
+  "lesson": "Read Jeremiah 24 and see what the LORD said about the good figs and the bad figs.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "JER-017",
+  "question": "According to Jeremiah 25:11, for how many years would these nations serve the king of Babylon?",
+  "options": [
+   "Forty years",
+   "Seventy years",
+   "Seven years"
+  ],
+  "correct": "B",
+  "lesson": "Read Jeremiah 25 and see the time of captivity announced by the prophet."
+ },
+ {
+  "id": "JER-018",
+  "question": "What did the prophet Hananiah do with the bar on Jeremiah's neck?",
+  "options": [
+   "He put another one like it on himself",
+   "He took it and broke it",
+   "He took it to the king"
+  ],
+  "correct": "B",
+  "lesson": "Read Jeremiah 28 and see what the LORD said about the bars of wood and of iron.",
+  "note": "'Jugo' changed to 'bar' as in the English verse. | GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "JER-019",
+  "question": "What did the LORD tell the captives to do for the city where they were carried away?",
+  "options": [
+   "Flee from it as soon as possible",
+   "Not speak with its people",
+   "Seek the peace of the city and pray for it"
+  ],
+  "correct": "C",
+  "lesson": "Read Jeremiah 29 and see Jeremiah's letter to the captives in Babylon."
+ },
+ {
+  "id": "JER-020",
+  "question": "What thoughts does the LORD say he has toward his people?",
+  "options": [
+   "Thoughts of peace, and not of evil",
+   "Thoughts of anger forever",
+   "Thoughts of forgetting"
+  ],
+  "correct": "A",
+  "lesson": "Read Jeremiah 29 and see the LORD's promises to the captives."
+ },
+ {
+  "id": "JER-021",
+  "question": "According to Jeremiah 29:13, when would the people find the LORD?",
+  "options": [
+   "When they returned to the temple",
+   "When they searched for him with all their heart",
+   "When they offered many sacrifices"
+  ],
+  "correct": "B",
+  "lesson": "Read Jeremiah 29 and see how to seek the LORD."
+ },
+ {
+  "id": "JER-022",
+  "question": "According to Jeremiah 31:3, with what kind of love does the LORD say he has loved his people?",
+  "options": [
+   "A love of a few days",
+   "An everlasting love",
+   "A love only for the righteous"
+  ],
+  "correct": "B",
+  "lesson": "Read Jeremiah 31 and see how the LORD speaks to his people.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "JER-023",
+  "question": "In the covenant of Jeremiah 31:33, where does the LORD say he will write his law?",
+  "options": [
+   "On tablets of stone",
+   "On the gates of the city",
+   "On their heart"
+  ],
+  "correct": "C",
+  "lesson": "Read Jeremiah 31 and see the covenant the LORD promises to make."
+ },
+ {
+  "id": "JER-024",
+  "question": "For how much did Jeremiah buy the field of Hanamel in Anathoth?",
+  "options": [
+   "Thirty shekels of silver",
+   "One hundred shekels of gold",
+   "Seventeen shekels of silver"
+  ],
+  "correct": "C",
+  "lesson": "Read Jeremiah 32 and see why Jeremiah bought a field while the city was under siege.",
+  "note": "'Heranca' changed to 'field' as in the English verse."
+ },
+ {
+  "id": "JER-025",
+  "question": "What does the LORD promise to the one who calls to him, in Jeremiah 33:3?",
+  "options": [
+   "To answer and show great and difficult things",
+   "To stay silent until the end",
+   "To send only punishment"
+  ],
+  "correct": "A",
+  "lesson": "Read Jeremiah 33 and see the promises for Jerusalem.",
+  "note": "'Coisas grandes e firmes' changed to 'great and difficult things' as in the English verse."
+ },
+ {
+  "id": "JER-026",
+  "question": "Why did the Rechabites drink no wine?",
+  "options": [
+   "Because there was no wine in the land",
+   "Because the king forbade it",
+   "Because Jonadab the son of Rechab commanded them"
+  ],
+  "correct": "C",
+  "lesson": "Read Jeremiah 35 and see what the LORD said about the obedience of the Rechabites."
+ },
+ {
+  "id": "JER-027",
+  "question": "Who wrote the LORD's words from the mouth of Jeremiah on the scroll of a book?",
+  "options": [
+   "Baruch the son of Neriah",
+   "Hananiah the prophet",
+   "Pashhur the priest"
+  ],
+  "correct": "A",
+  "lesson": "Read Jeremiah 36 and see what happened to the scroll written by Baruch."
+ },
+ {
+  "id": "JER-028",
+  "question": "What was in the dungeon where they threw Jeremiah?",
+  "options": [
+   "Mire, and no water",
+   "Water up to the neck",
+   "Bread and water"
+  ],
+  "correct": "A",
+  "lesson": "Read Jeremiah 38 and see how Jeremiah was taken out of the dungeon."
+ },
+ {
+  "id": "JER-029",
+  "question": "Who, in the king's house, heard that they had put Jeremiah in the dungeon?",
+  "options": [
+   "Ebedmelech the Ethiopian",
+   "Baruch the scribe",
+   "Hananiah the prophet"
+  ],
+  "correct": "A",
+  "lesson": "Read Jeremiah 38 and see what Ebedmelech did for Jeremiah.",
+  "note": "Name written 'Ebedmelech' as in the English verse."
+ },
+ {
+  "id": "JER-030",
+  "question": "At the end of the book, who released Jehoiachin, king of Judah, from prison?",
+  "options": [
+   "Cyrus, king of Persia",
+   "Pharaoh, king of Egypt",
+   "Evilmerodach, king of Babylon"
+  ],
+  "correct": "C",
+  "lesson": "Read Jeremiah 52 and see how the book ends.",
+  "note": "Names written 'Jehoiachin' and 'Evilmerodach' as in the English verse."
+ }
 ]

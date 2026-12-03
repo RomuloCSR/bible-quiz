@@ -1,32 +1,341 @@
 [
- {"id": "JOB-001", "question": "How does the text describe Job, a man of the land of Uz?", "options": ["Rich, but without the fear of God", "A powerful king of Edom", "Blameless and upright, one who feared God and turned away from evil"], "correct": "C", "lesson": "Read Job 1 and see who Job was before his trials.", "note": "PT 'sincero' -> 'blameless' as in the English verse."},
- {"id": "JOB-002", "question": "What did Job do after the days of feasting of his sons?", "options": ["He divided his goods among them", "He offered burnt offerings for them", "He sent them far away"], "correct": "B", "lesson": "Read Job 1 and see that Job did this continually."},
- {"id": "JOB-003", "question": "What question did Satan ask the LORD about Job?", "options": ["Why is Job so poor?", "Does Job fear God for nothing?", "Where is Job now?"], "correct": "B", "lesson": "Read Job 1 and see what the text tells before Job lost everything."},
- {"id": "JOB-004", "question": "According to Job 1:3, how great was Job compared to all the people of the east?", "options": ["The greatest of all", "Younger than all", "Less known than all"], "correct": "A", "lesson": "Read Job 1 and see that Job was the greatest of all the people of the east.", "note": "Verse says 'children of the east'; written 'people of the east' (forbidden word)."},
- {"id": "JOB-005", "question": "What does the text say about Job in all this?", "options": ["He didn't sin, nor charge God with wrongdoing", "He sinned against God in anger", "He fled from the land of Uz"], "correct": "A", "lesson": "Read Job 1 and see Job's response to his losses.", "note": "PT 'atribuiu a Deus falta' -> 'charge God with wrongdoing' as in the English verse."},
- {"id": "JOB-006", "question": "Where did Satan say he had come from?", "options": ["From going back and forth on the earth, and from walking up and down in it", "From Egypt", "From the land of Uz"], "correct": "A", "lesson": "Read Job 2 and see Satan's answer when the LORD asked where he had come from."},
- {"id": "JOB-007", "question": "Why did Job's three friends come?", "options": ["To collect debts", "To take his goods", "To sympathize with him and to comfort him"], "correct": "C", "lesson": "Read Job 2 and see who Eliphaz, Bildad, and Zophar were."},
- {"id": "JOB-008", "question": "How long did the friends sit with Job without saying a word?", "options": ["One day", "Seven days and seven nights", "Forty days"], "correct": "B", "lesson": "Read Job 2 and see that they saw his grief was very great."},
- {"id": "JOB-009", "question": "To what does Job compare his days?", "options": ["A weaver's shuttle", "A strong tower", "A wide river"], "correct": "A", "lesson": "Read Job 7 and see Job's complaint about the shortness of life."},
- {"id": "JOB-010", "question": "To whom did Job say he would speak?", "options": ["The Almighty", "The king", "The Sabeans"], "correct": "A", "lesson": "Read Job 13 and see that Job said he would speak to the Almighty."},
- {"id": "JOB-011", "question": "How does Job describe man, who is born of a woman?", "options": ["Strong as a lion", "Rich in days and peace", "Of few days and full of trouble"], "correct": "C", "lesson": "Read Job 14 and see Job's words about the life of man.", "note": "PT 'inquietação' -> 'trouble' as in the English verse."},
- {"id": "JOB-012", "question": "What did Job call the friends who spoke to him?", "options": ["True wise men", "Faithful brothers", "Miserable comforters"], "correct": "C", "lesson": "Read Job 16 and see Job's answer to his friends."},
- {"id": "JOB-013", "question": "What does Job say he knows about his Redeemer?", "options": ["That he is yet to be born", "That he lives", "That he has forgotten him"], "correct": "B", "lesson": "Read Job 19 and see Job's hope in the midst of being abandoned."},
- {"id": "JOB-014", "question": "What does Job say will happen when God has tried him?", "options": ["He will be forgotten", "He will come out like gold", "He will become richer"], "correct": "B", "lesson": "Read Job 23 and see that Job kept the words of God's mouth."},
- {"id": "JOB-015", "question": "According to Job 26:7, on what does God hang the earth?", "options": ["On pillars of stone", "On nothing", "On the waters of the sea"], "correct": "B", "lesson": "Read Job 26 and see how Job speaks of the power of God."},
- {"id": "JOB-016", "question": "Can wisdom be gotten for gold or silver?", "options": ["Yes, for a great deal of gold", "No, it can't be gotten for gold", "Yes, but only for heavy silver"], "correct": "B", "lesson": "Read Job 28 and see where wisdom is found."},
- {"id": "JOB-017", "question": "What did God say to man that wisdom is?", "options": ["The fear of the Lord", "Great riches", "Having many years"], "correct": "A", "lesson": "Read Job 28 and see that to depart from evil is understanding."},
- {"id": "JOB-018", "question": "How does Job describe the help he gave to others?", "options": ["I was king over many peoples", "I was eyes to the blind and feet to the lame", "I was a judge of princes"], "correct": "B", "lesson": "Read Job 29 and see how Job helped the orphan and the widow."},
- {"id": "JOB-019", "question": "What did Job do for the foreigner and the traveler?", "options": ["He sent them away", "He charged them for lodging", "He opened his doors to the traveler"], "correct": "C", "lesson": "Read Job 31 and see how Job defends his integrity.", "note": "Option C uses 'traveler' as in the verse; the foreigner has not camped in the street."},
- {"id": "JOB-020", "question": "Why did Elihu wait to speak to Job?", "options": ["Because he was sick", "Because the others were older than he", "Because he arrived after everyone"], "correct": "B", "lesson": "Read Job 32 and see why Elihu's anger was kindled."},
- {"id": "JOB-021", "question": "What does Elihu say about God in Job 36:5?", "options": ["God is far from men", "God is mighty, and doesn't despise anyone", "God only listens to kings"], "correct": "B", "lesson": "Read Job 36 and see that God does not take his eyes from the righteous.", "note": "PT 'mui grande' -> 'mighty' as in the English verse."},
- {"id": "JOB-022", "question": "What does Elihu ask Job to consider?", "options": ["The wondrous works of God", "The riches he lost", "The mistakes of his friends"], "correct": "A", "lesson": "Read Job 37 and see the snow, the thunder, and the clouds that Elihu describes."},
- {"id": "JOB-023", "question": "From where did the LORD answer Job?", "options": ["Out of the whirlwind", "From a burning bush", "From a dream at night"], "correct": "A", "lesson": "Read Job 38 and see the questions the LORD asked Job."},
- {"id": "JOB-024", "question": "What question did the LORD ask Job about the foundations of the earth?", "options": ["Where were you when I laid the foundations of the earth?", "Who taught you to build?", "How many days did the earth take?"], "correct": "A", "lesson": "Read Job 38 and see the sea, the light, and the rain in the LORD's questions."},
- {"id": "JOB-025", "question": "According to Job 38:7, what did the morning stars do when the earth was founded?", "options": ["They wept in silence", "They sang together", "They fell from the sky"], "correct": "B", "lesson": "Read Job 38 and see how the LORD speaks of creation."},
- {"id": "JOB-026", "question": "Which bird does the LORD mention when asking who provides its food?", "options": ["The dove", "The raven", "The eagle"], "correct": "B", "lesson": "Read Job 38 and see that God provides for the raven and its young ones."},
- {"id": "JOB-027", "question": "What did Job do with his hand after the LORD spoke?", "options": ["He laid his hand on his mouth", "He raised his hand against his friends", "He wrote in a book"], "correct": "A", "lesson": "Read Job 40 and see that Job said, \"I am of small account.\"", "note": "PT 'vil' -> 'of small account' as in the English verse."},
- {"id": "JOB-028", "question": "What did Job say to the LORD near the end of the book?", "options": ["Now I know more than my friends", "I will never speak to you again", "I had heard of you by the hearing of the ear, but now my eye sees you"], "correct": "C", "lesson": "Read Job 42 and see that Job acknowledged that God can do all things."},
- {"id": "JOB-029", "question": "When did the LORD restore Job's prosperity?", "options": ["When he prayed for his friends", "When he offered gold", "When his friends went away"], "correct": "A", "lesson": "Read Job 42 and see that the LORD gave Job twice as much.", "note": "PT 'virou o cativeiro' -> 'restored Job's prosperity' as in the English verse."},
- {"id": "JOB-030", "question": "How long did Job live after this?", "options": ["Seventy years", "Three hundred years", "One hundred forty years"], "correct": "C", "lesson": "Read Job 42 and see that Job died old and full of days."}
+ {
+  "id": "JOB-001",
+  "question": "How does the text describe Job, a man of the land of Uz?",
+  "options": [
+   "Rich, but without the fear of God",
+   "A powerful king of Edom",
+   "Blameless and upright, one who feared God and turned away from evil"
+  ],
+  "correct": "C",
+  "lesson": "Read Job 1 and see who Job was before his trials.",
+  "note": "PT 'sincero' -> 'blameless' as in the English verse."
+ },
+ {
+  "id": "JOB-002",
+  "question": "What did Job do after the days of feasting of his sons?",
+  "options": [
+   "He divided his goods among them",
+   "He offered burnt offerings for them",
+   "He sent them far away"
+  ],
+  "correct": "B",
+  "lesson": "Read Job 1 and see that Job did this continually."
+ },
+ {
+  "id": "JOB-003",
+  "question": "What question did Satan ask the LORD about Job?",
+  "options": [
+   "Why is Job so poor?",
+   "Does Job fear God for nothing?",
+   "Where is Job now?"
+  ],
+  "correct": "B",
+  "lesson": "Read Job 1 and see what the text tells before Job lost everything."
+ },
+ {
+  "id": "JOB-004",
+  "question": "According to Job 1:3, how great was Job compared to all the people of the east?",
+  "options": [
+   "The greatest of all",
+   "Younger than all",
+   "Less known than all"
+  ],
+  "correct": "A",
+  "lesson": "Read Job 1 and see that Job was the greatest of all the people of the east.",
+  "note": "Verse says 'children of the east'; written 'people of the east' (forbidden word)."
+ },
+ {
+  "id": "JOB-005",
+  "question": "What does the text say about Job in all this?",
+  "options": [
+   "He didn't sin, nor charge God with wrongdoing",
+   "He sinned against God in anger",
+   "He fled from the land of Uz"
+  ],
+  "correct": "A",
+  "lesson": "Read Job 1 and see Job's response to his losses.",
+  "note": "PT 'atribuiu a Deus falta' -> 'charge God with wrongdoing' as in the English verse."
+ },
+ {
+  "id": "JOB-006",
+  "question": "Where did Satan say he had come from?",
+  "options": [
+   "From going back and forth on the earth, and from walking up and down in it",
+   "From Egypt",
+   "From the land of Uz"
+  ],
+  "correct": "A",
+  "lesson": "Read Job 2 and see Satan's answer when the LORD asked where he had come from."
+ },
+ {
+  "id": "JOB-007",
+  "question": "Why did Job's three friends come?",
+  "options": [
+   "To collect debts",
+   "To take his goods",
+   "To sympathize with him and to comfort him"
+  ],
+  "correct": "C",
+  "lesson": "Read Job 2 and see who Eliphaz, Bildad, and Zophar were."
+ },
+ {
+  "id": "JOB-008",
+  "question": "How long did the friends sit with Job without saying a word?",
+  "options": [
+   "One day",
+   "Seven days and seven nights",
+   "Forty days"
+  ],
+  "correct": "B",
+  "lesson": "Read Job 2 and see that they saw his grief was very great."
+ },
+ {
+  "id": "JOB-009",
+  "question": "To what does Job compare his days?",
+  "options": [
+   "A weaver's shuttle",
+   "A strong tower",
+   "A wide river"
+  ],
+  "correct": "A",
+  "lesson": "Read Job 7 and see Job's complaint about the shortness of life."
+ },
+ {
+  "id": "JOB-010",
+  "question": "To whom did Job say he would speak?",
+  "options": [
+   "The Almighty",
+   "The king",
+   "The Sabeans"
+  ],
+  "correct": "A",
+  "lesson": "Read Job 13 and see that Job said he would speak to the Almighty."
+ },
+ {
+  "id": "JOB-011",
+  "question": "How does Job describe man, who is born of a woman?",
+  "options": [
+   "Strong as a lion",
+   "Rich in days and peace",
+   "Of few days and full of trouble"
+  ],
+  "correct": "C",
+  "lesson": "Read Job 14 and see Job's words about the life of man.",
+  "note": "PT 'inquietação' -> 'trouble' as in the English verse."
+ },
+ {
+  "id": "JOB-012",
+  "question": "What did Job call the friends who spoke to him?",
+  "options": [
+   "True wise men",
+   "Faithful brothers",
+   "Miserable comforters"
+  ],
+  "correct": "C",
+  "lesson": "Read Job 16 and see Job's answer to his friends."
+ },
+ {
+  "id": "JOB-013",
+  "question": "What does Job say he knows about his Redeemer?",
+  "options": [
+   "That he is yet to be born",
+   "That he lives",
+   "That he has forgotten him"
+  ],
+  "correct": "B",
+  "lesson": "Read Job 19 and see Job's hope in the midst of being abandoned."
+ },
+ {
+  "id": "JOB-014",
+  "question": "What does Job say will happen when God has tried him?",
+  "options": [
+   "He will be forgotten",
+   "He will come out like gold",
+   "He will become richer"
+  ],
+  "correct": "B",
+  "lesson": "Read Job 23 and see that Job kept the words of God's mouth."
+ },
+ {
+  "id": "JOB-015",
+  "question": "According to Job 26:7, on what does God hang the earth?",
+  "options": [
+   "On pillars of stone",
+   "On nothing",
+   "On the waters of the sea"
+  ],
+  "correct": "B",
+  "lesson": "Read Job 26 and see how Job speaks of the power of God."
+ },
+ {
+  "id": "JOB-016",
+  "question": "Can wisdom be gotten for gold or silver?",
+  "options": [
+   "Yes, for a great deal of gold",
+   "No, it can’t be gotten for gold, and silver can’t be weighed for its price",
+   "Yes, but only for heavy silver"
+  ],
+  "correct": "B",
+  "lesson": "Read Job 28 and see where wisdom is found.",
+  "note": "GPT review 03/12/2026: right answer now covers gold and silver, as the question asks."
+ },
+ {
+  "id": "JOB-017",
+  "question": "What did God say to man that wisdom is?",
+  "options": [
+   "The fear of the Lord",
+   "Great riches",
+   "Having many years"
+  ],
+  "correct": "A",
+  "lesson": "Read Job 28 and see that to depart from evil is understanding."
+ },
+ {
+  "id": "JOB-018",
+  "question": "How does Job describe the help he gave to others?",
+  "options": [
+   "I was king over many peoples",
+   "I was eyes to the blind and feet to the lame",
+   "I was a judge of princes"
+  ],
+  "correct": "B",
+  "lesson": "Read Job 29 and see how Job helped the orphan and the widow."
+ },
+ {
+  "id": "JOB-019",
+  "question": "What did Job do for the foreigner and the traveler?",
+  "options": [
+   "He sent them away",
+   "He charged them for lodging",
+   "He opened his doors to the traveler"
+  ],
+  "correct": "C",
+  "lesson": "Read Job 31 and see how Job defends his integrity.",
+  "note": "Option C uses 'traveler' as in the verse; the foreigner has not camped in the street."
+ },
+ {
+  "id": "JOB-020",
+  "question": "Why did Elihu wait to speak to Job?",
+  "options": [
+   "Because he was sick",
+   "Because the others were older than he",
+   "Because he arrived after everyone"
+  ],
+  "correct": "B",
+  "lesson": "Read Job 32 and see why Elihu's anger was kindled."
+ },
+ {
+  "id": "JOB-021",
+  "question": "What does Elihu say about God in Job 36:5?",
+  "options": [
+   "God is far from men",
+   "God is mighty, and doesn't despise anyone",
+   "God only listens to kings"
+  ],
+  "correct": "B",
+  "lesson": "Read Job 36 and see that God does not take his eyes from the righteous.",
+  "note": "PT 'mui grande' -> 'mighty' as in the English verse."
+ },
+ {
+  "id": "JOB-022",
+  "question": "What does Elihu ask Job to consider?",
+  "options": [
+   "The wondrous works of God",
+   "The riches he lost",
+   "The mistakes of his friends"
+  ],
+  "correct": "A",
+  "lesson": "Read Job 37 and see the snow, the thunder, and the clouds that Elihu describes."
+ },
+ {
+  "id": "JOB-023",
+  "question": "From where did the LORD answer Job?",
+  "options": [
+   "Out of the whirlwind",
+   "From a burning bush",
+   "From a dream at night"
+  ],
+  "correct": "A",
+  "lesson": "Read Job 38 and see the questions the LORD asked Job."
+ },
+ {
+  "id": "JOB-024",
+  "question": "What question did the LORD ask Job about the foundations of the earth?",
+  "options": [
+   "Where were you when I laid the foundations of the earth?",
+   "Who taught you to build?",
+   "How many days did the earth take?"
+  ],
+  "correct": "A",
+  "lesson": "Read Job 38 and see the sea, the light, and the rain in the LORD's questions."
+ },
+ {
+  "id": "JOB-025",
+  "question": "According to Job 38:7, what did the morning stars do when the earth was founded?",
+  "options": [
+   "They wept in silence",
+   "They sang together",
+   "They fell from the sky"
+  ],
+  "correct": "B",
+  "lesson": "Read Job 38 and see how the LORD speaks of creation."
+ },
+ {
+  "id": "JOB-026",
+  "question": "Which bird does the LORD mention when asking who provides its food?",
+  "options": [
+   "The dove",
+   "The raven",
+   "The eagle"
+  ],
+  "correct": "B",
+  "lesson": "Read Job 38 and see that God provides for the raven and its young ones."
+ },
+ {
+  "id": "JOB-027",
+  "question": "What did Job do with his hand after the LORD spoke?",
+  "options": [
+   "He laid his hand on his mouth",
+   "He raised his hand against his friends",
+   "He wrote in a book"
+  ],
+  "correct": "A",
+  "lesson": "Read Job 40 and see that Job said, \"I am of small account.\"",
+  "note": "PT 'vil' -> 'of small account' as in the English verse."
+ },
+ {
+  "id": "JOB-028",
+  "question": "What did Job say to the LORD near the end of the book?",
+  "options": [
+   "Now I know more than my friends",
+   "I will never speak to you again",
+   "I had heard of you by the hearing of the ear, but now my eye sees you"
+  ],
+  "correct": "C",
+  "lesson": "Read Job 42 and see that Job acknowledged that God can do all things."
+ },
+ {
+  "id": "JOB-029",
+  "question": "When did the LORD restore Job's prosperity?",
+  "options": [
+   "When he prayed for his friends",
+   "When he offered gold",
+   "When his friends went away"
+  ],
+  "correct": "A",
+  "lesson": "Read Job 42 and see that the LORD gave Job twice as much.",
+  "note": "PT 'virou o cativeiro' -> 'restored Job's prosperity' as in the English verse."
+ },
+ {
+  "id": "JOB-030",
+  "question": "How long did Job live after this?",
+  "options": [
+   "Seventy years",
+   "Three hundred years",
+   "One hundred forty years"
+  ],
+  "correct": "C",
+  "lesson": "Read Job 42 and see that Job died old and full of days."
+ }
 ]

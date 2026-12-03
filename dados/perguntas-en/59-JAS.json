@@ -1,14 +1,136 @@
 [
- {"id": "JAS-001", "question": "To whom does James write his letter?", "options": ["To the twelve tribes in the Dispersion", "To the assembly in Rome", "To Timothy"], "correct": "A", "lesson": "Read James 1 and see James’ greeting."},
- {"id": "JAS-002", "question": "If anyone lacks wisdom, what should he do?", "options": ["Buy it from the wise", "Ask God for it", "Wait until old age"], "correct": "B", "lesson": "Read James 1 and see how God gives to all liberally."},
- {"id": "JAS-003", "question": "What is the one who asks with doubting like?", "options": ["Like a firm rock", "Like a wave of the sea, driven by the wind and tossed", "Like a planted tree"], "correct": "B", "lesson": "Read James 1 and see how to ask in faith."},
- {"id": "JAS-004", "question": "What will a person receive who endures temptation, when he has been approved?", "options": ["The crown of life", "Great riches", "A place in the temple"], "correct": "A", "lesson": "Read James 1 and see the promise to those who love the Lord."},
- {"id": "JAS-005", "question": "How is each one tempted, according to James?", "options": ["Drawn away and enticed by his own lust", "By God himself", "By the angels of heaven"], "correct": "A", "lesson": "Read James 1 and see where every good gift comes from."},
- {"id": "JAS-006", "question": "We are to be doers of the word, and not only what?", "options": ["Teachers", "Readers", "Hearers"], "correct": "C", "lesson": "Read James 1 and see the comparison of a man looking in a mirror."},
- {"id": "JAS-007", "question": "What is pure religion and undefiled before God?", "options": ["To have the place of honor in the assembly", "To visit the fatherless and widows in their affliction, and to keep oneself unstained by the world", "To make long prayers in public"], "correct": "B", "lesson": "Read James 1 and see what makes religion worthless.", "note": "Option A: church wording changed to assembly, as in the English text."},
- {"id": "JAS-008", "question": "What sin does James point out in honoring the rich and despising the poor?", "options": ["Being generous", "Being humble", "Showing partiality"], "correct": "C", "lesson": "Read James 2 and see the royal law: you shall love your neighbor."},
- {"id": "JAS-009", "question": "What is faith like if it has no works?", "options": ["Stronger", "Perfect", "Dead in itself"], "correct": "C", "lesson": "Read James 2 and see faith shown by works."},
- {"id": "JAS-010", "question": "What example does James use to show that blessing and cursing should not come out of the same mouth?", "options": ["The ship on the sea", "A spring that does not send out fresh and bitter water from the same opening", "The farmer who waits for the rain"], "correct": "B", "lesson": "Read James 3 and see how to guard the tongue."},
- {"id": "JAS-011", "question": "What is our life, according to James?", "options": ["A vapor that appears for a little time", "A rock that does not move", "A river that never dries up"], "correct": "A", "lesson": "Read James 4 and see why we should say: if the Lord wills."},
- {"id": "JAS-012", "question": "Who prayed earnestly that it might not rain, and it did not rain on the earth?", "options": ["Moses", "Job", "Elijah"], "correct": "C", "lesson": "Read James 5 and see the power of the prayer of a righteous man."}
+ {
+  "id": "JAS-001",
+  "question": "To whom does James write his letter?",
+  "options": [
+   "To the twelve tribes in the Dispersion",
+   "To the assembly in Rome",
+   "To Timothy"
+  ],
+  "correct": "A",
+  "lesson": "Read James 1 and see James’ greeting."
+ },
+ {
+  "id": "JAS-002",
+  "question": "If anyone lacks wisdom, what should he do?",
+  "options": [
+   "Buy it from the wise",
+   "Ask God for it",
+   "Wait until old age"
+  ],
+  "correct": "B",
+  "lesson": "Read James 1 and see how God gives to all liberally."
+ },
+ {
+  "id": "JAS-003",
+  "question": "What is a person who asks while doubting like?",
+  "options": [
+   "Like a firm rock",
+   "Like a wave of the sea, driven by the wind and tossed",
+   "Like a planted tree"
+  ],
+  "correct": "B",
+  "lesson": "Read James 1 and see how to ask in faith.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "JAS-004",
+  "question": "What will a person receive who endures temptation, when he has been approved?",
+  "options": [
+   "The crown of life",
+   "Great riches",
+   "A place in the temple"
+  ],
+  "correct": "A",
+  "lesson": "Read James 1 and see the promise to those who love the Lord."
+ },
+ {
+  "id": "JAS-005",
+  "question": "How is each one tempted, according to James?",
+  "options": [
+   "Drawn away and enticed by his own lust",
+   "By God himself",
+   "By the angels of heaven"
+  ],
+  "correct": "A",
+  "lesson": "Read James 1 and see where every good gift comes from."
+ },
+ {
+  "id": "JAS-006",
+  "question": "We are to be doers of the word, and not only what?",
+  "options": [
+   "Teachers",
+   "Readers",
+   "Hearers"
+  ],
+  "correct": "C",
+  "lesson": "Read James 1 and see the comparison of a man looking in a mirror."
+ },
+ {
+  "id": "JAS-007",
+  "question": "What is pure religion and undefiled before God?",
+  "options": [
+   "To have the place of honor in the assembly",
+   "To visit the fatherless and widows in their affliction, and to keep oneself unstained by the world",
+   "To make long prayers in public"
+  ],
+  "correct": "B",
+  "lesson": "Read James 1 and see what makes religion worthless.",
+  "note": "Option A: church wording changed to assembly, as in the English text."
+ },
+ {
+  "id": "JAS-008",
+  "question": "What sin does James point out in honoring the rich and despising the poor?",
+  "options": [
+   "Being generous",
+   "Being humble",
+   "Showing partiality"
+  ],
+  "correct": "C",
+  "lesson": "Read James 2 and see the royal law: you shall love your neighbor."
+ },
+ {
+  "id": "JAS-009",
+  "question": "What is faith like if it has no works?",
+  "options": [
+   "Stronger",
+   "Perfect",
+   "Dead in itself"
+  ],
+  "correct": "C",
+  "lesson": "Read James 2 and see faith shown by works."
+ },
+ {
+  "id": "JAS-010",
+  "question": "What example does James use to show that blessing and cursing should not come out of the same mouth?",
+  "options": [
+   "The ship on the sea",
+   "A spring that does not send out fresh and bitter water from the same opening",
+   "The farmer who waits for the rain"
+  ],
+  "correct": "B",
+  "lesson": "Read James 3 and see how to guard the tongue."
+ },
+ {
+  "id": "JAS-011",
+  "question": "What is our life, according to James?",
+  "options": [
+   "A vapor that appears for a little time",
+   "A rock that does not move",
+   "A river that never dries up"
+  ],
+  "correct": "A",
+  "lesson": "Read James 4 and see why we should say: if the Lord wills."
+ },
+ {
+  "id": "JAS-012",
+  "question": "Who prayed earnestly that it might not rain, and it did not rain on the earth?",
+  "options": [
+   "Moses",
+   "Job",
+   "Elijah"
+  ],
+  "correct": "C",
+  "lesson": "Read James 5 and see the power of the prayer of a righteous man."
+ }
 ]

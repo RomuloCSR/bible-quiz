@@ -1,22 +1,228 @@
 [
- {"id": "HOS-001", "question": "Whom did Hosea marry, according to the LORD’s word?", "options": ["Gomer the daughter of Diblaim", "Ruth the Moabite", "Michal the daughter of Saul"], "correct": "A", "lesson": "Hosea took Gomer the daughter of Diblaim, and she bore him a son. Read Hosea 1 and see the names of the sons."},
- {"id": "HOS-002", "question": "In the place where it was said, “You are not my people,” what would they be called?", "options": ["Foreigners", "Sons of the living God", "Servants of Baal"], "correct": "B", "lesson": "Where it was said they were not God’s people, they would be called sons of the living God. Read Hosea 1 and see."},
- {"id": "HOS-003", "question": "What does God say he will do after bringing his people into the wilderness?", "options": ["Leave her alone", "Hand her over to her enemies", "Speak tenderly to her"], "correct": "C", "lesson": "God allures the unfaithful people to speak tenderly to her. Read Hosea 2:14-23 and see God’s love."},
- {"id": "HOS-004", "question": "What would the valley of Achor be given as?", "options": ["A door of hope", "A battlefield", "A place of judgment"], "correct": "A", "lesson": "The valley of Achor would be given as a door of hope. Read Hosea 2 and see."},
- {"id": "HOS-005", "question": "What will God say to those who were not his people, at the end of Hosea 2?", "options": ["You are not my people", "You are my people", "Go away from me"], "correct": "B", "lesson": "God would say to those who were not his people, You are my people, and they would answer, You are my God. Read Hosea 2 and see.", "note": "Portuguese names 'Lo-ami'; the English verse does not, so the question says 'those who were not his people'."},
- {"id": "HOS-006", "question": "After many days, what will the people of Israel do, according to Hosea 3?", "options": ["Go live in Egypt", "Forget the LORD forever", "Return and seek the LORD their God"], "correct": "C", "lesson": "Hosea loved again, as the LORD loves Israel. Read Hosea 3 and see the people’s return."},
- {"id": "HOS-007", "question": "Why were the people destroyed, according to Hosea 4:6?", "options": ["For lack of knowledge", "For lack of gold", "For lack of an army"], "correct": "A", "lesson": "The people were destroyed for lack of knowledge, and because they rejected knowledge. Read Hosea 4 and see."},
- {"id": "HOS-008", "question": "When would the people seek God’s face, according to Hosea 5:15?", "options": ["Only at the end of life", "In their affliction, earnestly", "At the feasts of joy"], "correct": "B", "lesson": "God waits for the people to acknowledge their offense and seek him. Read Hosea 5 and see what the text says.", "note": "Option B: Portuguese 'de madrugada' changed to 'earnestly' to match the English verse."},
- {"id": "HOS-009", "question": "Why do the people say, “Come! Let’s return to the LORD”?", "options": ["Because the idols saved us", "Because the king ordered it", "Because he has torn us to pieces, and he will heal us"], "correct": "C", "lesson": "The one who wounded also binds up the wound. Read Hosea 6 and see the call to return."},
- {"id": "HOS-010", "question": "What does God say he desires, in Hosea 6:6?", "options": ["Mercy, and not sacrifice", "Bigger temples", "More burnt offerings on the altar"], "correct": "A", "lesson": "God desires mercy and the knowledge of him. Read Hosea 6 and see what pleases God."},
- {"id": "HOS-011", "question": "What is Ephraim compared to in Hosea 7:8?", "options": ["A leafy tree", "A pancake not turned over", "A strong lion"], "correct": "B", "lesson": "Ephraim mixed himself among the nations. Read Hosea 7 and see the pictures the prophet uses.", "note": "Option B: Portuguese 'bolo' changed to 'pancake' to match the English verse."},
- {"id": "HOS-012", "question": "They sow the wind, and what will they reap?", "options": ["Flowers", "Wheat", "The whirlwind"], "correct": "C", "lesson": "The people sowed the wind and would reap the whirlwind; the stalk would yield no head. Read Hosea 8 and see."},
- {"id": "HOS-013", "question": "How did God find Israel at the beginning, according to Hosea 9:10?", "options": ["Like grapes in the wilderness", "Like stones on the road", "Like chaff in the wind"], "correct": "A", "lesson": "God found Israel like grapes in the wilderness, but their fathers came to Baal Peor. Read Hosea 9 and see."},
- {"id": "HOS-014", "question": "“Sow to yourselves in righteousness.” Why, according to Hosea 10:12?", "options": ["Because the king asked for tribute", "Because it is time to seek the LORD", "Because the harvest has passed"], "correct": "B", "lesson": "It is time to seek the LORD until he rains righteousness on you. Read Hosea 10:12 and see the invitation."},
- {"id": "HOS-015", "question": "How does God say he drew his people?", "options": ["With iron chains", "With promises of gold", "With cords of a man, with ties of love"], "correct": "C", "lesson": "God taught the people to walk and drew them with love. Read Hosea 11 and see God’s care."},
- {"id": "HOS-016", "question": "Why would God not carry out the fierceness of his anger against Ephraim?", "options": ["For I am God, and not man", "Because the prophet asked", "Because Ephraim was strong"], "correct": "A", "lesson": "God would not destroy Ephraim, because he is God and not man, the Holy One among them. Read Hosea 11 and see."},
- {"id": "HOS-017", "question": "According to Hosea 12, where did Jacob find the angel, after he wept and begged?", "options": ["At Gilgal", "At Bethel", "At Samaria"], "correct": "B", "lesson": "Jacob wept and begged, and prevailed. Read Hosea 12 and see the call to wait on God."},
- {"id": "HOS-018", "question": "According to Hosea 13:4, who is the only savior?", "options": ["The army of Ephraim", "The king of Assyria", "The LORD your God"], "correct": "C", "lesson": "God reminds the people that there is no savior besides him. Read Hosea 13 and see what the text says.", "note": "Option C: 'the God of Israel' changed to 'your God' to match the English verse."},
- {"id": "HOS-019", "question": "According to Hosea 14:5, Israel will blossom like what?", "options": ["The lily", "The thorn", "The chaff"], "correct": "A", "lesson": "God heals and freely loves those who return. Read Hosea 14 and see the promises."},
- {"id": "HOS-020", "question": "How are the ways of the LORD, in the last verse of Hosea?", "options": ["Heavy", "Right", "Hidden"], "correct": "B", "lesson": "The righteous walk in the ways of the LORD. Read Hosea 14 and see the end of the book."}
+ {
+  "id": "HOS-001",
+  "question": "Whom did Hosea marry, according to the LORD’s word?",
+  "options": [
+   "Gomer the daughter of Diblaim",
+   "Ruth the Moabite",
+   "Michal the daughter of Saul"
+  ],
+  "correct": "A",
+  "lesson": "Hosea took Gomer the daughter of Diblaim, and she bore him a son. Read Hosea 1 and see the names of the sons."
+ },
+ {
+  "id": "HOS-002",
+  "question": "In the place where it was said, “You are not my people,” what would they be called?",
+  "options": [
+   "Foreigners",
+   "Sons of the living God",
+   "Servants of Baal"
+  ],
+  "correct": "B",
+  "lesson": "Where it was said they were not God’s people, they would be called sons of the living God. Read Hosea 1 and see."
+ },
+ {
+  "id": "HOS-003",
+  "question": "In Hosea 2:14, God speaks of his unfaithful people as “her.” What does he say he will do after bringing her into the wilderness?",
+  "options": [
+   "Leave her alone",
+   "Hand her over to her enemies",
+   "Speak tenderly to her"
+  ],
+  "correct": "C",
+  "lesson": "God allures his unfaithful people and speaks tenderly to her. Read Hosea 2 and see God’s love.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "HOS-004",
+  "question": "What would the valley of Achor be given as?",
+  "options": [
+   "A door of hope",
+   "A battlefield",
+   "A place of judgment"
+  ],
+  "correct": "A",
+  "lesson": "The valley of Achor would be given as a door of hope. Read Hosea 2 and see."
+ },
+ {
+  "id": "HOS-005",
+  "question": "What will God say to those who were not his people, at the end of Hosea 2?",
+  "options": [
+   "You are not my people",
+   "You are my people",
+   "Go away from me"
+  ],
+  "correct": "B",
+  "lesson": "God would say to those who were not his people, You are my people, and they would answer, You are my God. Read Hosea 2 and see.",
+  "note": "Portuguese names 'Lo-ami'; the English verse does not, so the question says 'those who were not his people'."
+ },
+ {
+  "id": "HOS-006",
+  "question": "After many days, what will the people of Israel do, according to Hosea 3?",
+  "options": [
+   "Go live in Egypt",
+   "Forget the LORD forever",
+   "Return and seek the LORD their God"
+  ],
+  "correct": "C",
+  "lesson": "Hosea loved again, as the LORD loves Israel. Read Hosea 3 and see the people’s return."
+ },
+ {
+  "id": "HOS-007",
+  "question": "Why were the people destroyed, according to Hosea 4:6?",
+  "options": [
+   "For lack of knowledge",
+   "For lack of gold",
+   "For lack of an army"
+  ],
+  "correct": "A",
+  "lesson": "The people were destroyed for lack of knowledge, and because they rejected knowledge. Read Hosea 4 and see."
+ },
+ {
+  "id": "HOS-008",
+  "question": "When would the people seek God’s face, according to Hosea 5:15?",
+  "options": [
+   "Only at the end of life",
+   "In their affliction, earnestly",
+   "At the feasts of joy"
+  ],
+  "correct": "B",
+  "lesson": "God waits for the people to acknowledge their offense and seek him. Read Hosea 5 and see what the text says.",
+  "note": "Option B: Portuguese 'de madrugada' changed to 'earnestly' to match the English verse."
+ },
+ {
+  "id": "HOS-009",
+  "question": "Why do the people say, “Come! Let’s return to the LORD”?",
+  "options": [
+   "Because the idols saved us",
+   "Because the king ordered it",
+   "Because he has torn us to pieces, and he will heal us"
+  ],
+  "correct": "C",
+  "lesson": "The one who wounded also binds up the wound. Read Hosea 6 and see the call to return."
+ },
+ {
+  "id": "HOS-010",
+  "question": "What does God say he desires, in Hosea 6:6?",
+  "options": [
+   "Mercy, and not sacrifice",
+   "Bigger temples",
+   "More burnt offerings on the altar"
+  ],
+  "correct": "A",
+  "lesson": "God desires mercy and the knowledge of him. Read Hosea 6 and see what pleases God."
+ },
+ {
+  "id": "HOS-011",
+  "question": "What is Ephraim compared to in Hosea 7:8?",
+  "options": [
+   "A leafy tree",
+   "A pancake not turned over",
+   "A strong lion"
+  ],
+  "correct": "B",
+  "lesson": "Ephraim mixed himself among the nations. Read Hosea 7 and see the pictures the prophet uses.",
+  "note": "Option B: Portuguese 'bolo' changed to 'pancake' to match the English verse."
+ },
+ {
+  "id": "HOS-012",
+  "question": "They sow the wind, and what will they reap?",
+  "options": [
+   "Flowers",
+   "Wheat",
+   "The whirlwind"
+  ],
+  "correct": "C",
+  "lesson": "The people sowed the wind and would reap the whirlwind; the stalk would yield no head. Read Hosea 8 and see."
+ },
+ {
+  "id": "HOS-013",
+  "question": "How did God find Israel at the beginning, according to Hosea 9:10?",
+  "options": [
+   "Like grapes in the wilderness",
+   "Like stones on the road",
+   "Like chaff in the wind"
+  ],
+  "correct": "A",
+  "lesson": "God found Israel like grapes in the wilderness, but their fathers came to Baal Peor. Read Hosea 9 and see."
+ },
+ {
+  "id": "HOS-014",
+  "question": "“Sow to yourselves in righteousness.” Why, according to Hosea 10:12?",
+  "options": [
+   "Because the king asked for tribute",
+   "Because it is time to seek the LORD",
+   "Because the harvest has passed"
+  ],
+  "correct": "B",
+  "lesson": "It is time to seek the LORD until he rains righteousness on you. Read Hosea 10:12 and see the invitation."
+ },
+ {
+  "id": "HOS-015",
+  "question": "How does God say he drew his people?",
+  "options": [
+   "With iron chains",
+   "With promises of gold",
+   "With cords of a man, with ties of love"
+  ],
+  "correct": "C",
+  "lesson": "God taught the people to walk and drew them with love. Read Hosea 11 and see God’s care."
+ },
+ {
+  "id": "HOS-016",
+  "question": "Why would God not carry out the fierceness of his anger against Ephraim?",
+  "options": [
+   "Because he is God, and not man",
+   "Because the prophet asked",
+   "Because Ephraim was strong"
+  ],
+  "correct": "A",
+  "lesson": "God would not destroy Ephraim, because he is God and not man, the Holy One among them. Read Hosea 11 and see.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "HOS-017",
+  "question": "According to Hosea 12, where did Jacob find the angel, after he wept and begged?",
+  "options": [
+   "At Gilgal",
+   "At Bethel",
+   "At Samaria"
+  ],
+  "correct": "B",
+  "lesson": "Jacob wept and begged, and prevailed. Read Hosea 12 and see the call to wait on God."
+ },
+ {
+  "id": "HOS-018",
+  "question": "According to Hosea 13:4, who is the only savior?",
+  "options": [
+   "The army of Ephraim",
+   "The king of Assyria",
+   "The LORD your God"
+  ],
+  "correct": "C",
+  "lesson": "God reminds the people that there is no savior besides him. Read Hosea 13 and see what the text says.",
+  "note": "Option C: 'the God of Israel' changed to 'your God' to match the English verse."
+ },
+ {
+  "id": "HOS-019",
+  "question": "According to Hosea 14:5, Israel will blossom like what?",
+  "options": [
+   "The lily",
+   "The thorn",
+   "The chaff"
+  ],
+  "correct": "A",
+  "lesson": "God heals and freely loves those who return. Read Hosea 14 and see the promises."
+ },
+ {
+  "id": "HOS-020",
+  "question": "How are the ways of the LORD, in the last verse of Hosea?",
+  "options": [
+   "Heavy",
+   "Right",
+   "Hidden"
+  ],
+  "correct": "B",
+  "lesson": "The righteous walk in the ways of the LORD. Read Hosea 14 and see the end of the book."
+ }
 ]

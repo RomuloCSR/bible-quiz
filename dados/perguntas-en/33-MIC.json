@@ -1,22 +1,226 @@
 [
- {"id": "MIC-001", "question": "In the days of which kings of Judah did the LORD’s word come to Micah?", "options": ["David, Solomon, and Rehoboam", "Josiah, Jehoahaz, and Zedekiah", "Jotham, Ahaz, and Hezekiah"], "correct": "C", "lesson": "Micah of Morasheth saw the word concerning Samaria and Jerusalem. Read Micah 1 and see how the book begins."},
- {"id": "MIC-002", "question": "According to Micah 2:1, what do the wicked do on their beds?", "options": ["Pray to the LORD", "Devise iniquity", "Weep over their sins"], "correct": "B", "lesson": "When the morning is light, they carry out the evil. Read Micah 2 and see what they coveted."},
- {"id": "MIC-003", "question": "What kind of prophet would this people accept, according to Micah 2:11?", "options": ["One who prophesied of wine and strong drink", "One who called the people to justice", "One who came from Bethlehem"], "correct": "A", "lesson": "The people would take as prophet a man who lied, saying, I will prophesy to you of wine and of strong drink. Read Micah 2 and see."},
- {"id": "MIC-004", "question": "How does the LORD promise to gather the remnant of Israel?", "options": ["Like locusts of the field", "Like the sand of the sea", "As the sheep of Bozrah"], "correct": "C", "lesson": "The LORD will gather the remnant of Israel. Read Micah 2 and see who goes before them."},
- {"id": "MIC-005", "question": "According to Micah 2:13, who will be at the head of the people?", "options": ["The prophet Micah", "The LORD", "The princes of Judah"], "correct": "B", "lesson": "Their king passes on before them, with the LORD at their head. Read Micah 2 and see this promise."},
- {"id": "MIC-006", "question": "Against whom do the prophets who lead the people astray prepare war?", "options": ["Whoever doesn’t provide for their mouths", "The kings of Assyria", "The priests of the temple"], "correct": "A", "lesson": "Those prophets cried peace to those who fed them. Read Micah 3 and see what the LORD said about them."},
- {"id": "MIC-007", "question": "What does Micah say he is full of, to declare to Jacob his disobedience?", "options": ["Wine and strong drink", "Riches and honor", "Power by the LORD’s Spirit"], "correct": "C", "lesson": "Micah spoke with judgment and might. Read Micah 3 and see to whom he spoke."},
- {"id": "MIC-008", "question": "According to Micah 3:11, why did the prophets tell fortunes?", "options": ["For love of the people", "For money", "By command of the LORD"], "correct": "B", "lesson": "Leaders, priests, and prophets acted for gain. Read Micah 3 and see what they said about the LORD."},
- {"id": "MIC-009", "question": "Why will the nations say, “Come! Let’s go up to the mountain of the LORD”?", "options": ["So that he will teach us of his ways", "To make war on Zion", "To carry away the treasures of the temple"], "correct": "A", "lesson": "The law will go out of Zion, and the LORD’s word from Jerusalem. Read Micah 4 and see what will happen."},
- {"id": "MIC-010", "question": "Into what will the peoples beat their swords?", "options": ["Crowns", "Shields", "Plowshares"], "correct": "C", "lesson": "They will beat their spears into pruning hooks, and will not learn war any more. Read Micah 4 and see this promise.", "note": "Option C: Portuguese 'enxadas' (hoes) changed to 'plowshares' to match the English verse."},
- {"id": "MIC-011", "question": "Under what will every man sit, with no one to make him afraid?", "options": ["His tent in the wilderness", "His vine and his fig tree", "The walls of the city"], "correct": "B", "lesson": "The mouth of the LORD of Armies has spoken. Read Micah 4 and see what that time will be like."},
- {"id": "MIC-012", "question": "Out of what place will come the one who is to be ruler in Israel?", "options": ["Bethlehem Ephrathah", "Jerusalem", "Samaria"], "correct": "A", "lesson": "Bethlehem was small among the clans of Judah. Read Micah 5 and see what the text says about him.", "note": "Question: Portuguese 'Senhor em Israel' changed to 'ruler in Israel' to match the English verse."},
- {"id": "MIC-013", "question": "In whose strength will he shepherd the people?", "options": ["In the strength of his horses", "In the strength of his armies", "In the strength of the LORD"], "correct": "C", "lesson": "He will stand and be great to the ends of the earth. Read Micah 5 and see more."},
- {"id": "MIC-014", "question": "Whom did the LORD send before the people when he brought them out of Egypt?", "options": ["Joshua, Caleb, and Gideon", "Moses, Aaron, and Miriam", "David, Nathan, and Gad"], "correct": "B", "lesson": "The LORD reminds the people of what he did for them. Read Micah 6 and see the LORD’s case against them."},
- {"id": "MIC-015", "question": "Which king of Moab does the LORD tell the people to remember?", "options": ["Balak", "Ahab", "Omri"], "correct": "A", "lesson": "Balak planned, and Balaam answered. Read Micah 6 and see why the LORD asks for this memory."},
- {"id": "MIC-016", "question": "What does the LORD require of man, according to Micah 6:8?", "options": ["Thousands of rams and ten thousands of rivers of oil", "Burnt offerings of year-old calves", "To act justly, to love mercy, and to walk humbly with your God"], "correct": "C", "lesson": "The LORD has shown man what is good. Read Micah 6 and see the questions before the answer."},
- {"id": "MIC-017", "question": "What kind of scales does the LORD condemn in Micah 6:11?", "options": ["Golden scales", "Dishonest scales", "New scales"], "correct": "B", "lesson": "The LORD rejects deceitful weights. Read Micah 6 and see what he says about the rich of the city."},
- {"id": "MIC-018", "question": "Amid so much evil, what does Micah decide to do?", "options": ["Look to the LORD and wait for the God of his salvation", "Trust his friend", "Flee to the wilderness"], "correct": "A", "lesson": "Micah says, My God will hear me. Read Micah 7 and see the prophet’s hope."},
- {"id": "MIC-019", "question": "According to Micah 7:8, who will be a light to the one who sits in darkness?", "options": ["The king of Judah", "The priests", "The LORD"], "correct": "C", "lesson": "Though I fall, I will arise. Read Micah 7 and see how the prophet speaks to his enemy."},
- {"id": "MIC-020", "question": "Where will God cast all our sins, according to the end of Micah?", "options": ["Into the wilderness", "Into the depths of the sea", "On the mountains"], "correct": "B", "lesson": "God pardons iniquity and delights in loving kindness. Read Micah 7 and see how the book ends."}
+ {
+  "id": "MIC-001",
+  "question": "In the days of which kings of Judah did the LORD’s word come to Micah?",
+  "options": [
+   "David, Solomon, and Rehoboam",
+   "Josiah, Jehoahaz, and Zedekiah",
+   "Jotham, Ahaz, and Hezekiah"
+  ],
+  "correct": "C",
+  "lesson": "Micah of Morasheth saw the word concerning Samaria and Jerusalem. Read Micah 1 and see how the book begins."
+ },
+ {
+  "id": "MIC-002",
+  "question": "According to Micah 2:1, what do the wicked do on their beds?",
+  "options": [
+   "Pray to the LORD",
+   "Devise iniquity",
+   "Weep over their sins"
+  ],
+  "correct": "B",
+  "lesson": "When the morning is light, they carry out the evil. Read Micah 2 and see what they coveted."
+ },
+ {
+  "id": "MIC-003",
+  "question": "What kind of prophet would this people accept, according to Micah 2:11?",
+  "options": [
+   "One who would prophesy of wine and strong drink",
+   "One who called the people to justice",
+   "One who came from Bethlehem"
+  ],
+  "correct": "A",
+  "lesson": "The people would take as prophet a man who lied, saying, I will prophesy to you of wine and of strong drink. Read Micah 2 and see.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "MIC-004",
+  "question": "How does the LORD promise to gather the remnant of Israel?",
+  "options": [
+   "Like locusts of the field",
+   "Like the sand of the sea",
+   "As the sheep of Bozrah"
+  ],
+  "correct": "C",
+  "lesson": "The LORD will gather the remnant of Israel. Read Micah 2 and see who goes before them."
+ },
+ {
+  "id": "MIC-005",
+  "question": "According to Micah 2:13, who will be at the head of the people?",
+  "options": [
+   "The prophet Micah",
+   "The LORD",
+   "The princes of Judah"
+  ],
+  "correct": "B",
+  "lesson": "Their king passes on before them, with the LORD at their head. Read Micah 2 and see this promise."
+ },
+ {
+  "id": "MIC-006",
+  "question": "Against whom do the prophets who lead the people astray prepare war?",
+  "options": [
+   "Whoever doesn’t provide for their mouths",
+   "The kings of Assyria",
+   "The priests of the temple"
+  ],
+  "correct": "A",
+  "lesson": "Those prophets cried peace to those who fed them. Read Micah 3 and see what the LORD said about them."
+ },
+ {
+  "id": "MIC-007",
+  "question": "What does Micah say he is full of, to declare to Jacob his disobedience?",
+  "options": [
+   "Wine and strong drink",
+   "Riches and honor",
+   "Power by the LORD’s Spirit"
+  ],
+  "correct": "C",
+  "lesson": "Micah spoke with judgment and might. Read Micah 3 and see to whom he spoke."
+ },
+ {
+  "id": "MIC-008",
+  "question": "According to Micah 3:11, why did the prophets tell fortunes?",
+  "options": [
+   "For love of the people",
+   "For money",
+   "By command of the LORD"
+  ],
+  "correct": "B",
+  "lesson": "Leaders, priests, and prophets acted for gain. Read Micah 3 and see what they said about the LORD."
+ },
+ {
+  "id": "MIC-009",
+  "question": "Why will the nations say, “Come! Let’s go up to the mountain of the LORD”?",
+  "options": [
+   "So that he will teach us of his ways",
+   "To make war on Zion",
+   "To carry away the treasures of the temple"
+  ],
+  "correct": "A",
+  "lesson": "The law will go out of Zion, and the LORD’s word from Jerusalem. Read Micah 4 and see what will happen."
+ },
+ {
+  "id": "MIC-010",
+  "question": "Into what will the peoples beat their swords?",
+  "options": [
+   "Crowns",
+   "Shields",
+   "Plowshares"
+  ],
+  "correct": "C",
+  "lesson": "They will beat their spears into pruning hooks, and will not learn war any more. Read Micah 4 and see this promise.",
+  "note": "Option C: Portuguese 'enxadas' (hoes) changed to 'plowshares' to match the English verse."
+ },
+ {
+  "id": "MIC-011",
+  "question": "Under what will every man sit, with no one to make him afraid?",
+  "options": [
+   "His tent in the wilderness",
+   "His vine and his fig tree",
+   "The walls of the city"
+  ],
+  "correct": "B",
+  "lesson": "The mouth of the LORD of Armies has spoken. Read Micah 4 and see what that time will be like."
+ },
+ {
+  "id": "MIC-012",
+  "question": "Out of what place will come the one who is to be ruler in Israel?",
+  "options": [
+   "Bethlehem Ephrathah",
+   "Jerusalem",
+   "Samaria"
+  ],
+  "correct": "A",
+  "lesson": "Bethlehem was small among the clans of Judah. Read Micah 5 and see what the text says about him.",
+  "note": "Question: Portuguese 'Senhor em Israel' changed to 'ruler in Israel' to match the English verse."
+ },
+ {
+  "id": "MIC-013",
+  "question": "In whose strength will he shepherd the people?",
+  "options": [
+   "In the strength of his horses",
+   "In the strength of his armies",
+   "In the strength of the LORD"
+  ],
+  "correct": "C",
+  "lesson": "He will stand and be great to the ends of the earth. Read Micah 5 and see more."
+ },
+ {
+  "id": "MIC-014",
+  "question": "Whom did the LORD send before the people when he brought them out of Egypt?",
+  "options": [
+   "Joshua, Caleb, and Gideon",
+   "Moses, Aaron, and Miriam",
+   "David, Nathan, and Gad"
+  ],
+  "correct": "B",
+  "lesson": "The LORD reminds the people of what he did for them. Read Micah 6 and see the LORD’s case against them."
+ },
+ {
+  "id": "MIC-015",
+  "question": "Which king of Moab does the LORD tell the people to remember?",
+  "options": [
+   "Balak",
+   "Ahab",
+   "Omri"
+  ],
+  "correct": "A",
+  "lesson": "Balak planned, and Balaam answered. Read Micah 6 and see why the LORD asks for this memory."
+ },
+ {
+  "id": "MIC-016",
+  "question": "What does the LORD require of you, according to Micah 6:8?",
+  "options": [
+   "Thousands of rams and tens of thousands of rivers of oil",
+   "Burnt offerings of year-old calves",
+   "To act justly, to love mercy, and to walk humbly with your God"
+  ],
+  "correct": "C",
+  "lesson": "The LORD has shown man what is good. Read Micah 6 and see the questions before the answer.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "MIC-017",
+  "question": "What kind of scales does the LORD condemn in Micah 6:11?",
+  "options": [
+   "Golden scales",
+   "Dishonest scales",
+   "New scales"
+  ],
+  "correct": "B",
+  "lesson": "The LORD rejects deceitful weights. Read Micah 6 and see what he says about the rich of the city."
+ },
+ {
+  "id": "MIC-018",
+  "question": "Amid so much evil, what does Micah decide to do?",
+  "options": [
+   "Look to the LORD and wait for the God of his salvation",
+   "Trust his friend",
+   "Flee to the wilderness"
+  ],
+  "correct": "A",
+  "lesson": "Micah says, My God will hear me. Read Micah 7 and see the prophet’s hope."
+ },
+ {
+  "id": "MIC-019",
+  "question": "According to Micah 7:8, who will be a light to the one who sits in darkness?",
+  "options": [
+   "The king of Judah",
+   "The priests",
+   "The LORD"
+  ],
+  "correct": "C",
+  "lesson": "Though I fall, I will arise. Read Micah 7 and see how the prophet speaks to his enemy."
+ },
+ {
+  "id": "MIC-020",
+  "question": "Where will God cast all our sins, according to the end of Micah?",
+  "options": [
+   "Into the wilderness",
+   "Into the depths of the sea",
+   "On the mountains"
+  ],
+  "correct": "B",
+  "lesson": "God pardons iniquity and delights in loving kindness. Read Micah 7 and see how the book ends."
+ }
 ]

@@ -1,14 +1,135 @@
 [
- {"id": "LAM-001", "question": "At the beginning of Lamentations, the city that was full of people has become like whom?", "options": ["A queen", "A bride", "A widow"], "correct": "C", "lesson": "Read Lamentations 1 and see the weeping over Jerusalem."},
- {"id": "LAM-002", "question": "In Lamentations 1:18, why does Jerusalem say the LORD is righteous?", "options": ["Because the enemies were defeated", "Because she has rebelled against his commandment", "Because the city became rich"], "correct": "B", "lesson": "Read Lamentations 1 and see how Jerusalem cries to the LORD in her sorrow."},
- {"id": "LAM-003", "question": "According to Lamentations 2:17, what did the LORD do with his word?", "options": ["He forgot his word", "He changed his word", "He fulfilled his word that he commanded in the days of old"], "correct": "C", "lesson": "Read Lamentations 2 and see what the text says about the day of the LORD's anger."},
- {"id": "LAM-004", "question": "According to Lamentations 3:25, to whom is the LORD good?", "options": ["To those who wait for him, to the soul who seeks him", "Only to kings", "Only to the strong"], "correct": "A", "lesson": "Read Lamentations 3 and see that the LORD is good to the soul who seeks him."},
- {"id": "LAM-005", "question": "According to Lamentations 3:22, why are we not consumed?", "options": ["Because of the LORD's loving kindnesses", "Because of our strength", "Because of our walls"], "correct": "A", "lesson": "The LORD's loving kindnesses are the reason we are not consumed. Read Lamentations 3 and see that his mercies don't fail."},
- {"id": "LAM-006", "question": "According to Lamentations 3:23, when are the LORD's mercies new?", "options": ["Every morning", "Once a year", "Only on the Sabbath"], "correct": "A", "lesson": "His mercies are new every morning, and great is his faithfulness. Read Lamentations 3 and see."},
- {"id": "LAM-007", "question": "What does the soul say in Lamentations 3:24?", "options": ["The LORD is my portion", "My land is my portion", "My work is my portion"], "correct": "A", "lesson": "The soul says the LORD is its portion and that it will hope in him. Read Lamentations 3 and see."},
- {"id": "LAM-008", "question": "What invitation does Lamentations 3:40 make?", "options": ["Let us search and try our ways, and turn again to the LORD", "Let us flee to Egypt", "Let us forget everything that has passed"], "correct": "A", "lesson": "Read Lamentations 3 and see the prayer of those who recognize their own fault."},
- {"id": "LAM-009", "question": "What did the LORD say in the day that he was called on, in Lamentations 3:57?", "options": ["Wait one more year", "I will not hear you", "Don't be afraid"], "correct": "C", "lesson": "In the day he was called on, the LORD came near and said: Don't be afraid. Read Lamentations 3 and see."},
- {"id": "LAM-010", "question": "In Lamentations 4:2, the precious sons of Zion are now esteemed as what?", "options": ["Precious stones", "Earthen pitchers, the work of the hands of the potter", "Silver cups"], "correct": "B", "lesson": "Read Lamentations 4 and see how the gold has grown dim."},
- {"id": "LAM-011", "question": "According to Lamentations 5:19, how does the LORD remain?", "options": ["Only for a time", "Forever, and his throne from generation to generation", "Only as long as there is a temple"], "correct": "B", "lesson": "Read Lamentations 5 and see the final prayer of the people."},
- {"id": "LAM-012", "question": "What do the people ask of the LORD in Lamentations 5:21?", "options": ["Give us gold and silver", "Take us far from here", "Turn us to yourself, LORD, and renew our days"], "correct": "C", "lesson": "Read Lamentations 5 and see the request for renewal at the end of the book."}
+ {
+  "id": "LAM-001",
+  "question": "At the beginning of Lamentations, the city that was full of people has become like whom?",
+  "options": [
+   "A queen",
+   "A bride",
+   "A widow"
+  ],
+  "correct": "C",
+  "lesson": "Read Lamentations 1 and see the weeping over Jerusalem."
+ },
+ {
+  "id": "LAM-002",
+  "question": "In Lamentations 1:18, why does Jerusalem say the LORD is righteous?",
+  "options": [
+   "Because the enemies were defeated",
+   "Because she has rebelled against his commandment",
+   "Because the city became rich"
+  ],
+  "correct": "B",
+  "lesson": "Read Lamentations 1 and see how Jerusalem cries to the LORD in her sorrow."
+ },
+ {
+  "id": "LAM-003",
+  "question": "According to Lamentations 2:17, what did the LORD do with his word?",
+  "options": [
+   "He forgot his word",
+   "He changed his word",
+   "He fulfilled his word that he commanded in the days of old"
+  ],
+  "correct": "C",
+  "lesson": "Read Lamentations 2 and see what the text says about the day of the LORD's anger."
+ },
+ {
+  "id": "LAM-004",
+  "question": "According to Lamentations 3:25, to whom is the LORD good?",
+  "options": [
+   "To those who wait for him, to the soul who seeks him",
+   "Only to kings",
+   "Only to the strong"
+  ],
+  "correct": "A",
+  "lesson": "Read Lamentations 3 and see that the LORD is good to the soul who seeks him."
+ },
+ {
+  "id": "LAM-005",
+  "question": "According to Lamentations 3:22, why are we not consumed?",
+  "options": [
+   "Because of the LORD's loving kindnesses",
+   "Because of our strength",
+   "Because of our walls"
+  ],
+  "correct": "A",
+  "lesson": "The LORD's loving kindnesses are the reason we are not consumed. Read Lamentations 3 and see that his mercies don't fail."
+ },
+ {
+  "id": "LAM-006",
+  "question": "According to Lamentations 3:23, when are the LORD's mercies new?",
+  "options": [
+   "Every morning",
+   "Once a year",
+   "Only on the Sabbath"
+  ],
+  "correct": "A",
+  "lesson": "His mercies are new every morning, and great is his faithfulness. Read Lamentations 3 and see."
+ },
+ {
+  "id": "LAM-007",
+  "question": "What does the soul say in Lamentations 3:24?",
+  "options": [
+   "The LORD is my portion",
+   "My land is my portion",
+   "My work is my portion"
+  ],
+  "correct": "A",
+  "lesson": "The soul says the LORD is its portion and that it will hope in him. Read Lamentations 3 and see."
+ },
+ {
+  "id": "LAM-008",
+  "question": "What invitation does Lamentations 3:40 make?",
+  "options": [
+   "Let us search and try our ways, and turn again to the LORD",
+   "Let us flee to Egypt",
+   "Let us forget everything that has passed"
+  ],
+  "correct": "A",
+  "lesson": "Read Lamentations 3 and see the prayer of those who recognize their own fault."
+ },
+ {
+  "id": "LAM-009",
+  "question": "What did the LORD say when his people called on him, according to Lamentations 3:57?",
+  "options": [
+   "Wait one more year",
+   "I will not hear you",
+   "Don't be afraid"
+  ],
+  "correct": "C",
+  "lesson": "In the day he was called on, the LORD came near and said: Don't be afraid. Read Lamentations 3 and see.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "LAM-010",
+  "question": "In Lamentations 4:2, the precious sons of Zion are now esteemed as what?",
+  "options": [
+   "Precious stones",
+   "Earthen pitchers, the work of the hands of the potter",
+   "Silver cups"
+  ],
+  "correct": "B",
+  "lesson": "Read Lamentations 4 and see how the gold has grown dim."
+ },
+ {
+  "id": "LAM-011",
+  "question": "According to Lamentations 5:19, how does the LORD remain?",
+  "options": [
+   "Only for a time",
+   "Forever, and his throne from generation to generation",
+   "Only as long as there is a temple"
+  ],
+  "correct": "B",
+  "lesson": "Read Lamentations 5 and see the final prayer of the people."
+ },
+ {
+  "id": "LAM-012",
+  "question": "What do the people ask of the LORD in Lamentations 5:21?",
+  "options": [
+   "Give us gold and silver",
+   "Take us far from here",
+   "Turn us to yourself, LORD, and renew our days"
+  ],
+  "correct": "C",
+  "lesson": "Read Lamentations 5 and see the request for renewal at the end of the book."
+ }
 ]

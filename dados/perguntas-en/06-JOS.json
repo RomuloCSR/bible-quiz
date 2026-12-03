@@ -1,97 +1,337 @@
 [
- {"id": "JOS-001", "question": "What did the LORD tell Joshua to do with the book of the law?",
-  "options": ["Read it once a year", "Keep it only for the priests", "Meditate on it day and night"], "correct": "C",
-  "lesson": "Read Joshua 1 and see what the LORD promised to the one who meditates on his law."},
- {"id": "JOS-002", "question": "Why did the LORD say Joshua should not be afraid?",
-  "options": ["Because his army was greater", "Because Canaan was left without defense", "Because the LORD his God was with him"], "correct": "C",
-  "lesson": "Read Joshua 1 and see how the LORD told Joshua to be strong and courageous."},
- {"id": "JOS-003", "question": "What did Rahab tell the spies about the LORD?",
-  "options": ["That he was like the gods of Jericho", "That he is God in heaven above and on earth beneath", "That he was a god only of the wilderness"], "correct": "B",
-  "lesson": "Read Joshua 2 and see how Rahab received the spies and spoke of the LORD."},
- {"id": "JOS-004", "question": "What sign did the spies tell Rahab to tie in the window?",
-  "options": ["An olive branch", "A line of scarlet thread", "A white cloth"], "correct": "B",
-  "lesson": "Read Joshua 2 and see the promise of the spies to the house of Rahab."},
- {"id": "JOS-005", "question": "When did the waters of the Jordan stand still?",
-  "options": ["After the people waited seven days on the bank", "When Joshua struck the waters with a rod", "When the feet of the priests who bore the ark dipped in the edge of the water"], "correct": "C",
-  "lesson": "Read Joshua 3 and see how all Israel passed over the Jordan."},
- {"id": "JOS-006", "question": "How many stones were taken from the middle of the Jordan?",
-  "options": ["Twelve", "Seven", "Forty"], "correct": "A",
-  "lesson": "Read Joshua 4 and see where the stones of the Jordan were carried."},
- {"id": "JOS-007", "question": "What were the stones taken from the Jordan to be?",
-  "options": ["A memorial, for when their sons and daughters would ask what the stones meant", "Material to build a new wall", "A boundary mark for Judah"], "correct": "A",
+ {
+  "id": "JOS-001",
+  "question": "What did the LORD tell Joshua to do with the book of the law?",
+  "options": [
+   "Read it once a year",
+   "Keep it only for the priests",
+   "Meditate on it day and night"
+  ],
+  "correct": "C",
+  "lesson": "Read Joshua 1 and see what the LORD promised to the one who meditates on his law."
+ },
+ {
+  "id": "JOS-002",
+  "question": "Why did the LORD say Joshua should not be afraid?",
+  "options": [
+   "Because his army was greater",
+   "Because Canaan was left without defense",
+   "Because the LORD his God was with him"
+  ],
+  "correct": "C",
+  "lesson": "Read Joshua 1 and see how the LORD told Joshua to be strong and courageous."
+ },
+ {
+  "id": "JOS-003",
+  "question": "What did Rahab tell the spies about the LORD?",
+  "options": [
+   "That he was like the gods of Jericho",
+   "That he is God in heaven above and on earth beneath",
+   "That he was a god only of the wilderness"
+  ],
+  "correct": "B",
+  "lesson": "Read Joshua 2 and see how Rahab received the spies and spoke of the LORD."
+ },
+ {
+  "id": "JOS-004",
+  "question": "What sign did the spies tell Rahab to tie in the window?",
+  "options": [
+   "An olive branch",
+   "A line of scarlet thread",
+   "A white cloth"
+  ],
+  "correct": "B",
+  "lesson": "Read Joshua 2 and see the promise of the spies to the house of Rahab."
+ },
+ {
+  "id": "JOS-005",
+  "question": "When did the waters of the Jordan stand still?",
+  "options": [
+   "After the people waited seven days on the bank",
+   "When Joshua struck the waters with a rod",
+   "When the feet of the priests who bore the ark dipped in the edge of the water"
+  ],
+  "correct": "C",
+  "lesson": "Read Joshua 3 and see how all Israel passed over the Jordan."
+ },
+ {
+  "id": "JOS-006",
+  "question": "How many stones were taken from the middle of the Jordan?",
+  "options": [
+   "Twelve",
+   "Seven",
+   "Forty"
+  ],
+  "correct": "A",
+  "lesson": "Read Joshua 4 and see where the stones of the Jordan were carried."
+ },
+ {
+  "id": "JOS-007",
+  "question": "What were the stones taken from the Jordan to be?",
+  "options": [
+   "A memorial, for when their sons and daughters would ask what the stones meant",
+   "Material to build a new wall",
+   "A boundary mark for Judah"
+  ],
+  "correct": "A",
   "lesson": "Read Joshua 4 and see what parents were to tell their sons and daughters.",
-  "note": "WEB says 'your children ask'; wording changed to avoid the word child"},
- {"id": "JOS-008", "question": "What happened to the manna after Israel ate of the produce of the land?",
-  "options": ["The manna fell only on the Sabbath", "The manna fell double", "The manna ceased"], "correct": "C",
-  "lesson": "Read Joshua 5 and see what Israel ate when they entered Canaan."},
- {"id": "JOS-009", "question": "What did the prince of the LORD\u2019s army tell Joshua to do?",
-  "options": ["Blow the trumpet before the people", "Build an altar of stones", "Take off his sandals, because the place was holy"], "correct": "C",
-  "lesson": "Read Joshua 5 and see the meeting of Joshua with the prince of the LORD\u2019s army."},
- {"id": "JOS-010", "question": "What were the men of war to do on the first six days at Jericho?",
-  "options": ["March around the city once each day", "Stay still in the camp", "Dig under the wall"], "correct": "A",
-  "lesson": "Read Joshua 6 and see the LORD\u2019s command for taking Jericho."},
- {"id": "JOS-011", "question": "What happened when the people shouted with a great shout?",
-  "options": ["The gates opened by themselves", "The wall fell down flat", "The king of Jericho surrendered"], "correct": "B",
-  "lesson": "Read Joshua 6 and see how Israel obeyed and the wall of Jericho fell."},
- {"id": "JOS-012", "question": "Why did Joshua save Rahab and her father\u2019s household alive?",
-  "options": ["Because she was of the tribe of Judah", "Because she hid the messengers whom Joshua sent to Jericho", "Because she paid a ransom in silver"], "correct": "B",
-  "lesson": "Read Joshua 6 and see how the promise made to Rahab was kept."},
- {"id": "JOS-013", "question": "Who took some of the devoted things after the fall of Jericho?",
-  "options": ["Caleb", "Othniel", "Achan"], "correct": "C",
+  "note": "WEB says 'your children ask'; wording changed to avoid the word child"
+ },
+ {
+  "id": "JOS-008",
+  "question": "What happened to the manna after Israel ate of the produce of the land?",
+  "options": [
+   "The manna fell only on the Sabbath",
+   "The manna fell double",
+   "The manna ceased"
+  ],
+  "correct": "C",
+  "lesson": "Read Joshua 5 and see what Israel ate when they entered Canaan."
+ },
+ {
+  "id": "JOS-009",
+  "question": "What did the prince of the LORD’s army tell Joshua to do?",
+  "options": [
+   "Blow the trumpet before the people",
+   "Build an altar of stones",
+   "Take off his sandals, because the place was holy"
+  ],
+  "correct": "C",
+  "lesson": "Read Joshua 5 and see the meeting of Joshua with the prince of the LORD’s army."
+ },
+ {
+  "id": "JOS-010",
+  "question": "What were the men of war to do on the first six days at Jericho?",
+  "options": [
+   "March around the city once each day",
+   "Stay still in the camp",
+   "Dig under the wall"
+  ],
+  "correct": "A",
+  "lesson": "Read Joshua 6 and see the LORD’s command for taking Jericho."
+ },
+ {
+  "id": "JOS-011",
+  "question": "What happened when the people shouted with a great shout?",
+  "options": [
+   "The gates opened by themselves",
+   "The wall fell down flat",
+   "The king of Jericho surrendered"
+  ],
+  "correct": "B",
+  "lesson": "Read Joshua 6 and see how Israel obeyed and the wall of Jericho fell."
+ },
+ {
+  "id": "JOS-012",
+  "question": "Why did Joshua save Rahab and her father’s household alive?",
+  "options": [
+   "Because she was of the tribe of Judah",
+   "Because she hid the messengers whom Joshua sent to Jericho",
+   "Because she paid a ransom in silver"
+  ],
+  "correct": "B",
+  "lesson": "Read Joshua 6 and see how the promise made to Rahab was kept."
+ },
+ {
+  "id": "JOS-013",
+  "question": "Who took some of the devoted things after the fall of Jericho?",
+  "options": [
+   "Caleb",
+   "Othniel",
+   "Achan"
+  ],
+  "correct": "C",
   "lesson": "Read Joshua 7 and see how hidden sin brought defeat to Israel.",
-  "note": "PT anatema -> WEB 'devoted things'"},
- {"id": "JOS-014", "question": "Why could Israel not stand before their enemies?",
-  "options": ["Because Israel had sinned and taken some of the devoted things", "Because Joshua was sick", "Because the army was small"], "correct": "A",
+  "note": "PT anatema -> WEB 'devoted things'"
+ },
+ {
+  "id": "JOS-014",
+  "question": "Why could Israel not stand before their enemies?",
+  "options": [
+   "Because Israel had sinned and taken some of the devoted things",
+   "Because Joshua was sick",
+   "Because the army was small"
+  ],
+  "correct": "A",
   "lesson": "Read Joshua 7 and see what the LORD told Joshua about the devoted things.",
-  "note": "PT anatema -> WEB 'devoted things'"},
- {"id": "JOS-015", "question": "What did the LORD say to Joshua before he went up again to Ai?",
-  "options": ["Go alone, without the people", "Wait one more year", "Don\u2019t be afraid, and don\u2019t be dismayed"], "correct": "C",
-  "lesson": "Read Joshua 8 and see how the LORD encouraged Joshua after the defeat."},
- {"id": "JOS-016", "question": "How did the Gibeonites deceive Israel?",
-  "options": ["They dressed as priests", "They pretended to come from far away, with old sacks and dry, moldy bread", "They sent gold as a gift"], "correct": "B",
-  "lesson": "Read Joshua 9 and see how the Gibeonites used a ruse."},
- {"id": "JOS-017", "question": "What was Israel\u2019s mistake in the matter of the Gibeonites?",
-  "options": ["They did not count the supplies", "They did not ask counsel from the LORD\u2019s mouth", "They did not give water to the donkeys"], "correct": "B",
-  "lesson": "Read Joshua 9 and see that the men sampled the provisions of the Gibeonites and did not ask counsel from the LORD\u2019s mouth."},
- {"id": "JOS-018", "question": "What did Joshua say when he spoke to the LORD on the day of the battle?",
-  "options": ["Sun, stand still on Gibeon", "Stop the Jordan again", "Let fire rain on the Amorites"], "correct": "A",
-  "lesson": "Read Joshua 10 and see the day the sun stood still."},
- {"id": "JOS-019", "question": "What made that day unlike any other, according to the text?",
-  "options": ["Israel won without fighting", "The LORD listened to the voice of a man", "Manna fell twice"], "correct": "B",
-  "lesson": "Read Joshua 10 and see how the LORD fought for Israel."},
- {"id": "JOS-020", "question": "How did Joshua carry out what the LORD commanded Moses?",
-  "options": ["He left nothing undone", "He changed what he found hard", "He did only half"], "correct": "A",
+  "note": "PT anatema -> WEB 'devoted things'"
+ },
+ {
+  "id": "JOS-015",
+  "question": "What did the LORD say to Joshua before he went up again to Ai?",
+  "options": [
+   "Go alone, without the people",
+   "Wait one more year",
+   "Don’t be afraid, and don’t be dismayed"
+  ],
+  "correct": "C",
+  "lesson": "Read Joshua 8 and see how the LORD encouraged Joshua after the defeat."
+ },
+ {
+  "id": "JOS-016",
+  "question": "How did the Gibeonites deceive Israel?",
+  "options": [
+   "They dressed as priests",
+   "They pretended to come from far away, with old sacks and dry, moldy bread",
+   "They sent gold as a gift"
+  ],
+  "correct": "B",
+  "lesson": "Read Joshua 9 and see how the Gibeonites used a ruse."
+ },
+ {
+  "id": "JOS-017",
+  "question": "What was Israel’s mistake in the matter of the Gibeonites?",
+  "options": [
+   "They did not count the supplies",
+   "They did not ask counsel from the LORD’s mouth",
+   "They did not give water to the donkeys"
+  ],
+  "correct": "B",
+  "lesson": "Read Joshua 9 and see that the men sampled the provisions of the Gibeonites and did not ask counsel from the LORD’s mouth."
+ },
+ {
+  "id": "JOS-018",
+  "question": "What did Joshua say when he spoke to the LORD on the day of the battle?",
+  "options": [
+   "Sun, stand still on Gibeon",
+   "Stop the Jordan again",
+   "Let fire rain on the Amorites"
+  ],
+  "correct": "A",
+  "lesson": "Read Joshua 10 and see the day the sun stood still."
+ },
+ {
+  "id": "JOS-019",
+  "question": "What made that day unlike any other, according to the text?",
+  "options": [
+   "Israel won without fighting",
+   "The LORD listened to the voice of a man",
+   "Manna fell twice"
+  ],
+  "correct": "B",
+  "lesson": "Read Joshua 10 and see how the LORD fought for Israel."
+ },
+ {
+  "id": "JOS-020",
+  "question": "How did Joshua carry out what the LORD commanded Moses?",
+  "options": [
+   "He left nothing undone",
+   "He changed what he found hard",
+   "He did only half"
+  ],
+  "correct": "A",
   "lesson": "Read Joshua 11 and see the obedience of Joshua to what Moses commanded.",
-  "note": "PT 'nao tirou uma so palavra' -> WEB 'left nothing undone'"},
- {"id": "JOS-021", "question": "What was the inheritance of the tribe of Levi?",
-  "options": ["The lands beyond the Jordan", "The city of Jericho", "The LORD, the God of Israel"], "correct": "C",
-  "lesson": "Read Joshua 13 and see the land Moses divided among the tribes."},
- {"id": "JOS-022", "question": "What did Caleb say about his strength at eighty-five years old?",
-  "options": ["That he had strength only to plow the land", "That he was as strong as on the day Moses sent him", "That he could no longer go out to war"], "correct": "B",
-  "lesson": "Read Joshua 14 and see how Caleb kept following the LORD."},
- {"id": "JOS-023", "question": "What city did Joshua give to Caleb for an inheritance?",
-  "options": ["Jericho", "Hebron", "Shiloh"], "correct": "B",
-  "lesson": "Read Joshua 14 and see the request of Caleb to Joshua."},
- {"id": "JOS-024", "question": "What did Achsah ask her father for, besides the dry land?",
-  "options": ["A flock of sheep", "A house in the city", "Springs of water"], "correct": "C",
-  "lesson": "Read Joshua 15 and see the blessing Achsah asked of her father Caleb."},
- {"id": "JOS-025", "question": "Where did the congregation set up the Tent of Meeting?",
-  "options": ["At Jericho", "At Hebron", "At Shiloh"], "correct": "C",
-  "lesson": "Read Joshua 18 and see how the land was divided before the LORD."},
- {"id": "JOS-026", "question": "For whom were the cities of refuge?",
-  "options": ["For anyone who killed a person accidentally", "For rich foreigners", "For sick priests"], "correct": "A",
-  "lesson": "Read Joshua 20 and see how the LORD commanded the cities of refuge to be set apart."},
- {"id": "JOS-027", "question": "What does the text say about the good things the LORD had spoken to Israel?",
-  "options": ["Nothing failed; all came to pass", "Half still had to be fulfilled", "The people had forgotten them"], "correct": "A",
-  "lesson": "Read Joshua 21 and see how the LORD gave Israel the land he swore to give."},
- {"id": "JOS-028", "question": "Why did Joshua tell the people to take good heed to themselves?",
-  "options": ["So they would become rich in the land", "So they would love the LORD their God", "So they would defeat the Gibeonites"], "correct": "B",
+  "note": "PT 'nao tirou uma so palavra' -> WEB 'left nothing undone'"
+ },
+ {
+  "id": "JOS-021",
+  "question": "What was the inheritance of the tribe of Levi?",
+  "options": [
+   "The lands beyond the Jordan",
+   "The city of Jericho",
+   "The LORD, the God of Israel"
+  ],
+  "correct": "C",
+  "lesson": "Read Joshua 13 and see the land Moses divided among the tribes."
+ },
+ {
+  "id": "JOS-022",
+  "question": "What did Caleb say about his strength at eighty-five years old?",
+  "options": [
+   "That he had strength only to plow the land",
+   "That he was as strong as on the day Moses sent him",
+   "That he could no longer go out to war"
+  ],
+  "correct": "B",
+  "lesson": "Read Joshua 14 and see how Caleb kept following the LORD."
+ },
+ {
+  "id": "JOS-023",
+  "question": "What city did Joshua give to Caleb for an inheritance?",
+  "options": [
+   "Jericho",
+   "Hebron",
+   "Shiloh"
+  ],
+  "correct": "B",
+  "lesson": "Read Joshua 14 and see the request of Caleb to Joshua."
+ },
+ {
+  "id": "JOS-024",
+  "question": "What did Achsah ask her father for, besides the dry land?",
+  "options": [
+   "A flock of sheep",
+   "A house in the city",
+   "Springs of water"
+  ],
+  "correct": "C",
+  "lesson": "Read Joshua 15 and see the blessing Achsah asked of her father Caleb."
+ },
+ {
+  "id": "JOS-025",
+  "question": "Where did the congregation set up the Tent of Meeting?",
+  "options": [
+   "At Jericho",
+   "At Hebron",
+   "At Shiloh"
+  ],
+  "correct": "C",
+  "lesson": "Read Joshua 18 and see how the land was divided before the LORD."
+ },
+ {
+  "id": "JOS-026",
+  "question": "For whom were the cities of refuge?",
+  "options": [
+   "For anyone who killed a person accidentally",
+   "For rich foreigners",
+   "For sick priests"
+  ],
+  "correct": "A",
+  "lesson": "Read Joshua 20 and see how the LORD commanded the cities of refuge to be set apart."
+ },
+ {
+  "id": "JOS-027",
+  "question": "What does the text say about the good things the LORD had spoken to Israel?",
+  "options": [
+   "Nothing failed; all came to pass",
+   "Half still had to be fulfilled",
+   "The people had forgotten them"
+  ],
+  "correct": "A",
+  "lesson": "Read Joshua 21 and see how the LORD gave Israel the land he swore to give."
+ },
+ {
+  "id": "JOS-028",
+  "question": "Why did Joshua tell the people to be very careful?",
+  "options": [
+   "So they would become rich in the land",
+   "So they would love the LORD their God",
+   "So they would defeat the Gibeonites"
+  ],
+  "correct": "B",
   "lesson": "Read Joshua 23 and see the last counsel of Joshua to the people.",
-  "note": "PT 'guardar as suas almas' -> WEB 'take good heed to yourselves'"},
- {"id": "JOS-029", "question": "What did Joshua say he and his house would do?",
-  "options": ["Serve the LORD", "Choose after the people", "Go back to Egypt"], "correct": "A",
-  "lesson": "Read Joshua 24 and see the choice Joshua put before the people."},
- {"id": "JOS-030", "question": "For how long did Israel serve the LORD, according to the text?",
-  "options": ["All the days of Joshua and of the elders who outlived him", "Only until the death of Moses", "Only until the fall of Jericho"], "correct": "A",
-  "lesson": "Read Joshua 24 and see how Israel renewed the covenant with the LORD."}
+  "note": "PT 'guardar as suas almas' -> WEB 'take good heed to yourselves' | GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "JOS-029",
+  "question": "What did Joshua say he and his house would do?",
+  "options": [
+   "Serve the LORD",
+   "Choose after the people",
+   "Go back to Egypt"
+  ],
+  "correct": "A",
+  "lesson": "Read Joshua 24 and see the choice Joshua put before the people."
+ },
+ {
+  "id": "JOS-030",
+  "question": "For how long did Israel serve the LORD, according to the text?",
+  "options": [
+   "All the days of Joshua and of the elders who outlived him",
+   "Only until the death of Moses",
+   "Only until the fall of Jericho"
+  ],
+  "correct": "A",
+  "lesson": "Read Joshua 24 and see how Israel renewed the covenant with the LORD."
+ }
 ]

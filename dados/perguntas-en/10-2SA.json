@@ -1,94 +1,337 @@
 [
- {"id": "2SA-001", "question": "What did David do when he learned of the death of Saul and Jonathan?",
-  "options": ["He left for the land of the Philistines", "He held a victory feast", "He lamented over them with a lamentation"], "correct": "C",
-  "lesson": "Read 2 Samuel 1 and see the lament of David for Saul and Jonathan."},
- {"id": "2SA-002", "question": "What happened during the long war between the house of Saul and the house of David?",
-  "options": ["The house of Saul won", "The two houses soon made peace", "David grew stronger and stronger, and the house of Saul grew weaker and weaker"], "correct": "C",
-  "lesson": "Read 2 Samuel 3 and see how David grew stronger."},
- {"id": "2SA-003", "question": "How old was David when he began to reign?",
-  "options": ["Thirty years old", "Twenty years old", "Fifty years old"], "correct": "A",
-  "lesson": "Read 2 Samuel 5 and see how David was anointed king over all Israel."},
- {"id": "2SA-004", "question": "Which stronghold did David take, which became the city of David?",
-  "options": ["The stronghold of Zion", "The stronghold of Gaza", "The stronghold of Jericho"], "correct": "A",
-  "lesson": "Read 2 Samuel 5 and see how David took Jerusalem."},
- {"id": "2SA-005", "question": "Why did David grow greater and greater?",
-  "options": ["Because the Philistines helped him", "Because the LORD, the God of Armies, was with him", "Because he had many horses"], "correct": "B",
-  "lesson": "Read 2 Samuel 5 and see how the LORD established the kingdom of David."},
- {"id": "2SA-006", "question": "What sign did the LORD give David to attack the Philistines?",
-  "options": ["The sound of marching in the tops of the mulberry trees", "Thunder in the middle of the night", "A cloud over the camp"], "correct": "A",
-  "lesson": "Read 2 Samuel 5 and see how David inquired of the LORD in each battle."},
- {"id": "2SA-007", "question": "What happened to the house of Obed-Edom while the ark stayed there?",
-  "options": ["It was abandoned", "The LORD blessed Obed-Edom and all his house", "It caught fire"], "correct": "B",
-  "lesson": "Read 2 Samuel 6 and see the journey of the ark to Jerusalem."},
- {"id": "2SA-008", "question": "How did David act before the LORD as the ark came up?",
-  "options": ["He hid from the people", "He sat in silence", "He danced before the LORD with all his might"], "correct": "C",
+ {
+  "id": "2SA-001",
+  "question": "What did David do when he learned of the death of Saul and Jonathan?",
+  "options": [
+   "He left for the land of the Philistines",
+   "He held a victory feast",
+   "He mourned for them with a song of lament"
+  ],
+  "correct": "C",
+  "lesson": "Read 2 Samuel 1 and see the lament of David for Saul and Jonathan.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "2SA-002",
+  "question": "What happened during the long war between the house of Saul and the house of David?",
+  "options": [
+   "The house of Saul won",
+   "The two houses soon made peace",
+   "David grew stronger and stronger, and the house of Saul grew weaker and weaker"
+  ],
+  "correct": "C",
+  "lesson": "Read 2 Samuel 3 and see how David grew stronger."
+ },
+ {
+  "id": "2SA-003",
+  "question": "How old was David when he began to reign?",
+  "options": [
+   "Thirty years old",
+   "Twenty years old",
+   "Fifty years old"
+  ],
+  "correct": "A",
+  "lesson": "Read 2 Samuel 5 and see how David was anointed king over all Israel."
+ },
+ {
+  "id": "2SA-004",
+  "question": "Which stronghold did David take, which became the city of David?",
+  "options": [
+   "The stronghold of Zion",
+   "The stronghold of Gaza",
+   "The stronghold of Jericho"
+  ],
+  "correct": "A",
+  "lesson": "Read 2 Samuel 5 and see how David took Jerusalem."
+ },
+ {
+  "id": "2SA-005",
+  "question": "Why did David grow greater and greater?",
+  "options": [
+   "Because the Philistines helped him",
+   "Because the LORD, the God of Armies, was with him",
+   "Because he had many horses"
+  ],
+  "correct": "B",
+  "lesson": "Read 2 Samuel 5 and see how the LORD established the kingdom of David."
+ },
+ {
+  "id": "2SA-006",
+  "question": "What sign did the LORD give David to attack the Philistines?",
+  "options": [
+   "The sound of marching in the tops of the mulberry trees",
+   "Thunder in the middle of the night",
+   "A cloud over the camp"
+  ],
+  "correct": "A",
+  "lesson": "Read 2 Samuel 5 and see how David inquired of the LORD in each battle."
+ },
+ {
+  "id": "2SA-007",
+  "question": "What happened to the house of Obed-Edom while the ark stayed there?",
+  "options": [
+   "It was abandoned",
+   "The LORD blessed Obed-Edom and all his house",
+   "It caught fire"
+  ],
+  "correct": "B",
+  "lesson": "Read 2 Samuel 6 and see the journey of the ark to Jerusalem."
+ },
+ {
+  "id": "2SA-008",
+  "question": "How did David act before the LORD as the ark came up?",
+  "options": [
+   "He hid from the people",
+   "He sat in silence",
+   "He danced before the LORD with all his might"
+  ],
+  "correct": "C",
   "lesson": "Read 2 Samuel 6 and see the joy of David before the LORD.",
-  "note": "PT 'saltava' -> WEB 'danced'"},
- {"id": "2SA-009", "question": "What did David tell Nathan the prophet about the ark?",
-  "options": ["The ark should go back to Shiloh", "He dwelt in a house of cedar, but God\u2019s ark dwelt within curtains", "The ark was lost"], "correct": "B",
-  "lesson": "Read 2 Samuel 7 and see the desire of David to build a house for God."},
- {"id": "2SA-010", "question": "Who, according to the LORD, would build a house for his name?",
-  "options": ["David himself", "David\u2019s offspring, who would proceed out of his body", "Nathan the prophet"], "correct": "B",
-  "lesson": "Read 2 Samuel 7 and see the promise of the LORD to David."},
- {"id": "2SA-011", "question": "With what question did David begin his prayer before the LORD?",
-  "options": ["Why have you waited so long?", "When will my son reign?", "Who am I, Lord GOD?"], "correct": "C",
-  "lesson": "Read 2 Samuel 7 and see the prayer of thanks of David."},
- {"id": "2SA-012", "question": "How did David reign over all Israel?",
-  "options": ["He executed justice and righteousness for all his people", "He ruled only the tribe of Judah", "He demanded heavy tribute"], "correct": "A",
-  "lesson": "Read 2 Samuel 8 and see how the LORD helped David wherever he went."},
- {"id": "2SA-013", "question": "For whose sake did David show kindness to Mephibosheth?",
-  "options": ["Abner, the captain", "Jonathan, his father", "Samuel, the prophet"], "correct": "B",
-  "lesson": "Read 2 Samuel 9 and see how Mephibosheth came to eat at the king\u2019s table."},
- {"id": "2SA-014", "question": "What did Joab say after \u201clet\u2019s be strong for our people\u201d?",
-  "options": ["Let us flee if we must", "May the LORD do what seems good to him", "The victory is ours by our own strength"], "correct": "B",
-  "lesson": "Read 2 Samuel 10 and see the courage of Joab before the battle."},
- {"id": "2SA-015", "question": "Where did David stay at the time when kings go out to war?",
-  "options": ["In the camp, with Joab", "At Jerusalem", "At Hebron"], "correct": "B",
-  "lesson": "Read 2 Samuel 11 and see what was evil in the eyes of the LORD."},
- {"id": "2SA-016", "question": "What did Nathan say to David after telling the story of the poor man?",
-  "options": ["You are the man!", "That man has already died", "You are a good king"], "correct": "A",
-  "lesson": "Read 2 Samuel 12 and see how the prophet Nathan confronted David."},
- {"id": "2SA-017", "question": "What did David say when Nathan confronted him?",
-  "options": ["It is Joab\u2019s fault", "I did nothing", "I have sinned against the LORD"], "correct": "C",
-  "lesson": "Read 2 Samuel 12 and see the repentance of David."},
- {"id": "2SA-018", "question": "What did the woman of Tekoa say God does for the one who is banished?",
-  "options": ["He devises means so that the banished one is not an outcast from him", "He forgets him forever", "He takes his life at once"], "correct": "A",
-  "lesson": "Read 2 Samuel 14 and see the words of the woman of Tekoa to the king."},
- {"id": "2SA-019", "question": "What did Absalom do to the men of Israel who came to the king for judgment?",
-  "options": ["He sent them back without speaking", "He stole their hearts", "He took them prisoner to the king"], "correct": "B",
-  "lesson": "Read 2 Samuel 15 and see how Absalom rose up against his father."},
- {"id": "2SA-020", "question": "What did Ittai swear to King David?",
-  "options": ["To be with him, whether for death or for life", "To go back to his own land", "To fight only if he was paid"], "correct": "A",
-  "lesson": "Read 2 Samuel 15 and see the loyalty of Ittai the Gittite."},
- {"id": "2SA-021", "question": "What did David hope from the LORD while Shimei cursed him?",
-  "options": ["That he would give him a new army", "That he would destroy Shimei at once", "That he would look on the wrong done to him and repay him good"], "correct": "C",
-  "lesson": "Read 2 Samuel 16 and see how David bore the curses of Shimei."},
- {"id": "2SA-022", "question": "Why was the good counsel of Ahithophel rejected?",
-  "options": ["Ahithophel fled before speaking", "David paid Absalom", "The LORD had ordained to defeat it"], "correct": "C",
+  "note": "PT 'saltava' -> WEB 'danced'"
+ },
+ {
+  "id": "2SA-009",
+  "question": "What did David tell Nathan the prophet about the ark?",
+  "options": [
+   "The ark should go back to Shiloh",
+   "He dwelt in a house of cedar, but God’s ark dwelt within curtains",
+   "The ark was lost"
+  ],
+  "correct": "B",
+  "lesson": "Read 2 Samuel 7 and see the desire of David to build a house for God."
+ },
+ {
+  "id": "2SA-010",
+  "question": "Who, according to the LORD, would build a house for his name?",
+  "options": [
+   "David himself",
+   "David’s own offspring",
+   "Nathan the prophet"
+  ],
+  "correct": "B",
+  "lesson": "Read 2 Samuel 7 and see the promise of the LORD to David.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "2SA-011",
+  "question": "With what question did David begin his prayer before the LORD?",
+  "options": [
+   "Why have you waited so long?",
+   "When will my son reign?",
+   "Who am I, Lord GOD?"
+  ],
+  "correct": "C",
+  "lesson": "Read 2 Samuel 7 and see the prayer of thanks of David."
+ },
+ {
+  "id": "2SA-012",
+  "question": "How did David reign over all Israel?",
+  "options": [
+   "He executed justice and righteousness for all his people",
+   "He ruled only the tribe of Judah",
+   "He demanded heavy tribute"
+  ],
+  "correct": "A",
+  "lesson": "Read 2 Samuel 8 and see how the LORD helped David wherever he went."
+ },
+ {
+  "id": "2SA-013",
+  "question": "For whose sake did David show kindness to Mephibosheth?",
+  "options": [
+   "Abner, the captain",
+   "Jonathan, his father",
+   "Samuel, the prophet"
+  ],
+  "correct": "B",
+  "lesson": "Read 2 Samuel 9 and see how Mephibosheth came to eat at the king’s table."
+ },
+ {
+  "id": "2SA-014",
+  "question": "What did Joab say after “let’s be strong for our people”?",
+  "options": [
+   "Let us flee if we must",
+   "May the LORD do what seems good to him",
+   "The victory is ours by our own strength"
+  ],
+  "correct": "B",
+  "lesson": "Read 2 Samuel 10 and see the courage of Joab before the battle."
+ },
+ {
+  "id": "2SA-015",
+  "question": "Where did David stay at the time when kings go out to war?",
+  "options": [
+   "In the camp, with Joab",
+   "At Jerusalem",
+   "At Hebron"
+  ],
+  "correct": "B",
+  "lesson": "Read 2 Samuel 11 and see what was evil in the eyes of the LORD."
+ },
+ {
+  "id": "2SA-016",
+  "question": "What did Nathan say to David after telling the story of the poor man?",
+  "options": [
+   "You are the man!",
+   "That man has already died",
+   "You are a good king"
+  ],
+  "correct": "A",
+  "lesson": "Read 2 Samuel 12 and see how the prophet Nathan confronted David."
+ },
+ {
+  "id": "2SA-017",
+  "question": "What did David say when Nathan confronted him?",
+  "options": [
+   "It is Joab’s fault",
+   "I did nothing",
+   "I have sinned against the LORD"
+  ],
+  "correct": "C",
+  "lesson": "Read 2 Samuel 12 and see the repentance of David."
+ },
+ {
+  "id": "2SA-018",
+  "question": "What did the woman of Tekoa say God does for the one who is banished?",
+  "options": [
+   "He provides a way for the banished person not to be an outcast from him",
+   "He forgets him forever",
+   "He takes his life at once"
+  ],
+  "correct": "A",
+  "lesson": "Read 2 Samuel 14 and see the words of the woman of Tekoa to the king.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "2SA-019",
+  "question": "What did Absalom do to the men of Israel who came to the king for judgment?",
+  "options": [
+   "He sent them back without speaking",
+   "He stole their hearts",
+   "He took them prisoner to the king"
+  ],
+  "correct": "B",
+  "lesson": "Read 2 Samuel 15 and see how Absalom rose up against his father."
+ },
+ {
+  "id": "2SA-020",
+  "question": "What did Ittai swear to King David?",
+  "options": [
+   "To be with him, whether for death or for life",
+   "To go back to his own land",
+   "To fight only if he was paid"
+  ],
+  "correct": "A",
+  "lesson": "Read 2 Samuel 15 and see the loyalty of Ittai the Gittite."
+ },
+ {
+  "id": "2SA-021",
+  "question": "What did David hope from the LORD while Shimei cursed him?",
+  "options": [
+   "That he would give him a new army",
+   "That he would destroy Shimei at once",
+   "That he would look on the wrong done to him and repay him good"
+  ],
+  "correct": "C",
+  "lesson": "Read 2 Samuel 16 and see how David bore the curses of Shimei."
+ },
+ {
+  "id": "2SA-022",
+  "question": "Why was the good counsel of Ahithophel rejected?",
+  "options": [
+   "Ahithophel fled before speaking",
+   "David paid Absalom",
+   "The LORD had ordained to defeat it"
+  ],
+  "correct": "C",
   "lesson": "Read 2 Samuel 17 and see how the LORD protected David in his flight.",
-  "note": "PT 'ordenara aniquila-lo' -> WEB 'ordained to defeat the good counsel'"},
- {"id": "2SA-023", "question": "What did Shobi, Machir, and Barzillai bring to David at Mahanaim?",
-  "options": ["Weapons and horses", "Gold and silver", "Beds, basins, and food"], "correct": "C",
-  "lesson": "Read 2 Samuel 17 and see the friends who sustained David in the wilderness."},
- {"id": "2SA-024", "question": "What order did David give the captains about Absalom?",
-  "options": ["To drive him out of the land", "To deal gently with the young man", "To bring him in chains"], "correct": "B",
-  "lesson": "Read 2 Samuel 18 and see that David said, \u201cDeal gently for my sake with the young man Absalom.\u201d"},
- {"id": "2SA-025", "question": "Why did Barzillai not want to go up with the king to Jerusalem?",
-  "options": ["Because he was already eighty years old", "Because he was afraid of Absalom", "Because he did not like David"], "correct": "A",
-  "lesson": "Read 2 Samuel 19 and see how David blessed Barzillai."},
- {"id": "2SA-026", "question": "What does David call the LORD in his song?",
-  "options": ["My rock, my fortress, and my deliverer", "My gold and my silver", "My servant and my soldier"], "correct": "A",
-  "lesson": "Read 2 Samuel 22 and see the song of deliverance of David."},
- {"id": "2SA-027", "question": "What does David say he does by his God?",
-  "options": ["Stops the sun", "Opens the sea", "Leaps over a wall"], "correct": "C",
-  "lesson": "Read 2 Samuel 22 and see what David sings about the help of God."},
- {"id": "2SA-028", "question": "What did David do with the water of Bethlehem that the three mighty men brought?",
-  "options": ["He drank it all", "He kept it for another day", "He poured it out to the LORD"], "correct": "C",
-  "lesson": "Read 2 Samuel 23 and see why David would not drink that water."},
- {"id": "2SA-029", "question": "Why did David prefer to fall into the hand of the LORD?",
-  "options": ["Because his mercies are great", "Because Gad told him to flee", "Because men are stronger"], "correct": "A",
-  "lesson": "Read 2 Samuel 24 and see how David repented of the census."},
- {"id": "2SA-030", "question": "Why did David not accept the threshing floor of Araunah for free?",
-  "options": ["Because Araunah was a foreigner", "He would not offer to the LORD what cost him nothing", "Because the threshing floor was too small"], "correct": "B",
-  "lesson": "Read 2 Samuel 24 and see how David bought the threshing floor of Araunah."}
+  "note": "PT 'ordenara aniquila-lo' -> WEB 'ordained to defeat the good counsel'"
+ },
+ {
+  "id": "2SA-023",
+  "question": "What did Shobi, Machir, and Barzillai bring to David at Mahanaim?",
+  "options": [
+   "Weapons and horses",
+   "Gold and silver",
+   "Beds, basins, and food"
+  ],
+  "correct": "C",
+  "lesson": "Read 2 Samuel 17 and see the friends who sustained David in the wilderness."
+ },
+ {
+  "id": "2SA-024",
+  "question": "What order did David give the captains about Absalom?",
+  "options": [
+   "To drive him out of the land",
+   "To deal gently with the young man",
+   "To bring him in chains"
+  ],
+  "correct": "B",
+  "lesson": "Read 2 Samuel 18 and see that David said, “Deal gently for my sake with the young man Absalom.”"
+ },
+ {
+  "id": "2SA-025",
+  "question": "Why did Barzillai not want to go up with the king to Jerusalem?",
+  "options": [
+   "Because he was already eighty years old",
+   "Because he was afraid of Absalom",
+   "Because he did not like David"
+  ],
+  "correct": "A",
+  "lesson": "Read 2 Samuel 19 and see how David blessed Barzillai."
+ },
+ {
+  "id": "2SA-026",
+  "question": "What does David call the LORD in his song?",
+  "options": [
+   "My rock, my fortress, and my deliverer",
+   "My gold and my silver",
+   "My servant and my soldier"
+  ],
+  "correct": "A",
+  "lesson": "Read 2 Samuel 22 and see the song of deliverance of David."
+ },
+ {
+  "id": "2SA-027",
+  "question": "What does David say he does by his God?",
+  "options": [
+   "Stops the sun",
+   "Opens the sea",
+   "Leaps over a wall"
+  ],
+  "correct": "C",
+  "lesson": "Read 2 Samuel 22 and see what David sings about the help of God."
+ },
+ {
+  "id": "2SA-028",
+  "question": "What did David do with the water of Bethlehem that the three mighty men brought?",
+  "options": [
+   "He drank it all",
+   "He kept it for another day",
+   "He poured it out to the LORD"
+  ],
+  "correct": "C",
+  "lesson": "Read 2 Samuel 23 and see why David would not drink that water."
+ },
+ {
+  "id": "2SA-029",
+  "question": "Why did David prefer to fall into the hand of the LORD?",
+  "options": [
+   "Because his mercies are great",
+   "Because Gad told him to flee",
+   "Because men are stronger"
+  ],
+  "correct": "A",
+  "lesson": "Read 2 Samuel 24 and see how David repented of the census."
+ },
+ {
+  "id": "2SA-030",
+  "question": "Why did David not accept the threshing floor of Araunah for free?",
+  "options": [
+   "Because Araunah was a foreigner",
+   "He would not offer to the LORD what cost him nothing",
+   "Because the threshing floor was too small"
+  ],
+  "correct": "B",
+  "lesson": "Read 2 Samuel 24 and see how David bought the threshing floor of Araunah."
+ }
 ]

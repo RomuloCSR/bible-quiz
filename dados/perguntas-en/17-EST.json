@@ -1,22 +1,230 @@
 [
- {"id": "EST-001", "question": "Over how many provinces did Ahasuerus reign?", "options": ["Twelve", "One hundred twenty-seven", "Seventy"], "correct": "B", "lesson": "Read Esther 1 and see the great banquet of King Ahasuerus."},
- {"id": "EST-002", "question": "What did Queen Vashti do when the king commanded her to come?", "options": ["She refused to come", "She came at once with her maidens", "She sent a gift to the king"], "correct": "A", "lesson": "Read Esther 1 and see what the king decided after that."},
- {"id": "EST-003", "question": "Why did Mordecai bring up Hadassah, who is Esther?", "options": ["Because the king commanded it", "Because she had neither father nor mother", "Because she was his servant"], "correct": "B", "lesson": "Read Esther 2 and see how Mordecai took Esther for his own daughter."},
- {"id": "EST-004", "question": "Why did Esther not make known her people or her relatives?", "options": ["Because she was ashamed", "Because Mordecai had instructed her not to", "Because the king forbade it"], "correct": "B", "lesson": "Read Esther 2 and see how Esther obtained favor and was made queen."},
- {"id": "EST-005", "question": "What did the king set on Esther's head?", "options": ["The royal crown", "A veil", "A wreath of flowers"], "correct": "A", "lesson": "Read Esther 2 and see that the king set the royal crown on Esther's head."},
- {"id": "EST-006", "question": "What did Mordecai not do before Haman?", "options": ["He did not pay him tribute", "He did not step aside for him", "He did not bow down or pay him homage"], "correct": "C", "lesson": "Read Esther 3 and see how Haman was filled with wrath.", "note": "PT 'se inclinava nem se prostrava' -> 'bow down or pay homage' as in the English verse."},
- {"id": "EST-007", "question": "What did the king take from his hand and give to Haman?", "options": ["The scepter", "His ring", "The crown"], "correct": "B", "lesson": "Read Esther 3 and see that the king gave his ring to Haman."},
- {"id": "EST-008", "question": "What does Pur mean, according to the text?", "options": ["The lot", "Feast", "Crown"], "correct": "A", "lesson": "Read Esther 3 and see how Haman cast lots from day to day.", "note": "PT 'Sorte' -> 'The lot' as in the English verse."},
- {"id": "EST-009", "question": "What did Mordecai do when he found out all that was done?", "options": ["He fled from Susa", "He put on sackcloth with ashes and wailed in the middle of the city", "He asked Haman for a meeting"], "correct": "B", "lesson": "Read Esther 4 and see the mourning and fasting of the Jews.", "note": "'Susan' -> 'Susa' (English form)."},
- {"id": "EST-010", "question": "What question did Mordecai ask Esther?", "options": ["Why do you not go back home?", "Who knows if you have not come to the kingdom for such a time as this?", "Why does the king not love you?"], "correct": "B", "lesson": "Read Esther 4 and see Esther's brave answer."},
- {"id": "EST-011", "question": "What did Esther ask the Jews of Susa to do before she went in to the king?", "options": ["To flee from the city", "To fast for her", "To bring gifts to the king"], "correct": "B", "lesson": "Read Esther 4 and see that Esther said, \"if I perish, I perish.\"", "note": "'Susan' -> 'Susa' (English form)."},
- {"id": "EST-012", "question": "What did the king do when he saw Esther standing in the court?", "options": ["He ordered her to leave", "He held out the golden scepter to her", "He called Haman to judge her"], "correct": "B", "lesson": "Read Esther 5 and see how Esther obtained favor in the sight of the king."},
- {"id": "EST-013", "question": "What happened to the king that night?", "options": ["He couldn't sleep and had the chronicles read to him", "He had a dream about Esther", "He went out to war"], "correct": "A", "lesson": "Read Esther 6 and see what the king found in the chronicles."},
- {"id": "EST-014", "question": "What honor had been given to Mordecai for his warning?", "options": ["None, nothing had been done for him", "He received a house", "He was made governor"], "correct": "A", "lesson": "Read Esther 6 and see how the king decided to honor Mordecai.", "note": "Option A reworded to match the verse 'Nothing has been done for him'."},
- {"id": "EST-015", "question": "Who led Mordecai on horseback through the city square?", "options": ["Haman", "Queen Esther", "The king's eunuchs"], "correct": "A", "lesson": "Read Esther 6 and see how Haman had to proclaim the honor of Mordecai.", "note": "PT 'ruas da cidade' -> 'city square' as in the English verse."},
- {"id": "EST-016", "question": "On which day of the banquet did the king ask Esther again what her petition was?", "options": ["On the first day", "On the second day", "On the seventh day"], "correct": "B", "lesson": "Read Esther 7 and see that on the second day the king asked Esther again what her petition was."},
- {"id": "EST-017", "question": "What did the king give to Mordecai after taking it from Haman?", "options": ["His crown", "His horse", "His ring"], "correct": "C", "lesson": "Read Esther 8 and see that there was light, gladness, and honor for the Jews.", "note": "Question reworded: the verse says he took off the ring he had taken from Haman."},
- {"id": "EST-018", "question": "How was the month turned for the Jews, according to the text?", "options": ["From peace to war", "From sorrow to gladness, and from mourning into a holiday", "From plenty to hunger"], "correct": "B", "lesson": "Read Esther 9 and see the feasting, the presents, and the gifts to the needy."},
- {"id": "EST-019", "question": "Which feast got its name from the word Pur?", "options": ["Purim", "Passover", "Pentecost"], "correct": "A", "lesson": "Read Esther 9 and see how Mordecai and Esther set the days of Purim."},
- {"id": "EST-020", "question": "What did Mordecai seek, being next to King Ahasuerus?", "options": ["The good of his people", "Riches for his house", "Revenge against the king"], "correct": "A", "lesson": "Read Esther 10 and see how Mordecai spoke peace to all his people."}
+ {
+  "id": "EST-001",
+  "question": "Over how many provinces did Ahasuerus reign?",
+  "options": [
+   "Twelve",
+   "One hundred twenty-seven",
+   "Seventy"
+  ],
+  "correct": "B",
+  "lesson": "Read Esther 1 and see the great banquet of King Ahasuerus."
+ },
+ {
+  "id": "EST-002",
+  "question": "What did Queen Vashti do when the king commanded her to come?",
+  "options": [
+   "She refused to come",
+   "She came at once with her maidens",
+   "She sent a gift to the king"
+  ],
+  "correct": "A",
+  "lesson": "Read Esther 1 and see what the king decided after that."
+ },
+ {
+  "id": "EST-003",
+  "question": "Why did Mordecai bring up Hadassah, who is Esther?",
+  "options": [
+   "Because the king commanded it",
+   "Because she had neither father nor mother",
+   "Because she was his servant"
+  ],
+  "correct": "B",
+  "lesson": "Read Esther 2 and see how Mordecai took Esther for his own daughter."
+ },
+ {
+  "id": "EST-004",
+  "question": "Why did Esther not make known her people or her relatives?",
+  "options": [
+   "Because she was ashamed",
+   "Because Mordecai had instructed her not to",
+   "Because the king forbade it"
+  ],
+  "correct": "B",
+  "lesson": "Read Esther 2 and see how Esther obtained favor and was made queen."
+ },
+ {
+  "id": "EST-005",
+  "question": "What did the king set on Esther's head?",
+  "options": [
+   "The royal crown",
+   "A veil",
+   "A wreath of flowers"
+  ],
+  "correct": "A",
+  "lesson": "Read Esther 2 and see that the king set the royal crown on Esther's head."
+ },
+ {
+  "id": "EST-006",
+  "question": "What did Mordecai not do before Haman?",
+  "options": [
+   "He did not pay him tribute",
+   "He did not step aside for him",
+   "He did not bow down or pay him homage"
+  ],
+  "correct": "C",
+  "lesson": "Read Esther 3 and see how Haman was filled with wrath.",
+  "note": "PT 'se inclinava nem se prostrava' -> 'bow down or pay homage' as in the English verse."
+ },
+ {
+  "id": "EST-007",
+  "question": "What did the king take from his hand and give to Haman?",
+  "options": [
+   "The scepter",
+   "His ring",
+   "The crown"
+  ],
+  "correct": "B",
+  "lesson": "Read Esther 3 and see that the king gave his ring to Haman."
+ },
+ {
+  "id": "EST-008",
+  "question": "What does Pur mean, according to the text?",
+  "options": [
+   "The lot",
+   "Feast",
+   "Crown"
+  ],
+  "correct": "A",
+  "lesson": "Read Esther 3 and see how Haman cast lots from day to day.",
+  "note": "PT 'Sorte' -> 'The lot' as in the English verse."
+ },
+ {
+  "id": "EST-009",
+  "question": "What did Mordecai do when he found out all that was done?",
+  "options": [
+   "He fled from Susa",
+   "He put on sackcloth with ashes and wailed in the middle of the city",
+   "He asked Haman for a meeting"
+  ],
+  "correct": "B",
+  "lesson": "Read Esther 4 and see the mourning and fasting of the Jews.",
+  "note": "'Susan' -> 'Susa' (English form)."
+ },
+ {
+  "id": "EST-010",
+  "question": "What question did Mordecai ask Esther?",
+  "options": [
+   "Why do you not go back home?",
+   "Who knows if you have not come to the kingdom for such a time as this?",
+   "Why does the king not love you?"
+  ],
+  "correct": "B",
+  "lesson": "Read Esther 4 and see Esther's brave answer."
+ },
+ {
+  "id": "EST-011",
+  "question": "What did Esther ask the Jews of Susa to do before she went in to the king?",
+  "options": [
+   "To flee from the city",
+   "To fast for her",
+   "To bring gifts to the king"
+  ],
+  "correct": "B",
+  "lesson": "Read Esther 4 and see that Esther said, \"if I perish, I perish.\"",
+  "note": "'Susan' -> 'Susa' (English form)."
+ },
+ {
+  "id": "EST-012",
+  "question": "What did the king do when he saw Esther standing in the court?",
+  "options": [
+   "He ordered her to leave",
+   "He held out the golden scepter to her",
+   "He called Haman to judge her"
+  ],
+  "correct": "B",
+  "lesson": "Read Esther 5 and see how Esther obtained favor in the sight of the king."
+ },
+ {
+  "id": "EST-013",
+  "question": "What happened to the king that night?",
+  "options": [
+   "He couldn't sleep and had the chronicles read to him",
+   "He had a dream about Esther",
+   "He went out to war"
+  ],
+  "correct": "A",
+  "lesson": "Read Esther 6 and see what the king found in the chronicles."
+ },
+ {
+  "id": "EST-014",
+  "question": "What honor had been given to Mordecai for his warning?",
+  "options": [
+   "Nothing had been done for him",
+   "He received a house",
+   "He was made governor"
+  ],
+  "correct": "A",
+  "lesson": "Read Esther 6 and see how the king decided to honor Mordecai.",
+  "note": "Option A reworded to match the verse 'Nothing has been done for him'. | GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "EST-015",
+  "question": "Who led Mordecai on horseback through the city square?",
+  "options": [
+   "Haman",
+   "Queen Esther",
+   "The king's eunuchs"
+  ],
+  "correct": "A",
+  "lesson": "Read Esther 6 and see how Haman had to proclaim the honor of Mordecai.",
+  "note": "PT 'ruas da cidade' -> 'city square' as in the English verse."
+ },
+ {
+  "id": "EST-016",
+  "question": "On which day of the banquet did the king ask Esther again what her petition was?",
+  "options": [
+   "On the first day",
+   "On the second day",
+   "On the seventh day"
+  ],
+  "correct": "B",
+  "lesson": "Read Esther 7 and see that on the second day the king asked Esther again what her petition was."
+ },
+ {
+  "id": "EST-017",
+  "question": "What did the king give to Mordecai after taking it from Haman?",
+  "options": [
+   "His crown",
+   "His horse",
+   "His ring"
+  ],
+  "correct": "C",
+  "lesson": "Read Esther 8 and see that there was light, gladness, and honor for the Jews.",
+  "note": "Question reworded: the verse says he took off the ring he had taken from Haman."
+ },
+ {
+  "id": "EST-018",
+  "question": "How did the month change for the Jews, according to the text?",
+  "options": [
+   "From peace to war",
+   "From sorrow to gladness, and from mourning into a holiday",
+   "From plenty to hunger"
+  ],
+  "correct": "B",
+  "lesson": "Read Esther 9 and see the feasting, the presents, and the gifts to the needy.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "EST-019",
+  "question": "Which feast got its name from the word Pur?",
+  "options": [
+   "Purim",
+   "Passover",
+   "Pentecost"
+  ],
+  "correct": "A",
+  "lesson": "Read Esther 9 and see how Mordecai and Esther set the days of Purim."
+ },
+ {
+  "id": "EST-020",
+  "question": "What did Mordecai seek, being next to King Ahasuerus?",
+  "options": [
+   "The good of his people",
+   "Riches for his house",
+   "Revenge against the king"
+  ],
+  "correct": "A",
+  "lesson": "Read Esther 10 and see how Mordecai spoke peace to all his people."
+ }
 ]

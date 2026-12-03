@@ -1,8 +1,69 @@
 [
- {"id": "JUD-001", "question": "How does Jude introduce himself at the beginning of the letter?", "options": ["Brother of Peter", "A servant of Jesus Christ and brother of James", "Son of Zebedee"], "correct": "B", "lesson": "Read Jude 1 and see to whom Jude wrote."},
- {"id": "JUD-002", "question": "For what does Jude urge his readers to contend earnestly?", "options": ["For the land of Israel", "For riches", "For the faith which was once for all delivered to the saints"], "correct": "C", "lesson": "Read Jude 1 and see why Jude felt he had to write."},
- {"id": "JUD-003", "question": "Who was contending with the devil about the body of Moses?", "options": ["Michael, the archangel", "The angel Gabriel", "The prophet Elijah"], "correct": "A", "lesson": "Read Jude 1 and see what Michael said: May the Lord rebuke you!"},
- {"id": "JUD-004", "question": "In whose way, says Jude, did these men go?", "options": ["The way of Cain", "The way of Abel", "The way of Enoch"], "correct": "A", "lesson": "Read Jude 1 and see the warning: Woe to them!"},
- {"id": "JUD-005", "question": "Who, the seventh from Adam, also prophesied about these men?", "options": ["Noah", "Enoch", "Methuselah"], "correct": "B", "lesson": "Read Jude 1 and see the prophecy: Behold, the Lord came."},
- {"id": "JUD-006", "question": "On what should the beloved keep building up themselves, praying in the Holy Spirit?", "options": ["On riches", "On traditions of men", "On their most holy faith"], "correct": "C", "lesson": "Read Jude 1 and see how to keep yourselves in the love of God.", "note": "Question changed to keep building up, as in the English verse."}
+ {
+  "id": "JUD-001",
+  "question": "How does Jude introduce himself at the beginning of the letter?",
+  "options": [
+   "Brother of Peter",
+   "A servant of Jesus Christ and brother of James",
+   "Son of Zebedee"
+  ],
+  "correct": "B",
+  "lesson": "Read Jude 1 and see to whom Jude wrote."
+ },
+ {
+  "id": "JUD-002",
+  "question": "For what does Jude urge his readers to contend earnestly?",
+  "options": [
+   "For the land of Israel",
+   "For riches",
+   "For the faith which was once for all delivered to the saints"
+  ],
+  "correct": "C",
+  "lesson": "Read Jude 1 and see why Jude felt he had to write."
+ },
+ {
+  "id": "JUD-003",
+  "question": "Who was contending with the devil about the body of Moses?",
+  "options": [
+   "Michael, the archangel",
+   "The angel Gabriel",
+   "The prophet Elijah"
+  ],
+  "correct": "A",
+  "lesson": "Read Jude 1 and see what Michael said: May the Lord rebuke you!"
+ },
+ {
+  "id": "JUD-004",
+  "question": "In whose way, says Jude, did these men go?",
+  "options": [
+   "The way of Cain",
+   "The way of Abel",
+   "The way of Enoch"
+  ],
+  "correct": "A",
+  "lesson": "Read Jude 1 and see the warning: Woe to them!"
+ },
+ {
+  "id": "JUD-005",
+  "question": "Who, the seventh from Adam, also prophesied about these men?",
+  "options": [
+   "Noah",
+   "Enoch",
+   "Methuselah"
+  ],
+  "correct": "B",
+  "lesson": "Read Jude 1 and see the prophecy: Behold, the Lord came."
+ },
+ {
+  "id": "JUD-006",
+  "question": "On what should the beloved build themselves up as they pray in the Holy Spirit?",
+  "options": [
+   "On riches",
+   "On traditions of men",
+   "On their most holy faith"
+  ],
+  "correct": "C",
+  "lesson": "Read Jude 1 and see how to keep yourselves in the love of God.",
+  "note": "Question changed to keep building up, as in the English verse. | GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ }
 ]

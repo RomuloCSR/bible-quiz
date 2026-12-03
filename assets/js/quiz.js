@@ -41,7 +41,7 @@
   location.search.replace(/^\?/, "").split("&").forEach(function (par) {
     if (!par) return;
     var kv = par.split("=");
-    params[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || "");
+    try { params[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || ""); } catch (e) { /* malformed parameter (?x=%): ignored */ }
   });
   var demo = !!(params.q || params.resp || params.dica || params.tema || params.cor || params.fim || params.indicar);
 
@@ -218,7 +218,7 @@
   function hrefLivro(l) { return PRE + l.s + "/" + l.s + "-quiz.html#quiz/novo"; }
   function sugerirDesafio(m) {
     if (m === "geral") {
-      return { texto: "Well done! You went through the whole Bible. How about going further and getting even more right?", botao: "Play General again ›", modo: "geral" };
+      return { texto: "Well done! You went through the whole Bible. How about going further and getting even more answers right?", botao: "Play General again ›", modo: "geral" };
     }
     if (m === "at" || m === "nt") {
       return { texto: "Next challenge: how about General, with " + milhar(qtd("geral")) + " questions from the whole Bible?", botao: "Accept the challenge ›", modo: "geral" };

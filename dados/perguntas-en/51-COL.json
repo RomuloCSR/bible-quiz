@@ -1,14 +1,136 @@
 [
- {"id": "COL-001", "question": "To whom was this letter written?", "options": ["To the saints and faithful brothers at Colossae", "To those in Thessalonica", "To those in Rome"], "correct": "A", "lesson": "Read Colossians 1 and see the greeting of Paul and Timothy."},
- {"id": "COL-002", "question": "From whom did the Colossians learn, according to the text?", "options": ["Apollos", "Epaphras", "Silas"], "correct": "B", "lesson": "Read Colossians 1 and see Paul’s prayer for the Colossians."},
- {"id": "COL-003", "question": "According to the text, through whom and for whom have all things been created?", "options": ["Through the angels and for them", "Through the principalities and for them", "Through him and for him"], "correct": "C", "lesson": "Read Colossians 1 and see who the Son of God’s love is.", "note": "Verse says 'him' (the Son, see verse 13)."},
- {"id": "COL-004", "question": "How does Paul ask us to be in Christ?", "options": ["Rooted and built up in him", "Loose and free from everything", "Hidden from the world"], "correct": "A", "lesson": "Read Colossians 2 and see the warning about the traditions of men."},
- {"id": "COL-005", "question": "According to Paul, what should we set our mind on?", "options": ["The things on the earth", "The things that are above", "Riches"], "correct": "B", "lesson": "Read Colossians 3 and see the new life with Christ."},
- {"id": "COL-006", "question": "If anyone has a complaint against another, what does Paul say to do?", "options": ["Wait for him to ask for forgiveness", "Tell everyone", "Forgive, even as Christ forgave you"], "correct": "C", "lesson": "Read Colossians 3 and see how to bear with one another."},
- {"id": "COL-007", "question": "What is the bond of perfection?", "options": ["Love", "Knowledge", "The law"], "correct": "A", "lesson": "Read Colossians 3 and see what we should put on."},
- {"id": "COL-008", "question": "What should dwell in you richly?", "options": ["Wealth", "The word of Christ", "Fear"], "correct": "B", "lesson": "Read Colossians 3 and see the place of psalms, hymns and spiritual songs."},
- {"id": "COL-009", "question": "How should we do whatever we do?", "options": ["To be seen", "Only when someone orders it", "Heartily, as for the Lord"], "correct": "C", "lesson": "Read Colossians 3 and see how to work heartily."},
- {"id": "COL-010", "question": "How should our speech be?", "options": ["Always with grace, seasoned with salt", "Harsh and dull", "Long and thoughtless"], "correct": "A", "lesson": "Read Colossians 4 and see how to walk in wisdom toward outsiders."},
- {"id": "COL-011", "question": "How does Paul call Luke?", "options": ["The fisherman", "The beloved physician", "The scribe"], "correct": "B", "lesson": "Read Colossians 4 and see the brothers who were with Paul."},
- {"id": "COL-012", "question": "After the letter has been read, what does Paul say to do?", "options": ["Keep it secret", "Burn it", "Have it read also in the assembly of the Laodiceans"], "correct": "C", "lesson": "Read Colossians 4 and see the greetings at the end of the letter."}
+ {
+  "id": "COL-001",
+  "question": "To whom was this letter written?",
+  "options": [
+   "To the saints and faithful brothers at Colossae",
+   "To those in Thessalonica",
+   "To those in Rome"
+  ],
+  "correct": "A",
+  "lesson": "Read Colossians 1 and see the greeting of Paul and Timothy."
+ },
+ {
+  "id": "COL-002",
+  "question": "From whom did the Colossians learn, according to the text?",
+  "options": [
+   "Apollos",
+   "Epaphras",
+   "Silas"
+  ],
+  "correct": "B",
+  "lesson": "Read Colossians 1 and see Paul’s prayer for the Colossians."
+ },
+ {
+  "id": "COL-003",
+  "question": "According to the text, through whom and for whom have all things been created?",
+  "options": [
+   "Through the angels and for them",
+   "Through the principalities and for them",
+   "Through him and for him"
+  ],
+  "correct": "C",
+  "lesson": "Read Colossians 1 and see who the Son of God’s love is.",
+  "note": "Verse says 'him' (the Son, see verse 13)."
+ },
+ {
+  "id": "COL-004",
+  "question": "How does Paul ask us to be in Christ?",
+  "options": [
+   "Rooted and built up in him",
+   "Loose and free from everything",
+   "Hidden from the world"
+  ],
+  "correct": "A",
+  "lesson": "Read Colossians 2 and see the warning about the traditions of men."
+ },
+ {
+  "id": "COL-005",
+  "question": "According to Paul, what should we set our mind on?",
+  "options": [
+   "The things on the earth",
+   "The things that are above",
+   "Riches"
+  ],
+  "correct": "B",
+  "lesson": "Read Colossians 3 and see the new life with Christ."
+ },
+ {
+  "id": "COL-006",
+  "question": "If anyone has a complaint against another, what does Paul say to do?",
+  "options": [
+   "Wait for him to ask for forgiveness",
+   "Tell everyone",
+   "Forgive, even as Christ forgave you"
+  ],
+  "correct": "C",
+  "lesson": "Read Colossians 3 and see how to bear with one another."
+ },
+ {
+  "id": "COL-007",
+  "question": "What is the bond of perfection?",
+  "options": [
+   "Love",
+   "Knowledge",
+   "The law"
+  ],
+  "correct": "A",
+  "lesson": "Read Colossians 3 and see what we should put on."
+ },
+ {
+  "id": "COL-008",
+  "question": "What should dwell in you richly?",
+  "options": [
+   "Wealth",
+   "The word of Christ",
+   "Fear"
+  ],
+  "correct": "B",
+  "lesson": "Read Colossians 3 and see the place of psalms, hymns and spiritual songs."
+ },
+ {
+  "id": "COL-009",
+  "question": "How should we do whatever we do?",
+  "options": [
+   "To be seen",
+   "Only when someone orders it",
+   "Heartily, as for the Lord"
+  ],
+  "correct": "C",
+  "lesson": "Read Colossians 3 and see how to work heartily."
+ },
+ {
+  "id": "COL-010",
+  "question": "How should our speech be?",
+  "options": [
+   "Always with grace, seasoned with salt",
+   "Harsh and dull",
+   "Long and thoughtless"
+  ],
+  "correct": "A",
+  "lesson": "Read Colossians 4 and see how to walk in wisdom toward outsiders."
+ },
+ {
+  "id": "COL-011",
+  "question": "What does Paul call Luke?",
+  "options": [
+   "The fisherman",
+   "The beloved physician",
+   "The scribe"
+  ],
+  "correct": "B",
+  "lesson": "Read Colossians 4 and see the brothers who were with Paul.",
+  "note": "GPT review 03/12/2026: English wording made simpler/more natural (same Bible fact)."
+ },
+ {
+  "id": "COL-012",
+  "question": "After the letter has been read, what does Paul say to do?",
+  "options": [
+   "Keep it secret",
+   "Burn it",
+   "Have it read also in the assembly of the Laodiceans"
+  ],
+  "correct": "C",
+  "lesson": "Read Colossians 4 and see the greetings at the end of the letter."
+ }
 ]
