@@ -1,0 +1,8 @@
+[
+ {"id": "PHM-001", "question": "Where did the assembly greeted in the letter to Philemon meet?", "options": ["In the temple of Jerusalem", "In the synagogue", "In Philemon’s house"], "correct": "C", "lesson": "Read Philemon 1 and see to whom Paul wrote this letter."},
+ {"id": "PHM-002", "question": "For whom does Paul appeal to Philemon?", "options": ["Timothy", "Epaphras", "Onesimus"], "correct": "C", "lesson": "Read Philemon 1 and see Paul’s appeal made in love."},
+ {"id": "PHM-003", "question": "Paul says Onesimus was once useless. And now?", "options": ["Useful to Philemon and to Paul", "Rich and famous", "Even more useless"], "correct": "A", "lesson": "Read Philemon 1 and see the change in Onesimus’s life."},
+ {"id": "PHM-004", "question": "How does Paul ask Philemon to receive Onesimus?", "options": ["As he would receive Paul", "As a stranger", "As an enemy"], "correct": "A", "lesson": "Read Philemon 1 and see Onesimus as a beloved brother."},
+ {"id": "PHM-005", "question": "What does Paul say about anything Onesimus has wronged or owes?", "options": ["Charge him double", "Put it to my account", "Take him to the judge"], "correct": "B", "lesson": "Read Philemon 1 and see how Paul offered to pay."},
+ {"id": "PHM-006", "question": "What does Paul ask Philemon to prepare for him?", "options": ["A banquet", "A guest room", "A boat"], "correct": "B", "lesson": "Read Philemon 1 and see Paul’s hope in the prayers of the assembly."}
+]

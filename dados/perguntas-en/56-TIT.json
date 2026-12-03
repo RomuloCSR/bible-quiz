@@ -1,0 +1,14 @@
+[
+ {"id": "TIT-001", "question": "Where did Paul leave Titus?", "options": ["Ephesus", "Rome", "Crete"], "correct": "C", "lesson": "Read Titus 1 and see the work Titus had to do there."},
+ {"id": "TIT-002", "question": "What did God, who can’t lie, promise before time began?", "options": ["A rich land", "A kingdom on earth", "Eternal life"], "correct": "C", "lesson": "Read Titus 1 and see the hope of eternal life."},
+ {"id": "TIT-003", "question": "How must the overseer be, as God’s steward?", "options": ["Blameless", "Rich", "Famous"], "correct": "A", "lesson": "Read Titus 1 and see the qualities of an overseer."},
+ {"id": "TIT-004", "question": "How do some deny God, even though they profess to know him?", "options": ["By fasting", "By their deeds", "By their songs"], "correct": "B", "lesson": "Read Titus 1 and see the difference between saying and doing."},
+ {"id": "TIT-005", "question": "What did Titus have to exhort the younger men to be?", "options": ["To be rich", "To be sober minded", "To quit their work"], "correct": "B", "lesson": "Read Titus 2 and see the advice for every age."},
+ {"id": "TIT-006", "question": "In all things, how should Titus show himself?", "options": ["As a judge of others", "As lord of the assembly", "As an example of good works"], "correct": "C", "lesson": "Read Titus 2 and see sound and blameless speech."},
+ {"id": "TIT-007", "question": "What has the grace of God, which has appeared, brought to all men?", "options": ["Riches", "Salvation", "War"], "correct": "B", "lesson": "Read Titus 2 and see what grace teaches us."},
+ {"id": "TIT-008", "question": "Why did Christ give himself for us?", "options": ["To redeem us from all iniquity", "To be king in Rome", "To abolish work"], "correct": "A", "lesson": "Read Titus 2 and see a people zealous for good works."},
+ {"id": "TIT-009", "question": "According to the text, how did God save us?", "options": ["By works of righteousness that we did ourselves", "According to his mercy", "By our riches"], "correct": "B", "lesson": "Read Titus 3 and see the renewing by the Holy Spirit."},
+ {"id": "TIT-010", "question": "What should Titus shun as unprofitable and vain?", "options": ["Foolish questionings, genealogies, strife, and disputes about the law", "Good works", "Prayers"], "correct": "A", "lesson": "Read Titus 3 and see what is good and profitable to men."},
+ {"id": "TIT-011", "question": "Being justified by his grace, what are we made?", "options": ["Lords of the earth", "Priests of the temple", "Heirs according to the hope of eternal life"], "correct": "C", "lesson": "Read Titus 3 and see what God poured out through Jesus Christ."},
+ {"id": "TIT-012", "question": "Where did Paul decide to spend the winter?", "options": ["Nicopolis", "Crete", "Corinth"], "correct": "A", "lesson": "Read Titus 3 and see the last instructions to Titus."}
+]
