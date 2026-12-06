@@ -1,4 +1,4 @@
-"""Lê o texto bíblico WEB baixado (_docs/fonte-web/vpl/engwebp_vpl.txt) e monta o versículo de uma referência.
+"""Lê o texto bíblico WEB baixado (fontes/web/engwebp_vpl.txt) e monta o versículo de uma referência.
 
 O texto é copiado como está no arquivo: para um intervalo (ex. 13:8-9) os versículos são unidos com um espaço.
 """
@@ -9,7 +9,7 @@ from livros_en import LIVROS
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 RAIZ = os.path.dirname(AQUI)
-VPL = os.path.join(RAIZ, "_docs", "fonte-web", "vpl", "engwebp_vpl.txt")
+VPL = os.path.join(RAIZ, "fontes", "web", "engwebp_vpl.txt")
 RE_LINHA = re.compile(r"^(\S+) (\d+):(\d+) (.*)$")
 RE_REF = re.compile(r"^(\d+):(\d+)(?:-(\d+))?$")
 

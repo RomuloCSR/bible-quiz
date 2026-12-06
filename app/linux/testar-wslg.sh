@@ -1,9 +1,9 @@
 #!/bin/bash
 # Teste no WSLg: extrai o pacote, abre o bible-quiz, salva o print de cada tela e fecha sozinho.
 # Tambem testa o install-menu.sh e o uninstall.sh numa pasta pessoal de teste.
-# Uso (PowerShell): wsl -e bash /mnt/c/Users/Shalom/Documents/bible-quiz-apps/app/linux/testar-wslg.sh
+# Uso (PowerShell, na raiz do repositorio): wsl -e bash app/linux/testar-wslg.sh
 set -e
-RAIZ="$(cd "$(dirname "RAIZ=/mnt/c/Users/Shalom/Documents/bible-quiz-apps")/../.." && pwd)"  # raiz deste projeto, onde quer que esteja
+RAIZ="$(cd "$(dirname "$0")/../.." && pwd)"  # raiz deste projeto, onde quer que esteja
 CAP="$RAIZ/_capturas"
 T="$HOME/kc-biblequiz-linux-teste"
 rm -rf "$T"; mkdir -p "$T" "$CAP"

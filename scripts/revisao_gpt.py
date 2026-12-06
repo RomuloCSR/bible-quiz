@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# HISTÓRICO: correções já aplicadas em dados/perguntas-en (03/12/2026). Fica só como registro; rodar de novo não muda nada.
+# O gerador e o conferidor do site não usam este script.
 """Aplica as correções da revisão GPT (03/12/2026) em dados/perguntas-en. Idempotente.
 Cada item: id -> campos novos. "o1"/"o2"/"o3" = troca só aquela opção (1 = A)."""
 import glob

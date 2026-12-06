@@ -3,10 +3,10 @@
 # (the build stays out of the Windows folder). Signing: the same way as Quiz Biblico and
 # Biblia Traduzida (default Android SDK debug key of this machine, in ~/.android).
 # The version (versionName/versionCode) is in app/build.gradle.kts.
-# Usage (PowerShell):
-#   wsl -e bash /mnt/c/Users/Shalom/Documents/bible-quiz-apps/app/android/montar-apk.sh
+# Usage (PowerShell, in the repository root):
+#   wsl -e bash app/android/montar-apk.sh
 set -euo pipefail
-RAIZ="$(cd "$(dirname "RAIZ=/mnt/c/Users/Shalom/Documents/bible-quiz-apps")/../.." && pwd)"  # raiz deste projeto, onde quer que esteja
+RAIZ="$(cd "$(dirname "$0")/../.." && pwd)"  # raiz deste projeto, onde quer que esteja
 ORIGEM="$RAIZ/app"
 COPIA="$HOME/kc-biblequiz-apk"
 SAIDA="$RAIZ/${1:-releases-1.0}"

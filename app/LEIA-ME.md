@@ -27,16 +27,16 @@ Tudo o que aparece na tela está em inglês (en-US), com os textos do site Bible
 | `app/windows/` | `compilar.ps1`, `empacotar.ps1`, `capturar-janela.ps1`, `testar-indicar.ps1` |
 | `app/linux/` | `compilar.sh`, `empacotar.sh`, `instalar-menu.sh` (no pacote: `install-menu.sh`), `desinstalar.sh` (`uninstall.sh`), `testar-wslg.sh` |
 
-## Como refazer tudo (PowerShell)
+## Como refazer tudo (PowerShell, na raiz do repositório)
 
 ```
-wsl --cd /mnt/c/Users/Shalom/Documents/bible-quiz-apps -e sh -c "python3 -B app/ferramentas/gerar_dados.py && python3 -B app/ferramentas/conferir_dados.py"
-wsl -e bash /mnt/c/Users/Shalom/Documents/bible-quiz-apps/app/android/montar-apk.sh
-powershell -ExecutionPolicy Bypass -File C:\Users\Shalom\Documents\bible-quiz-apps\app\windows\compilar.ps1
-powershell -ExecutionPolicy Bypass -File C:\Users\Shalom\Documents\bible-quiz-apps\app\windows\empacotar.ps1
-wsl -e bash /mnt/c/Users/Shalom/Documents/bible-quiz-apps/app/linux/empacotar.sh
-wsl -e bash /mnt/c/Users/Shalom/Documents/bible-quiz-apps/app/linux/testar-wslg.sh
-powershell -ExecutionPolicy Bypass -File C:\Users\Shalom\Documents\bible-quiz-apps\app\ferramentas\testes.ps1
+wsl -e sh -c "python3 -B app/ferramentas/gerar_dados.py && python3 -B app/ferramentas/conferir_dados.py"
+wsl -e bash app/android/montar-apk.sh
+powershell -ExecutionPolicy Bypass -File app\windows\compilar.ps1
+powershell -ExecutionPolicy Bypass -File app\windows\empacotar.ps1
+wsl -e bash app/linux/empacotar.sh
+wsl -e bash app/linux/testar-wslg.sh
+powershell -ExecutionPolicy Bypass -File app\ferramentas\testes.ps1
 ```
 
 O conferir tem que dizer `RESULTADO: OK, iguais`. Os arquivos prontos ficam em `releases-1.0\` (fora do git):

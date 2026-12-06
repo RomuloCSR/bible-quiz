@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# HISTÓRICO: script já usado na tradução (dezembro de 2026). Precisa da pasta de trabalho antiga, fora deste
+# repositório: os 66 JSON completos do Quiz Bíblico ARC-1911 (pasta irmã Quiz-Biblia-ARC1911) e grava em _docs/trabalho.
+# O gerador e o conferidor do site não usam este script.
 """Monta os arquivos de trabalho da tradução: _docs/trabalho/NN-XXX.json.
 
 Cada item traz a pergunta pt-BR (fonte), a mesma referência na WEB e o versículo WEB copiado do arquivo baixado.

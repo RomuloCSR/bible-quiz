@@ -14,7 +14,16 @@ The questions were first written in Portuguese for the [Quiz Bíblico](https://w
 
 | Folder | What it holds |
 |---|---|
+Everything the project needs is in this repository; nothing is read from other folders.
+
+| Folder | What it holds |
+|---|---|
+| **Data and text** | |
 | [dados/perguntas-en](dados/perguntas-en) | the questions, one JSON file per book (01-GEN to 66-REV) |
+| [fontes](fontes) | the sources the site generator reads: the WEB Bible text (public domain) and the list of the Portuguese quiz (ids, verse references, page names). See [fontes/LEIA-ME.md](fontes/LEIA-ME.md) |
+| **App** | |
+| [app](app) | the apps for Android, Windows and Linux, with the build and test tools. See [app/LEIA-ME.md](app/LEIA-ME.md) |
+| **Site** | |
 | [site/bible-quiz](site/bible-quiz) | the ready site (static HTML, CSS and JavaScript) |
 | [scripts](scripts) | the site generator and the checks |
 | [assets](assets) | styles, scripts and icons |
