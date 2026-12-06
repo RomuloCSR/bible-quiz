@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# HISTÓRICO: script já usado na tradução (dezembro de 2026). Precisa da pasta de trabalho antiga _docs/trabalho
+# (fora do git, feita por preparar_traducao.py). O gerador e o conferidor do site não usam este script.
 """Confere os arquivos dados/perguntas-en/NN-XXX.json contra _docs/trabalho/NN-XXX.json.
 
 Uso: python3 scripts/checar_traducao.py [NN-XXX ...]   (sem argumento: todos)

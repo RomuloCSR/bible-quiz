@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# HISTÓRICO: script já usado na tradução (dezembro de 2026). Precisa da pasta de trabalho antiga _docs/trabalho
+# (fora do git, feita por preparar_traducao.py). O gerador e o conferidor do site não usam este script.
 """Mostra uma amostra de perguntas em inglês com o versículo WEB, para revisão humana.
 Uso: python3 scripts/amostra.py [N] [semente]"""
 import glob

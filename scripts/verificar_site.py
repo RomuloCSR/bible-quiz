@@ -8,7 +8,7 @@
    (HTML, perguntas, opções, dicas, lições, texto de compartilhar; o versículo WEB fica como está);
    "criança"; PIX; scripts de anúncio; download de apps.
 4. Nenhuma resposta exposta: nenhuma pergunta e nenhuma resposta certa no HTML.
-5. Links internos 0 quebrados; links externos só GitHub e quiz-biblico (conferidos nos arquivos locais).
+5. Links internos 0 quebrados; links externos só GitHub e quiz-biblico (conferidos na lista fontes/pt-br/paginas-quiz-biblico.txt).
 6. title <= 50 e description <= 70 únicos; lang="en-US"; canonical = sitemap; hreflang.
 7. Pastas com index.html; sem dependência externa; sem BOM.
 """
@@ -24,11 +24,10 @@ from urllib.parse import urlsplit, unquote
 from livros_en import LIVROS
 from web import RAIZ, POR_CODIGO, VPL, ler_web, texto_site
 
-DOCS = os.path.dirname(RAIZ)
-JSONS = os.path.join(DOCS, "Quiz-Biblia-ARC1911", "perguntas", "livros")
+JSONS = os.path.join(RAIZ, "fontes", "pt-br", "livros")
 EN = os.path.join(RAIZ, "dados", "perguntas-en")
 SITE = os.path.join(RAIZ, "site", "bible-quiz")
-PT_SITE = os.path.join(DOCS, "quiz-biblico-site", "site", "quiz-biblico")
+PT_PAGINAS = os.path.join(RAIZ, "fontes", "pt-br", "paginas-quiz-biblico.txt")  # páginas do site em português
 BASE = "https://www.biblialivre.app.br/bible-quiz/"
 PT = "https://www.biblialivre.app.br/quiz-biblico/"
 GITHUB = "https://github.com/RomuloCSR"
@@ -100,10 +99,10 @@ def indice_certo(q):
     return (q["c"] - sum(ord(c) for c in q["id"]) % 3 + 3) % 3
 
 
-def pt_local(url):
-    """https://www.biblialivre.app.br/quiz-biblico/x/y.html -> arquivo local do site em português."""
+def pt_existe(url):
+    """https://www.biblialivre.app.br/quiz-biblico/x/y.html está na lista de páginas do site em português?"""
     resto = url[len(PT):] or "index.html"
-    return os.path.join(PT_SITE, *resto.split("/"))
+    return resto in set(open(PT_PAGINAS, encoding="utf-8").read().split())
 
 
 def main():
@@ -287,14 +286,14 @@ def main():
     for l in sorted(externos):
         if l == GITHUB:
             continue
-        if l.startswith(PT) and os.path.isfile(pt_local(l)):
+        if l.startswith(PT) and pt_existe(l):
             continue
         if l.startswith(BASE):  # og:image
             if os.path.isfile(os.path.join(SITE, *l[len(BASE):].split("/"))):
                 continue
         ext_ruins.append(l)
     pt_links = sorted(l for l in externos if l.startswith(PT))
-    dizer(f"  Links externos: {len(externos)} diferentes (GitHub, {len(pt_links)} páginas do quiz-biblico conferidas nos arquivos locais) | ruins: {len(ext_ruins)} {ext_ruins}")
+    dizer(f"  Links externos: {len(externos)} diferentes (GitHub, {len(pt_links)} páginas do quiz-biblico conferidas em fontes/pt-br/paginas-quiz-biblico.txt) | ruins: {len(ext_ruins)} {ext_ruins}")
     if ext_ruins:
         falhou("link externo inesperado")
 
@@ -318,7 +317,7 @@ def main():
         if rp != "privacy-policy.html":
             a = r.alt
             if a.get("en-US") != esperado or a.get("x-default") != esperado or not a.get("pt-BR", "").startswith(PT) \
-                    or not os.path.isfile(pt_local(a["pt-BR"])):
+                    or not pt_existe(a["pt-BR"]):
                 prob.append(f"hreflang {rp}: {a}")
     for p, r in redir.items():
         alvo = os.path.normpath(os.path.join(os.path.dirname(p), r.refresh or ""))
@@ -338,7 +337,7 @@ def main():
     if sorted(locs) != canon:
         falhou("sitemap x canonical")
     com_alt = sum(1 for r in paginas.values() if r.alt)
-    dizer(f"  hreflang (en-US, pt-BR, x-default) em {com_alt} páginas; páginas pt-BR conferidas nos arquivos locais do quiz-biblico")
+    dizer(f"  hreflang (en-US, pt-BR, x-default) em {com_alt} páginas; páginas pt-BR conferidas em fontes/pt-br/paginas-quiz-biblico.txt")
 
     # ---------- 7. pastas, dependências, BOM ----------
     dizer("")

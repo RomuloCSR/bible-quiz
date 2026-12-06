@@ -2,10 +2,11 @@
 """Gera o site estático Bible Quiz (versão em inglês do quiz-biblico) em site/bible-quiz/.
 
 Fontes:
-  Quiz-Biblia-ARC1911/perguntas/livros/NN-XXX.json   as 1.338 perguntas pt-BR (ids, ordem, livro)  [só leitura]
+  fontes/pt-br/livros/NN-XXX.json                    as 1.338 perguntas pt-BR (id e versículo: ordem e referência)
   dados/perguntas-en/NN-XXX.json                     tradução: question, options, correct, lesson (+ ref, note)
-  _docs/fonte-web/vpl/engwebp_vpl.txt                texto bíblico WEB baixado (versículos copiados como estão)
-  quiz-biblico-site/site/quiz-biblico/dados/livros.js  pastas do site em português (hreflang)    [só leitura]
+  fontes/web/engwebp_vpl.txt                         texto bíblico WEB baixado (versículos copiados como estão)
+  fontes/pt-br/livros.js                             pastas do site em português (hreflang)
+  (fontes/LEIA-ME.md diz de onde veio cada arquivo de fontes/)
   assets/                                            css, js e ícones
 A resposta certa nunca vai para o HTML; no arquivo de dados ela vai codificada (campo "c").
 
@@ -22,9 +23,8 @@ import sys
 from livros_en import LIVROS, slug
 from web import POR_CODIGO, RAIZ, ler_web, texto_site
 
-DOCS = os.path.dirname(RAIZ)
-JSONS = os.path.join(DOCS, "Quiz-Biblia-ARC1911", "perguntas", "livros")
-PT_LIVROS = os.path.join(DOCS, "quiz-biblico-site", "site", "quiz-biblico", "dados", "livros.js")
+JSONS = os.path.join(RAIZ, "fontes", "pt-br", "livros")
+PT_LIVROS = os.path.join(RAIZ, "fontes", "pt-br", "livros.js")
 EN = os.path.join(RAIZ, "dados", "perguntas-en")
 ASSETS = os.path.join(RAIZ, "assets")
 SAIDA = os.path.join(RAIZ, "site", "bible-quiz")
