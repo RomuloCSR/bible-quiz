@@ -34,6 +34,12 @@ PT = "https://www.biblialivre.app.br/quiz-biblico/"
 GITHUB = "https://github.com/RomuloCSR"
 PAYPAL = "rocosari@gmail.com"
 WEB_INFO = "WEB, a public domain Bible in modern English"
+# Botões de download dos apps, mesma forma do quiz-biblico (dono, 07/12/2026)
+BAIXAR = [
+    ("Android", ".apk file", "https://github.com/RomuloCSR/bible-quiz-android-app-apk/releases/latest/download/BibleQuiz.apk"),
+    ("Windows", ".zip file", "https://github.com/RomuloCSR/bible-quiz-windows-app/releases/latest/download/BibleQuiz-Windows.zip"),
+    ("Linux", ".tar.gz file", "https://github.com/RomuloCSR/bible-quiz-linux-app/releases/latest/download/BibleQuiz-Linux.tar.gz"),
+]
 RE_REF = re.compile(r"^(.+) (\d+:[\d\-]+)$")
 E = html.escape
 V = "20261203"
@@ -180,6 +186,21 @@ def rodape(pre, scripts):
     )
 
 
+def baixar(idt):
+    botoes = "".join(
+        f'<li><a class="botao" href="{u}" rel="noopener">{n}<small>{E(sub)}</small></a></li>\n'
+        for n, sub, u in BAIXAR
+    )
+    return (
+        f'<section class="bloco" aria-labelledby="{idt}">\n'
+        f'<h2 id="{idt}">Download Bible Quiz for free</h2>\n'
+        "<p>The apps have the same questions, work without internet and have no ads.</p>\n"
+        f'<ul class="baixar-apps">\n{botoes}</ul>\n'
+        '<p class="nota-pequena">Android: download the .apk file and tap it to install.</p>\n'
+        "</section>\n"
+    )
+
+
 SEM_JS = ('<noscript><p class="aviso sem-js">To play, turn on JavaScript in your browser. '
           "The list of books is below.</p></noscript>\n")
 
@@ -276,6 +297,7 @@ def pagina_inicio(livros, total):
         + "Your progress is saved only on this device.</p>\n"
         + "<p>Free, with no ads and no sign-up.</p>\n"
         + "</section>\n"
+        + baixar("t-baixar")
         + "</section>\n"
         + '<section id="telaLivros" class="tela" aria-labelledby="tituloLivros">\n'
         + '<h2 id="tituloLivros" class="titulo-grande">By book</h2>\n'
@@ -348,6 +370,7 @@ def pagina_sobre(total):
         + '<div class="botoes">\n' + INDICAR.replace("indicar js-indicar", "js-indicar").replace("botao contorno", "botao")
         + f'<a class="botao" href="{GITHUB}" target="_blank" rel="noopener noreferrer">Open GitHub</a>\n'
         + '<a class="botao contorno" href="index.html">Back to home</a>\n</div>\n'
+        + baixar("t-baixar")
         + "</section>\n</main>\n"
         + rodape(pre, ["dados/livros.js", "js/quiz.js"])
     )

@@ -79,6 +79,9 @@ async function tela(tipo) {
 let UA_PC = "";
 const visivel = (sel) => `(function(){var e=document.querySelector(${JSON.stringify(sel)});return !!e && !e.hidden && e.offsetParent!==null;})()`;
 const texto = (sel) => `(function(){var e=document.querySelector(${JSON.stringify(sel)});return e?e.textContent:null;})()`;
+// Botões de download dos apps (início e About), iguais aos do Quiz Bíblico (dono, 07/12/2026)
+const BOTOES_APPS = "Array.from(document.querySelectorAll('.baixar-apps a')).map(a => a.textContent + ' ' + a.href.split('/').pop()).join(' | ')";
+const BOTOES_ESPERADO = "Android.apk file BibleQuiz.apk | Windows.zip file BibleQuiz-Windows.zip | Linux.tar.gz file BibleQuiz-Linux.tar.gz";
 const clicar = (sel) => js(`document.querySelector(${JSON.stringify(sel)}).click()`).then(() => espera(200));
 // clica numa resposta certa (true) ou errada (false) da pergunta da tela
 const responder = (certa) => js(`(function(){var c=QuizTeste.certo(QuizTeste.atual());var b=[].slice.call(document.querySelectorAll('#opcoes .opcao'));
@@ -165,6 +168,7 @@ async function main() {
     conferir(/^[A-Z][a-z]+day, [A-Z][a-z]+ \d{1,2}, \d{4} - \d{1,2}:\d\d [AP]M$/.test(await js(texto("#data-hora"))), "barra de data e hora en-US: " + await js(texto("#data-hora")));
     conferir(await js("document.querySelector('.banner-arc').getAttribute('href')") === "https://www.biblialivre.app.br/quiz-biblico/", "banner roxo leva à versão em português");
     conferir(await js("document.querySelectorAll('.modos .modo').length") === 4, "4 modos: General, OT, NT, By book");
+    conferir(await js(BOTOES_APPS) === BOTOES_ESPERADO && await js(texto("#t-baixar")) === "Download Bible Quiz for free", "Início: 3 botões de download: " + await js(BOTOES_APPS));
     conferir(!(await js(visivel("#telaLivros"))), "com JS a lista de livros só abre em 'By book'");
     await captura("inicio-pc");
     await clicar('a[href="#livros"]');
@@ -194,13 +198,21 @@ async function main() {
     conferir(await js("document.querySelector('main a[href=\"https://github.com/RomuloCSR\"]').textContent") === "Open GitHub", "About: botão Open GitHub");
     conferir(/Voluntary donations to the ministry via PayPal: rocosari@gmail\.com/.test(await js("document.body.textContent")), "About: linha do PayPal");
     conferir(!/PIX/.test(await js("document.body.textContent")), "About: sem PIX");
+    conferir(await js(BOTOES_APPS) === BOTOES_ESPERADO && await js(texto("#t-baixar")) === "Download Bible Quiz for free", "About: 3 botões de download: " + await js(BOTOES_APPS));
     await captura("sobre-pc");
     // Share no PC: copia
     await js("window.__copiado=null; navigator.clipboard.writeText=function(t){window.__copiado=t;return Promise.resolve();}");
     await clicar(".js-indicar");
     const cop = await js("window.__copiado") || "";
-    conferir(cop.includes("https://www.biblialivre.app.br/bible-quiz/") && cop.includes("PayPal: rocosari@gmail.com") && !/apk|releases|PIX/i.test(cop),
-      "Share (PC): copiou texto com o link do site e o PayPal, sem apps e sem PIX");
+    // Só as 3 páginas dos apps são permitidas no texto (dono, 07/12/2026); "releases" e PIX continuam proibidos
+    const REPOS_APPS = ["Android (phone): https://github.com/RomuloCSR/bible-quiz-android-app-apk",
+      "Windows (computer): https://github.com/RomuloCSR/bible-quiz-windows-app",
+      "Linux (computer): https://github.com/RomuloCSR/bible-quiz-linux-app"];
+    const copSemApps = REPOS_APPS.reduce((t, l) => t.split(l + "\n").join(""), cop);
+    conferir(cop.includes("https://www.biblialivre.app.br/bible-quiz/") && cop.includes("PayPal: rocosari@gmail.com")
+      && REPOS_APPS.every(l => cop.includes(l + "\n")) && cop.indexOf(REPOS_APPS[2]) < cop.indexOf("https://www.biblialivre.app.br/bible-quiz/")
+      && !/apk|releases|PIX/i.test(copSemApps),
+      "Share (PC): copiou texto com os 3 apps (antes do site), o link do site e o PayPal, sem 'releases' e sem PIX");
     conferir(/^Copied!/.test(await js(texto("#aviso-copiado"))), "Share (PC): aviso '" + await js(texto("#aviso-copiado")) + "'");
     dizer("  texto do Share:\n    " + cop.split("\n").join("\n    "));
     await abrir(ORIGEM + "privacy-policy.html");
