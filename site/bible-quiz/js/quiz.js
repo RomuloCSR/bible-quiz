@@ -98,8 +98,13 @@
   function textoIndicar() {
     return "Bible Quiz - Wisdom and Knowledge\n" +
       milhar(Q.total || 0) + " questions from the 66 books of the Bible, with a hint and the verse.\n" +
-      "Bible text: WEB (public domain, modern English).\n\n" +
-      "Play free, no ads: " + SITE + "\n\n" +
+      "Bible text: WEB (public domain, modern English).\n" +
+      "Free, no ads. The apps work without internet.\n\n" +
+      "Download the app:\n" +
+      "Android (phone): https://github.com/RomuloCSR/bible-quiz-android-app-apk\n" +
+      "Windows (computer): https://github.com/RomuloCSR/bible-quiz-windows-app\n" +
+      "Linux (computer): https://github.com/RomuloCSR/bible-quiz-linux-app\n\n" +
+      "Play on the site: " + SITE + "\n\n" +
       "Voluntary donations to the ministry via PayPal: " + PAYPAL;
   }
   var tempoAviso = null;

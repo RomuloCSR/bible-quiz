@@ -6,7 +6,8 @@
 2. Versículo de cada pergunta igual byte a byte ao arquivo WEB baixado (engwebp_vpl.txt).
 3. Palavras proibidas: nome completo da tradução (em qualquer arquivo); "child"/"kid" nos textos do site
    (HTML, perguntas, opções, dicas, lições, texto de compartilhar; o versículo WEB fica como está);
-   "criança"; PIX; scripts de anúncio; download de apps.
+   "criança"; PIX; scripts de anúncio; download de apps fora dos 3 botões (só início e About)
+   e das 3 páginas dos apps no texto do Share.
 4. Nenhuma resposta exposta: nenhuma pergunta e nenhuma resposta certa no HTML.
 5. Links internos 0 quebrados; links externos só GitHub e quiz-biblico (conferidos na lista fontes/pt-br/paginas-quiz-biblico.txt).
 6. title <= 50 e description <= 70 únicos; lang="en-US"; canonical = sitemap; hreflang.
@@ -36,6 +37,25 @@ CRIANCA = re.compile(r"(?<![\w.\-])(child|kid)", re.I)
 ANUNCIO = re.compile(r"adsbygoogle|googlesyndication|ca-pub-|doubleclick|googletagmanager|<ins\b", re.I)
 PIX = re.compile(r"\bPIX\b|21980934118", re.I)
 APPS = re.compile(r"\.apk\b|/releases/|App Windows|App Linux|Android APK|biblia-almeida-1911-windows-app", re.I)
+# Só estes links de apps são permitidos (dono, 07/12/2026): os 3 botões de download (início e About)
+# e as 3 páginas dos repositórios no texto do Share. Qualquer outro link de app continua proibido.
+BAIXAR = [
+    "https://github.com/RomuloCSR/bible-quiz-android-app-apk/releases/latest/download/BibleQuiz.apk",
+    "https://github.com/RomuloCSR/bible-quiz-windows-app/releases/latest/download/BibleQuiz-Windows.zip",
+    "https://github.com/RomuloCSR/bible-quiz-linux-app/releases/latest/download/BibleQuiz-Linux.tar.gz",
+]
+REPOS_APPS = [
+    "https://github.com/RomuloCSR/bible-quiz-android-app-apk",
+    "https://github.com/RomuloCSR/bible-quiz-windows-app",
+    "https://github.com/RomuloCSR/bible-quiz-linux-app",
+]
+APPS_PERMITIDO = ["Android: download the .apk file and tap it to install.", ".apk file"]
+
+
+def sem_apps_permitidos(t):
+    for s in BAIXAR + REPOS_APPS + APPS_PERMITIDO:  # os mais longos primeiro (download antes do repo)
+        t = t.replace(s, "")
+    return t
 
 
 class Leitor(HTMLParser):
@@ -223,11 +243,22 @@ def main():
     dizer(f"  (versículos WEB que têm a palavra 'children' etc., mostrados como estão: {nos_versos})")
     if cri or nos_dados:
         falhou("palavra child/kid")
-    for rot, rx in (("PIX", PIX), ("anúncio", ANUNCIO), ("download de apps", APPS)):
+    for rot, rx in (("PIX", PIX), ("anúncio", ANUNCIO)):
         achou = [relp(p) for p, t in textos.items() if rx.search(t)]
         dizer(f"  {rot}: {len(achou)} {achou}")
         if achou:
             falhou(rot)
+    achou = [relp(p) for p, t in textos.items() if APPS.search(sem_apps_permitidos(t))]
+    dizer(f"  download de apps fora dos 3 botões e das 3 páginas dos apps: {len(achou)} {achou}")
+    if achou:
+        falhou("download de apps")
+    sem_botoes = [n for n in ("index.html", "about.html")
+                  if [textos[os.path.join(SITE, n)].count(f'href="{u}"') for u in BAIXAR] != [1, 1, 1]]
+    com_botoes = sorted(relp(p) for p, t in textos.items()
+                        if any(u in t for u in BAIXAR) and relp(p) not in ("index.html", "about.html"))
+    dizer(f"  Botões de download (3) no início e no About: faltam em {sem_botoes} | em outras páginas: {com_botoes}")
+    if sem_botoes or com_botoes:
+        falhou("botões de download")
     sem_paypal = [relp(p) for p, r in paginas.items() if "Voluntary donations to the ministry via PayPal: rocosari@gmail.com" not in " ".join(r.texto)]
     dizer(f"  Páginas sem a linha do PayPal: {len(sem_paypal)}")
     if sem_paypal:
@@ -284,7 +315,7 @@ def main():
         falhou(q)
     ext_ruins = []
     for l in sorted(externos):
-        if l == GITHUB:
+        if l == GITHUB or l in BAIXAR:
             continue
         if l.startswith(PT) and pt_existe(l):
             continue
